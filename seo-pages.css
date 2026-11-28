@@ -1,0 +1,496 @@
+/* ==============================================================================
+   Medical365 SEO & AEO Pillar Architecture Stylesheet
+   Strictly Scoped: .m365-seo-* (Zero conflicts with global-styles.css)
+   Typography: Plus Jakarta Sans / Inter | Colors: #1A56DB, #0D9488, #0f172a
+============================================================================== */
+
+:root {
+  --m365-primary: #1A56DB;
+  --m365-primary-dark: #1e40af;
+  --m365-primary-light: #eff6ff;
+  --m365-teal: #0D9488;
+  --m365-teal-light: #f0fdfa;
+  --m365-slate-900: #0f172a;
+  --m365-slate-800: #1e293b;
+  --m365-slate-700: #334155;
+  --m365-slate-600: #475569;
+  --m365-slate-500: #64748b;
+  --m365-slate-200: #e2e8f0;
+  --m365-slate-100: #f1f5f9;
+  --m365-slate-50: #f8fafc;
+  --m365-white: #ffffff;
+  --m365-radius-sm: 8px;
+  --m365-radius-md: 12px;
+  --m365-radius-lg: 16px;
+  --m365-radius-xl: 24px;
+  --m365-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --m365-shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+  --m365-shadow-lg: 0 10px 25px -5px rgba(26, 86, 219, 0.15);
+}
+
+/* Scoped Container & Wrapper */
+.m365-seo-wrapper {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--m365-slate-800);
+  line-height: 1.68;
+  background-color: var(--m365-white);
+  padding: 0;
+  margin: 0;
+}
+
+.m365-seo-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* AEO Direct-Answer Quick Summary Box */
+.m365-seo-aeo-box {
+  background: linear-gradient(135deg, #f0fdfa 0%, #eff6ff 100%);
+  border: 1.5px solid #bfdbfe;
+  border-left: 6px solid var(--m365-primary);
+  border-radius: var(--m365-radius-lg);
+  padding: 28px 32px;
+  margin: 32px auto 48px;
+  box-shadow: var(--m365-shadow-md);
+}
+
+.m365-seo-aeo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 14px;
+  background: var(--m365-primary);
+  color: var(--m365-white);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 9999px;
+  margin-bottom: 14px;
+}
+
+.m365-seo-aeo-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--m365-slate-900);
+  margin: 0 0 10px;
+}
+
+.m365-seo-aeo-text {
+  font-size: 1.05rem;
+  color: var(--m365-slate-700);
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.m365-seo-aeo-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(191, 219, 254, 0.6);
+}
+
+.m365-seo-aeo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--m365-primary);
+  background: var(--m365-white);
+  border: 1px solid #cbd5e1;
+  padding: 5px 12px;
+  border-radius: 9999px;
+}
+
+/* Section Common Styling */
+.m365-seo-section {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--m365-slate-200);
+}
+
+.m365-seo-section:nth-child(even) {
+  background-color: var(--m365-slate-50);
+}
+
+.m365-seo-section-header {
+  text-align: center;
+  max-width: 860px;
+  margin: 0 auto 44px;
+}
+
+.m365-seo-eyebrow {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--m365-primary);
+  background: rgba(26, 86, 219, 0.08);
+  padding: 4px 14px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+
+.m365-seo-h2 {
+  font-size: 2.15rem;
+  font-weight: 850;
+  color: var(--m365-slate-900);
+  line-height: 1.22;
+  margin: 0 0 14px;
+}
+
+.m365-seo-lead {
+  font-size: 1.12rem;
+  color: var(--m365-slate-600);
+  line-height: 1.68;
+  margin: 0;
+}
+
+/* Feature Grid & Cards */
+.m365-seo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.m365-seo-card {
+  background: var(--m365-white);
+  border: 1px solid var(--m365-slate-200);
+  border-radius: var(--m365-radius-lg);
+  padding: 30px;
+  box-shadow: var(--m365-shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.m365-seo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--m365-shadow-md);
+  border-color: #93c5fd;
+}
+
+.m365-seo-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--m365-radius-md);
+  background: linear-gradient(135deg, rgba(26, 86, 219, 0.1) 0%, rgba(13, 148, 136, 0.1) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+}
+
+.m365-seo-card-title {
+  font-size: 1.22rem;
+  font-weight: 750;
+  color: var(--m365-slate-900);
+  margin: 0 0 10px;
+}
+
+.m365-seo-card-text {
+  font-size: 0.98rem;
+  color: var(--m365-slate-600);
+  line-height: 1.65;
+  margin: 0 0 14px;
+}
+
+.m365-seo-card-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.m365-seo-card-bullets li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.92rem;
+  color: var(--m365-slate-700);
+  margin-bottom: 6px;
+}
+
+.m365-seo-card-bullets li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--m365-teal);
+  font-weight: 800;
+}
+
+/* Image Showcase Block */
+.m365-seo-media-block {
+  margin: 40px auto;
+  text-align: center;
+  background: var(--m365-white);
+  border: 1px solid var(--m365-slate-200);
+  border-radius: var(--m365-radius-xl);
+  padding: 24px;
+  box-shadow: var(--m365-shadow-md);
+}
+
+.m365-seo-img {
+  width: 100%;
+  max-width: 940px;
+  height: auto;
+  border-radius: var(--m365-radius-md);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  display: inline-block;
+}
+
+.m365-seo-caption {
+  font-size: 0.9rem;
+  color: var(--m365-slate-500);
+  margin-top: 14px;
+  font-weight: 600;
+}
+
+/* GEO Comparison Table */
+.m365-seo-table-wrapper {
+  overflow-x: auto;
+  margin: 36px 0;
+  background: var(--m365-white);
+  border: 1px solid var(--m365-slate-200);
+  border-radius: var(--m365-radius-lg);
+  box-shadow: var(--m365-shadow-sm);
+}
+
+.m365-seo-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.96rem;
+}
+
+.m365-seo-table th {
+  background: var(--m365-slate-900);
+  color: var(--m365-white);
+  padding: 16px 20px;
+  font-weight: 750;
+  font-size: 0.94rem;
+  letter-spacing: 0.02em;
+}
+
+.m365-seo-table th:first-child {
+  border-top-left-radius: var(--m365-radius-lg);
+}
+
+.m365-seo-table th:last-child {
+  border-top-right-radius: var(--m365-radius-lg);
+}
+
+.m365-seo-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--m365-slate-200);
+  vertical-align: top;
+}
+
+.m365-seo-table tr:last-child td {
+  border-bottom: none;
+}
+
+.m365-seo-table tr:hover td {
+  background-color: var(--m365-slate-50);
+}
+
+.m365-seo-col-highlight {
+  background-color: rgba(26, 86, 219, 0.03);
+  font-weight: 600;
+  color: var(--m365-primary-dark);
+}
+
+/* Local Hubs & Anti-Doorway Grid */
+.m365-seo-hubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.m365-seo-hub-item {
+  background: var(--m365-white);
+  border: 1px solid var(--m365-slate-200);
+  border-radius: var(--m365-radius-md);
+  padding: 16px 18px;
+  transition: all 0.2s ease;
+}
+
+.m365-seo-hub-item:hover {
+  border-color: var(--m365-primary);
+  background: var(--m365-slate-50);
+}
+
+.m365-seo-hub-name {
+  font-size: 1.02rem;
+  font-weight: 750;
+  color: var(--m365-slate-900);
+  margin-bottom: 4px;
+}
+
+.m365-seo-hub-desc {
+  font-size: 0.86rem;
+  color: var(--m365-slate-600);
+  line-height: 1.45;
+}
+
+/* FAQ Accordion Section */
+.m365-seo-faq-list {
+  max-width: 920px;
+  margin: 32px auto 0;
+}
+
+.m365-seo-faq-item {
+  border: 1px solid var(--m365-slate-200);
+  border-radius: var(--m365-radius-md);
+  padding: 22px 26px;
+  margin-bottom: 16px;
+  background: var(--m365-white);
+  box-shadow: var(--m365-shadow-sm);
+}
+
+.m365-seo-faq-question {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 1.15rem;
+  font-weight: 750;
+  color: var(--m365-slate-900);
+  margin: 0 0 10px;
+}
+
+.m365-seo-faq-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--m365-primary-light);
+  color: var(--m365-primary);
+  font-weight: 900;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.m365-seo-faq-answer {
+  font-size: 1.01rem;
+  color: var(--m365-slate-600);
+  line-height: 1.68;
+  margin: 0;
+  padding-left: 38px;
+}
+
+/* Call to Action Banner */
+.m365-seo-cta-banner {
+  background: linear-gradient(135deg, var(--m365-primary) 0%, #1e40af 100%);
+  border-radius: var(--m365-radius-xl);
+  padding: 50px 36px;
+  text-align: center;
+  color: var(--m365-white);
+  margin: 60px auto 40px;
+  box-shadow: var(--m365-shadow-lg);
+}
+
+.m365-seo-cta-title {
+  font-size: 2.2rem;
+  font-weight: 850;
+  margin: 0 0 14px;
+  color: var(--m365-white);
+}
+
+.m365-seo-cta-text {
+  font-size: 1.12rem;
+  max-width: 720px;
+  margin: 0 auto 28px;
+  opacity: 0.92;
+  line-height: 1.65;
+}
+
+.m365-seo-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.m365-seo-btn-white {
+  background: var(--m365-white);
+  color: var(--m365-primary);
+  padding: 14px 34px;
+  border-radius: 9999px;
+  font-weight: 800;
+  font-size: 1.02rem;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.m365-seo-btn-white:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+}
+
+.m365-seo-btn-outline {
+  background: transparent;
+  color: var(--m365-white);
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  padding: 14px 32px;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 1.02rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.m365-seo-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Inter-Pillar Navigation Grid */
+.m365-seo-nav-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.m365-seo-nav-link {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--m365-slate-700);
+  background: var(--m365-white);
+  border: 1px solid var(--m365-slate-200);
+  border-radius: 9999px;
+  padding: 7px 16px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.m365-seo-nav-link:hover {
+  background: var(--m365-primary-light);
+  color: var(--m365-primary);
+  border-color: #93c5fd;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  .m365-seo-h2 {
+    font-size: 1.7rem;
+  }
+  .m365-seo-aeo-box {
+    padding: 22px 20px;
+  }
+  .m365-seo-cta-title {
+    font-size: 1.75rem;
+  }
+  .m365-seo-card {
+    padding: 22px;
+  }
+  .m365-seo-faq-answer {
+    padding-left: 0;
+  }
+}
