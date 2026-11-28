@@ -1,40 +1,66 @@
-# Medical365 - Hospital & Clinic Management Software Context
+# Medical365
 
-Medical365 is an elite, cloud-based, ABDM-compliant Hospital Information Management System (HIMS) and Electronic Health Record (EHR) platform specifically architected for the Indian healthcare ecosystem. It provides a full-stack digital backbone for clinics, multi-specialty hospitals, and healthcare chains, focusing on operational efficiency, regulatory compliance, and patient care quality.
+> Medical365 (developed by Chonexa Technologies Pvt. Ltd.) is India's premier ABDM Milestone M1, M2, and M3 certified, DPDP Act 2023 compliant Hospital Management Software (HMS / HIMS) delivering enterprise cloud accessibility and local offline desktop continuity. Designed specifically for Indian healthcare providers, it unites smart OPD queue management, IPD bed allocation, ICU and OT tracking, diagnostic LIS, radiology RIS/PACS, pharmacy inventory, and paperless insurance billing into a single high-performance clinical platform.
 
-## Core Modules & Features
-- **EMR & EHR Systems**: Comprehensive clinical documentation with specialty-specific templates (Cardiology, Pediatrics, etc.).
-- **Revenue Cycle Management (RCM)**: Integrated billing, insurance claims processing, and financial accounting.
-- **Telemedicine Platform**: ABDM-integrated virtual consultation with secure video and e-prescriptions.
-- **Integrated LIMS**: Laboratory Information Management System for automated pathology and diagnostic workflows.
-- **Pharmacy Management**: Inventory tracking, shelf-life management, and integrated retail/in-patient sales.
-- **OPD & Queue Management**: Modular tokens, self-service kiosks, and automated patient flow optimization.
-- **Bed & In-Patient Management**: Real-time ward tracking, nursing station integration, and OT scheduling.
+## Core Solutions
 
-## Compliance & Security
-- **ABDM Integrated**: Certified for M1, M2, and M3 milestones (Health ID, Health Records, Facility Registry).
-- **DPDP Act 2023**: Fully compliant with India's Digital Personal Data Protection Act for health data sovereignty.
-- **EHR Standards**: Adheres to the Ministry of Health and Family Welfare (MoHFW) EHR Standards for India.
-- **ISO 27001 Certified**: Adheres to international standards for information security management systems.
-- **Data Residency**: All sensitive patient data is stored locally in secure Indian data centers.
+- [Hospital Management Software](https://www.medical365.in/hospital-management-software): Enterprise-grade hospital information management system (HIMS) and hospital ERP connecting outpatient, inpatient, ICU, emergency, and financial departments.
+- [HIMS Software India](https://www.medical365.in/hims-software): Full-spectrum Hospital Information Management System engineered for NABH 5th Edition compliance and Ayushman Bharat digital integration.
+- [Clinic Management System](https://www.medical365.in/clinic-management-system): Streamlined clinical practice management software for single-doctor clinics and multi-specialty polyclinics.
+- [Virtual OPD Software](https://www.medical365.in/virtual-opd): Cloud-based outpatient appointment booking, automated token queue management, and integrated tele-consultation platform.
+- [Hospital Pharmacy Software](https://www.medical365.in/pharmacy): Complete in-house pharmacy inventory management, expiry alerts, purchase orders, and barcode billing.
+- [Diagnostic LIS Lab Software](https://www.medical365.in/diagnostic/lims-lab-software): Laboratory information system featuring sample barcoding, bi-directional analyzer interfacing, and instant WhatsApp report delivery.
+- [Radiology RIS & PACS](https://www.medical365.in/ris-pacs): Web DICOM imaging viewer, structured radiological reporting templates, and remote teleradiology collaboration.
+- [Hospital EMR & EHR System](https://www.medical365.in/hospital-management-software): Longitudinal electronic medical records with specialty clinical templates, ICD-10 coding, and AI voice consultation capture.
 
-## Operational Impact (ROI Metrics)
-- **Revenue Acceleration**: 40% faster revenue realization through automated RCM and billing cycles.
-- **Patient Flow**: 30% reduction in patient wait times via smart queue and token management.
-- **Security Reliability**: Zero data breach record; fully audited for DPDP Act 2023 & ISO 27001.
-- **Deployment Velocity**: Rapid go-live in 2-4 weeks with specialized local training teams.
+## Clinical Modules
 
-## Service Areas
-- **Primary Focus**: Rajasthan, India.
-- **Cities Active**: Jaipur, Jodhpur, Udaipur, Kota, Ajmer, Bikaner, Sikar, Alwar, Bhilwara, Pali, Bharatpur, Sri Ganganagar.
-- **Global Availability**: Available as a SaaS solution for healthcare providers across India.
+- [OPD Queue Management](https://www.medical365.in/blogs/opd-queue-management): Digital token calling, waiting time reduction, and multi-specialty doctor roster coordination.
+- [IPD Bed & Ward Care](https://www.medical365.in/hospital-management-software): Real-time interactive bed matrix, digital nursing charts, medication administration records (MAR), and discharge summaries.
+- [ICU & Operation Theater](https://www.medical365.in/hospital-management-software): Perioperative surgical logging, WHO safety checklists, anesthesia records, and emergency crash-cart tracking.
+- [Laboratory Integration](https://www.medical365.in/lab-integration): Interoperable diagnostic engine connecting pathology, biochemistry, and microbiology instruments directly to patient records.
+- [ABHA & ABDM Compliance](https://www.medical365.in/abha): National Ayushman Bharat Digital Mission integration enabling 14-digit ABHA creation, verification, and UHI health record exchange.
+- [Hospital Billing & TPA Desk](https://www.medical365.in/hospital-management-software): Automated cashless insurance pre-authorization, package tariffs, co-pay calculation, and itemized billing.
+- [Telemedicine Platform](https://www.medical365.in/telemedicine): Secure video consultations, e-prescriptions, and digital patient follow-ups accessible from any browser.
 
-## Additional Documentation
-- [Full System Capabilities & Knowledge Base](https://www.medical365.in/llms-full.txt): Deep technical specifications, module breakdowns, and compliance records.
+## Specialty HMS
 
-## Contact Information
-- **Physical Address**: Bhamashah Techno Hub, Sansthan Path, Jhalana Gram, Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar, Jaipur, Rajasthan 302017, India.
-- **Phone**: +91 77919 10007
-- **Email**: info@medical365.in
-- **Website**: https://medical365.in
+- [Eye & Ophthalmology HMS](https://www.medical365.in/ophthalmology-hospital-management-software): Specialty ophthalmic software with vision refraction charts, intraocular pressure tracking, cataract surgery notes, and optical prescription dispensary.
+- [Gynecology & IVF Software](https://www.medical365.in/gynecology-ivf-hospital-management-software): Antenatal care (ANC) records, follicular tracking, delivery notes, neonatal charting, and reproductive medicine cycle management.
+- [Dental Hospital Software](https://www.medical365.in/dental-hospital-management-software): Visual adult and pediatric tooth charting, endodontic procedure history, periodontal tracking, and dental imaging integration.
+- [Multi-Speciality Hospital ERP](https://www.medical365.in/multi-speciality-hospital-erp-software): Enterprise hospital resource planning software for large multi-center healthcare chains with centralized administrative control.
+- [Pediatric Care EHR](https://www.medical365.in/vaccination-tracking): Growth charts, immunization schedules, developmental milestone tracking, and pediatric dosage calculators.
+- [Cardiology EMR & Reporting](https://www.medical365.in/cardiac-risk-scoring): ECG integration, echocardiography report templates, cardiac risk calculators, and catheterization lab logs.
+- [Oncology Care Platform](https://www.medical365.in/cancer-staging): TNM cancer staging, chemotherapy regimen scheduling, radiation oncology tracking, and day-care ward billing.
 
+## Pan-India Hubs
+
+- [Hospital Software Jaipur](https://www.medical365.in/hospital-management-software-jaipur): Leading hospital management software in Jaipur covering Malviya Nagar, Mansarovar, C-Scheme, Tonk Road, and Vaishali Nagar.
+- [Hospital Software Rajasthan](https://www.medical365.in/hospital-management-software-rajasthan): Statewide authority hospital ERP supporting Chiranjeevi, RGHS, and Ayushman Bharat across all 33 districts.
+- [Hospital Software Delhi NCR](https://www.medical365.in/hospital-management-software-delhi-ncr): Comprehensive hospital software across Delhi, New Delhi, Noida, Gurugram, and Faridabad.
+- [Hospital Software Mumbai](https://www.medical365.in/hospital-management-software-mumbai): High-speed hospital management software for Mumbai, Navi Mumbai, and Thane healthcare facilities.
+- [Hospital Software Bengaluru](https://www.medical365.in/hospital-management-software-bengaluru): Tech-first hospital ERP with AI clinical notes and instant ABHA verification for Bengaluru hospitals.
+- [Hospital Software Hyderabad](https://www.medical365.in/hospital-management-software-hyderabad): Multi-specialty hospital management system serving Banjara Hills, Jubilee Hills, and HITEC City medical centers.
+- [Hospital Software Chennai](https://www.medical365.in/hospital-management-software-chennai): World-class hospital ERP for Chennai tertiary care centers, supporting CMCHIS and bilingual medical documentation.
+- [Hospital Software Kolkata](https://www.medical365.in/hospital-management-software-kolkata): Leading healthcare management software for Kolkata and West Bengal with Swasthya Sathi processing.
+- [Hospital Software Pune](https://www.medical365.in/hospital-management-software-pune): Next-generation HIMS for Pune medical hubs with automated MJPJAY and corporate cashless insurance desk.
+- [Hospital Software Ahmedabad](https://www.medical365.in/hospital-management-software-ahmedabad): Comprehensive hospital ERP for Ahmedabad surgical hospitals with PMJAY-MAA integration and offline reliability.
+- [Hospital Software Himachal Pradesh](https://www.medical365.in/hospital-management-software-himachal-pradesh): Dual offline and cloud hospital software serving Shimla, Kullu, Manali, Dharamshala, Solan, Baddi, and Mandi.
+- [Hospital Software Lucknow](https://www.medical365.in/hospital-management-software-lucknow): High-volume district and multi-specialty hospital software across Lucknow and Uttar Pradesh.
+- [Hospital Software Indore](https://www.medical365.in/hospital-management-software-indore): Commercial healthcare ERP for Indore multi-specialty facilities with real-time bed tracking and pharmacy control.
+- [Hospital Software Patna](https://www.medical365.in/hospital-management-software-patna): High-density hospital software for Patna and Bihar managing heavy OPD footfalls and diagnostic reporting.
+- [Hospital Software Chandigarh](https://www.medical365.in/hospital-management-software-chandigarh): Tri-city healthcare ERP managing multi-specialty surgical schedules and paperless ABDM workflows.
+
+## Pricing & Demo
+
+- [Transparent Pricing](https://www.medical365.in/pricing): Simple, transparent plans starting with the Starter Plan at ₹6,000/year for individual clinics up to Bespoke Enterprise Quotes for multi-specialty hospitals.
+- [Book a Live Demo](https://www.medical365.in/book-demo): Schedule a personalized on-site or virtual demonstration with Medical365's clinical solutions specialists.
+
+## Company & Compliance
+
+- [About Medical365](https://www.medical365.in/about): Background on Chonexa Technologies, engineering vision, and clinical transformation milestones across Indian healthcare.
+- [Privacy Policy](https://www.medical365.in/privacy-policy): Detailed security protocols, role-based staff access controls, and patient confidentiality under the DPDP Act 2023.
+- [Terms of Service](https://www.medical365.in/terms-of-service): Enterprise service level agreements (SLA), data protection commitments, and software licensing terms.
+- [ABDM Compliance Guide](https://www.medical365.in/blogs/abha-integration-guide): Technical and operational walkthrough of Ayushman Bharat Digital Mission implementation for healthcare providers.
+- [DPDP Act 2023 Healthcare Guide](https://www.medical365.in/blogs/dpdp-act-2023-hospitals): Essential privacy compliance, patient consent workflows, and penalty safeguards for Indian hospitals.
+- [NABH Compliance Guide](https://www.medical365.in/blogs/nabh-compliance-guide): Digital clinical documentation and audit checklist preparation for NABH 5th Edition hospital accreditation.
