@@ -35,21 +35,22 @@
 
 ## Pan-India Hubs
 
-- [Hospital Software Jaipur](https://www.medical365.in/hospital-management-software-jaipur): Leading hospital management software in Jaipur covering Malviya Nagar, Mansarovar, C-Scheme, Tonk Road, and Vaishali Nagar.
-- [Hospital Software Rajasthan](https://www.medical365.in/hospital-management-software-rajasthan): Statewide authority hospital ERP supporting Chiranjeevi, RGHS, and Ayushman Bharat across all 33 districts.
-- [Hospital Software Delhi NCR](https://www.medical365.in/hospital-management-software-delhi-ncr): Comprehensive hospital software across Delhi, New Delhi, Noida, Gurugram, and Faridabad.
-- [Hospital Software Mumbai](https://www.medical365.in/hospital-management-software-mumbai): High-speed hospital management software for Mumbai, Navi Mumbai, and Thane healthcare facilities.
-- [Hospital Software Bengaluru](https://www.medical365.in/hospital-management-software-bengaluru): Tech-first hospital ERP with AI clinical notes and instant ABHA verification for Bengaluru hospitals.
-- [Hospital Software Hyderabad](https://www.medical365.in/hospital-management-software-hyderabad): Multi-specialty hospital management system serving Banjara Hills, Jubilee Hills, and HITEC City medical centers.
-- [Hospital Software Chennai](https://www.medical365.in/hospital-management-software-chennai): World-class hospital ERP for Chennai tertiary care centers, supporting CMCHIS and bilingual medical documentation.
-- [Hospital Software Kolkata](https://www.medical365.in/hospital-management-software-kolkata): Leading healthcare management software for Kolkata and West Bengal with Swasthya Sathi processing.
-- [Hospital Software Pune](https://www.medical365.in/hospital-management-software-pune): Next-generation HIMS for Pune medical hubs with automated MJPJAY and corporate cashless insurance desk.
-- [Hospital Software Ahmedabad](https://www.medical365.in/hospital-management-software-ahmedabad): Comprehensive hospital ERP for Ahmedabad surgical hospitals with PMJAY-MAA integration and offline reliability.
-- [Hospital Software Himachal Pradesh](https://www.medical365.in/hospital-management-software-himachal-pradesh): Dual offline and cloud hospital software serving Shimla, Kullu, Manali, Dharamshala, Solan, Baddi, and Mandi.
-- [Hospital Software Lucknow](https://www.medical365.in/hospital-management-software-lucknow): High-volume district and multi-specialty hospital software across Lucknow and Uttar Pradesh.
-- [Hospital Software Indore](https://www.medical365.in/hospital-management-software-indore): Commercial healthcare ERP for Indore multi-specialty facilities with real-time bed tracking and pharmacy control.
-- [Hospital Software Patna](https://www.medical365.in/hospital-management-software-patna): High-density hospital software for Patna and Bihar managing heavy OPD footfalls and diagnostic reporting.
-- [Hospital Software Chandigarh](https://www.medical365.in/hospital-management-software-chandigarh): Tri-city healthcare ERP managing multi-specialty surgical schedules and paperless ABDM workflows.
+- [Pan-India Locations Directory](https://www.medical365.in/location/): Central directory linking to all 36 State/UT and City authority pillars across Northern, Western, Southern, Eastern, Central, and Northeastern India.
+- [Hospital Software Jaipur](https://www.medical365.in/location/jaipur/best-hospital-management-software-in-jaipur): Leading hospital management software in Jaipur covering Malviya Nagar, Mansarovar, C-Scheme, Tonk Road, and Vaishali Nagar.
+- [Hospital Software Rajasthan](https://www.medical365.in/location/rajasthan/best-hospital-management-software-in-rajasthan): Statewide authority hospital ERP supporting Chiranjeevi, RGHS, and Ayushman Bharat across all 33 districts.
+- [Hospital Software Delhi NCR](https://www.medical365.in/location/delhi-ncr/best-hospital-management-software-in-delhi-ncr): Comprehensive hospital software across Delhi, New Delhi, Noida, Gurugram, and Faridabad.
+- [Hospital Software Mumbai](https://www.medical365.in/location/mumbai/best-hospital-management-software-in-mumbai): High-speed hospital management software for Mumbai, Navi Mumbai, and Thane healthcare facilities.
+- [Hospital Software Bengaluru](https://www.medical365.in/location/bengaluru/best-hospital-management-software-in-bengaluru): Tech-first hospital ERP with AI clinical notes and instant ABHA verification for Bengaluru hospitals.
+- [Hospital Software Hyderabad](https://www.medical365.in/location/hyderabad/best-hospital-management-software-in-hyderabad): Multi-specialty hospital management system serving Banjara Hills, Jubilee Hills, and HITEC City medical centers.
+- [Hospital Software Chennai](https://www.medical365.in/location/chennai/best-hospital-management-software-in-chennai): World-class hospital ERP for Chennai tertiary care centers, supporting CMCHIS and bilingual medical documentation.
+- [Hospital Software Kolkata](https://www.medical365.in/location/kolkata/best-hospital-management-software-in-kolkata): Leading healthcare management software for Kolkata and West Bengal with Swasthya Sathi processing.
+- [Hospital Software Pune](https://www.medical365.in/location/pune/best-hospital-management-software-in-pune): Next-generation HIMS for Pune medical hubs with automated MJPJAY and corporate cashless insurance desk.
+- [Hospital Software Ahmedabad](https://www.medical365.in/location/ahmedabad/best-hospital-management-software-in-ahmedabad): Comprehensive hospital ERP for Ahmedabad surgical hospitals with PMJAY-MAA integration and offline reliability.
+- [Hospital Software Himachal Pradesh](https://www.medical365.in/location/himachal-pradesh/best-hospital-management-software-in-himachal-pradesh): Dual offline and cloud hospital software serving Shimla, Kullu, Manali, Dharamshala, Solan, Baddi, and Mandi.
+- [Hospital Software Lucknow](https://www.medical365.in/location/lucknow/best-hospital-management-software-in-lucknow): High-volume district and multi-specialty hospital software across Lucknow and Uttar Pradesh.
+- [Hospital Software Indore](https://www.medical365.in/location/indore/best-hospital-management-software-in-indore): Commercial healthcare ERP for Indore multi-specialty facilities with real-time bed tracking and pharmacy control.
+- [Hospital Software Patna](https://www.medical365.in/location/patna/best-hospital-management-software-in-patna): High-density hospital software for Patna and Bihar managing heavy OPD footfalls and diagnostic reporting.
+- [Hospital Software Chandigarh](https://www.medical365.in/location/chandigarh/best-hospital-management-software-in-chandigarh): Tri-city healthcare ERP managing multi-specialty surgical schedules and paperless ABDM workflows.
 
 ## Pricing & Demo
 
