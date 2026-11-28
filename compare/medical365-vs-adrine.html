@@ -50,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -93,19 +93,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "price": "0",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "240"
       }
     },
     {
-      "@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can historical patient records and billing ledgers be transferred from Adrine?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our automated migration scripts safely extract patient files, outstanding balance ledgers, and past visit summaries, ensuring zero data loss during cutover."}},{"@type":"Question","name":"How does Medical365 operate when clinic internet connections fail?","acceptedAnswer":{"@type":"Answer","text":"Unlike purely browser-dependent tools, Medical365 features local caching and automatic offline recovery, allowing staff to chart and bill without interruption."}},{"@type":"Question","name":"Is Medical365 officially compliant with Ayushman Bharat (ABDM) standards?","acceptedAnswer":{"@type":"Answer","text":"Yes. Medical365 is fully certified for M1, M2, and M3 milestones of the Ayushman Bharat Digital Mission, enabling instant ABHA linking and health record exchanges."}},{"@type":"Question","name":"How long does the complete migration process from Adrine typically take?","acceptedAnswer":{"@type":"Answer","text":"Most outpatient clinics and mid-sized nursing homes complete data mapping, team training, and full transition within 3 to 7 business days."}}]
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can historical patient records and billing ledgers be transferred from Adrine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our automated migration scripts safely extract patient files, outstanding balance ledgers, and past visit summaries, ensuring zero data loss during cutover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Medical365 operate when clinic internet connections fail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlike purely browser-dependent tools, Medical365 features local caching and automatic offline recovery, allowing staff to chart and bill without interruption."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Medical365 officially compliant with Ayushman Bharat (ABDM) standards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 is fully certified for M1, M2, and M3 milestones of the Ayushman Bharat Digital Mission, enabling instant ABHA linking and health record exchanges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the complete migration process from Adrine typically take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most outpatient clinics and mid-sized nursing homes complete data mapping, team training, and full transition within 3 to 7 business days."
+          }
+        }
+      ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->

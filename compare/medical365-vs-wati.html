@@ -50,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -93,19 +93,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "price": "0",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "240"
       }
     },
     {
-      "@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do clinics choose Medical365 instead of pairing WATI with an external clinic software?","acceptedAnswer":{"@type":"Answer","text":"Pairing generic tools requires paying multiple subscriptions and dealing with brittle API integrations. Medical365 delivers native, seamless WhatsApp clinical messaging out of the box."}},{"@type":"Question","name":"What types of automated WhatsApp messages does Medical365 send?","acceptedAnswer":{"@type":"Answer","text":"Medical365 sends booking confirmations, morning appointment reminders, live token callouts, digitally signed prescriptions, lab reports, and payment links."}},{"@type":"Question","name":"Can patients book appointments directly through WhatsApp with Medical365?","acceptedAnswer":{"@type":"Answer","text":"Yes. Medical365 includes an intelligent WhatsApp booking bot that allows patients to select doctor slots and confirm appointments automatically."}},{"@type":"Question","name":"Is patient health information sent over WhatsApp secure and compliant?","acceptedAnswer":{"@type":"Answer","text":"Yes. All sensitive health documents are delivered via encrypted, password-protected or OTP-verified access links complying with DPDP Act 2023 standards."}}]
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do clinics choose Medical365 instead of pairing WATI with an external clinic software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pairing generic tools requires paying multiple subscriptions and dealing with brittle API integrations. Medical365 delivers native, seamless WhatsApp clinical messaging out of the box."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of automated WhatsApp messages does Medical365 send?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 sends booking confirmations, morning appointment reminders, live token callouts, digitally signed prescriptions, lab reports, and payment links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can patients book appointments directly through WhatsApp with Medical365?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 includes an intelligent WhatsApp booking bot that allows patients to select doctor slots and confirm appointments automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is patient health information sent over WhatsApp secure and compliant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All sensitive health documents are delivered via encrypted, password-protected or OTP-verified access links complying with DPDP Act 2023 standards."
+          }
+        }
+      ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->

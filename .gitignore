@@ -1,2 +1,6 @@
 node_modules/
 data/leads.json
+tools/
+scratch/
+inventory_cache.json
+

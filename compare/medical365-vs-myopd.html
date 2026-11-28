@@ -50,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -93,19 +93,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "price": "0",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "240"
       }
     },
     {
-      "@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do clinics upgrade from MyOPD to Medical365?","acceptedAnswer":{"@type":"Answer","text":"Clinics switch when expanding beyond a single doctor or when adding receptionists, nursing staff, pharmacies, or inpatient beds that desktop software cannot coordinate."}},{"@type":"Question","name":"Can past patient records and prescription histories be imported from MyOPD?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our data engineers extract your local MyOPD patient database, past clinical consultation summaries, and contact directories into Medical365 without loss."}},{"@type":"Question","name":"Does Medical365 work if our clinic loses internet connectivity?","acceptedAnswer":{"@type":"Answer","text":"Yes. Medical365 features a robust offline-first synchronization engine that caches active consultations locally and syncs automatically when connectivity returns."}},{"@type":"Question","name":"How does Medical365 manage pharmacy inventory compared to MyOPD?","acceptedAnswer":{"@type":"Answer","text":"Medical365 includes a hospital-grade pharmacy module with batch-level expiry tracking, automated purchase orders, and direct bedside requisitioning."}}]
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do clinics upgrade from MyOPD to Medical365?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clinics switch when expanding beyond a single doctor or when adding receptionists, nursing staff, pharmacies, or inpatient beds that desktop software cannot coordinate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can past patient records and prescription histories be imported from MyOPD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our data engineers extract your local MyOPD patient database, past clinical consultation summaries, and contact directories into Medical365 without loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Medical365 work if our clinic loses internet connectivity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 features a robust offline-first synchronization engine that caches active consultations locally and syncs automatically when connectivity returns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Medical365 manage pharmacy inventory compared to MyOPD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 includes a hospital-grade pharmacy module with batch-level expiry tracking, automated purchase orders, and direct bedside requisitioning."
+          }
+        }
+      ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->

@@ -74,152 +74,175 @@
 
     <!-- JSON-LD Comprehensive Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "SoftwareApplication",
+      "@id": "https://www.medical365.in/administrative/revenue-cycle-management-billing#software",
+      "name": "Medical365 Hospital Revenue Cycle Management & Billing",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
+      "description": "Enterprise cloud hospital billing and Revenue Cycle Management (RCM) system engineered for Indian healthcare. Handles multi-tier tariffs, automated TPA cashless pre-authorization, NHCX exchange connectivity, and GST-compliant invoicing.",
+      "url": "https://www.medical365.in/administrative/revenue-cycle-management-billing",
+      "author": {
+        "@id": "https://www.medical365.in/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://www.medical365.in/#organization"
+        }
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.medical365.in/#organization",
+      "name": "Medical365 - Chonexa Technologies Pvt Ltd",
+      "url": "https://www.medical365.in/",
+      "logo": "https://www.medical365.in/medical365logo1.png",
+      "image": "https://www.medical365.in/img/redesign/rcm_icon_3d_1775221290252.webp",
+      "telephone": "+91-7791910007",
+      "email": "support@medical365.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "postalCode": "302017",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "26.8528",
+        "longitude": "75.8054"
+      },
+      "areaServed": [
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://www.medical365.in/administrative/revenue-cycle-management-billing#software",
-          "name": "Medical365 Hospital Revenue Cycle Management & Billing",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
-          "description": "Enterprise cloud hospital billing and Revenue Cycle Management (RCM) system engineered for Indian healthcare. Handles multi-tier tariffs, automated TPA cashless pre-authorization, NHCX exchange connectivity, and GST-compliant invoicing.",
-          "url": "https://www.medical365.in/administrative/revenue-cycle-management-billing",
-          "author": {
-            "@id": "https://www.medical365.in/#organization"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
-            "availability": "https://schema.org/InStock",
-            "seller": {
-              "@id": "https://www.medical365.in/#organization"
-            }
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "151",
-            "bestRating": "5",
-            "worstRating": "1"
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "State",
+          "name": "Rajasthan"
+        },
+        {
+          "@type": "State",
+          "name": "Delhi"
+        },
+        {
+          "@type": "State",
+          "name": "Maharashtra"
+        },
+        {
+          "@type": "State",
+          "name": "Karnataka"
+        },
+        {
+          "@type": "State",
+          "name": "Gujarat"
+        },
+        {
+          "@type": "State",
+          "name": "Uttar Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Tamil Nadu"
+        },
+        {
+          "@type": "State",
+          "name": "Madhya Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Telangana"
+        }
+      ],
+      "priceRange": "₹₹",
+      "sameAs": [
+        "https://www.linkedin.com/company/medical365/",
+        "https://x.com/medical_365",
+        "https://www.facebook.com/medical365HMS/",
+        "https://www.youtube.com/@Medical365-HMS"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.medical365.in/administrative/revenue-cycle-management-billing#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.medical365.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Administrative",
+          "item": "https://www.medical365.in/revenue-cycle-management"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Revenue Cycle Management & Billing",
+          "item": "https://www.medical365.in/administrative/revenue-cycle-management-billing"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.medical365.in/administrative/revenue-cycle-management-billing#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Medical365 streamline TPA and cashless insurance processing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 features a dedicated TPA Insurance Desk that manages digital pre-authorizations, query resolutions, interim approvals, and final discharge summaries for Star Health, Medi Assist, ICICI Lombard, Vidal Health, Paramount, and all major Indian insurers. It reduces cashless claim approval wait times from 6 hours to under 45 minutes."
           }
         },
         {
-          "@type": "LocalBusiness",
-          "@id": "https://www.medical365.in/#organization",
-          "name": "Medical365 - Chonexa Technologies Pvt Ltd",
-          "url": "https://www.medical365.in/",
-          "logo": "https://www.medical365.in/medical365logo1.png",
-          "image": "https://www.medical365.in/img/redesign/rcm_icon_3d_1775221290252.webp",
-          "telephone": "+91-7791910007",
-          "email": "support@medical365.in",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
-            "addressLocality": "Jaipur",
-            "addressRegion": "Rajasthan",
-            "postalCode": "302017",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "26.8528",
-            "longitude": "75.8054"
-          },
-          "areaServed": [
-            { "@type": "Country", "name": "India" },
-            { "@type": "State", "name": "Rajasthan" },
-            { "@type": "State", "name": "Delhi" },
-            { "@type": "State", "name": "Maharashtra" },
-            { "@type": "State", "name": "Karnataka" },
-            { "@type": "State", "name": "Gujarat" },
-            { "@type": "State", "name": "Uttar Pradesh" },
-            { "@type": "State", "name": "Tamil Nadu" },
-            { "@type": "State", "name": "Madhya Pradesh" },
-            { "@type": "State", "name": "Telangana" }
-          ],
-          "priceRange": "₹₹",
-          "sameAs": [
-            "https://www.linkedin.com/company/medical365/",
-            "https://x.com/medical_365",
-            "https://www.facebook.com/medical365HMS/",
-            "https://www.youtube.com/@Medical365-HMS"
-          ]
+          "@type": "Question",
+          "name": "Is the billing module integrated with the National Health Claims Exchange (NHCX)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 is designed with native connectors for the National Health Claims Exchange (NHCX) protocol initiated by NHA and IRDAI, facilitating real-time machine-to-machine cashless claim adjudications with standardized FHIR claim profiles."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://www.medical365.in/administrative/revenue-cycle-management-billing#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.medical365.in/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Administrative",
-              "item": "https://www.medical365.in/revenue-cycle-management"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Revenue Cycle Management & Billing",
-              "item": "https://www.medical365.in/administrative/revenue-cycle-management-billing"
-            }
-          ]
+          "@type": "Question",
+          "name": "How does the system prevent hospital revenue leakage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 automatically cross-verifies physician medication orders, OT consumables, nursing procedures, and diagnostic investigations against the final inpatient bill. Unbilled items trigger real-time alerts before a discharge summary can be generated, eliminating unbilled service revenue leakage by up to 98%."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://www.medical365.in/administrative/revenue-cycle-management-billing#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How does Medical365 streamline TPA and cashless insurance processing?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Medical365 features a dedicated TPA Insurance Desk that manages digital pre-authorizations, query resolutions, interim approvals, and final discharge summaries for Star Health, Medi Assist, ICICI Lombard, Vidal Health, Paramount, and all major Indian insurers. It reduces cashless claim approval wait times from 6 hours to under 45 minutes."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is the billing module integrated with the National Health Claims Exchange (NHCX)?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Medical365 is designed with native connectors for the National Health Claims Exchange (NHCX) protocol initiated by NHA and IRDAI, facilitating real-time machine-to-machine cashless claim adjudications with standardized FHIR claim profiles."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does the system prevent hospital revenue leakage?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Medical365 automatically cross-verifies physician medication orders, OT consumables, nursing procedures, and diagnostic investigations against the final inpatient bill. Unbilled items trigger real-time alerts before a discharge summary can be generated, eliminating unbilled service revenue leakage by up to 98%."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does Medical365 support complex surgical package pricing and split billing?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. You can configure multi-tier surgical packages (e.g., Laparoscopic Cholecystectomy, Total Knee Replacement) that bundle room rent, doctor fees, OT charges, and consumable allowances. If a patient exceeds package limits, the software intelligently bifurcates extra charges into co-pay or out-of-pocket bills."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is the billing software compliant with Indian GST laws and accounting exports?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Every pharmacy invoice, inpatient room charge, and corporate billing statement includes appropriate HSN/SAC codes and B2B/B2C GST calculations. Data exports smoothly into Tally, SAP, Marg, and QuickBooks."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Does Medical365 support complex surgical package pricing and split billing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can configure multi-tier surgical packages (e.g., Laparoscopic Cholecystectomy, Total Knee Replacement) that bundle room rent, doctor fees, OT charges, and consumable allowances. If a patient exceeds package limits, the software intelligently bifurcates extra charges into co-pay or out-of-pocket bills."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the billing software compliant with Indian GST laws and accounting exports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every pharmacy invoice, inpatient room charge, and corporate billing statement includes appropriate HSN/SAC codes and B2B/B2C GST calculations. Data exports smoothly into Tally, SAP, Marg, and QuickBooks."
+          }
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         .rcm-hero-gradient {

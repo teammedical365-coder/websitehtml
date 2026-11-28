@@ -50,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -93,19 +93,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "price": "0",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "240"
       }
     },
     {
-      "@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can our clinic migrate patient histories and past appointments from Kivihealth?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our data engineers extract your complete patient database, visit histories, and outstanding billing balances from Kivihealth into Medical365."}},{"@type":"Question","name":"Does Medical365 include automated WhatsApp appointment confirmations like Kivihealth?","acceptedAnswer":{"@type":"Answer","text":"Yes. Medical365 automatically sends branded WhatsApp confirmations, morning reminders, digital prescriptions, and invoice receipts directly to patients."}},{"@type":"Question","name":"How does Medical365 assist multi-specialty polyclinics?","acceptedAnswer":{"@type":"Answer","text":"Medical365 supports independent doctor chambers, custom specialty prescription pads, separate consultation fee schedules, and individual revenue analytics."}},{"@type":"Question","name":"Is Medical365 able to function during internet disconnections?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our offline-first sync architecture caches data locally, ensuring doctors can continue charting prescriptions even during momentary internet drops."}}]
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can our clinic migrate patient histories and past appointments from Kivihealth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our data engineers extract your complete patient database, visit histories, and outstanding billing balances from Kivihealth into Medical365."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Medical365 include automated WhatsApp appointment confirmations like Kivihealth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 automatically sends branded WhatsApp confirmations, morning reminders, digital prescriptions, and invoice receipts directly to patients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Medical365 assist multi-specialty polyclinics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 supports independent doctor chambers, custom specialty prescription pads, separate consultation fee schedules, and individual revenue analytics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Medical365 able to function during internet disconnections?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our offline-first sync architecture caches data locally, ensuring doctors can continue charting prescriptions even during momentary internet drops."
+          }
+        }
+      ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->

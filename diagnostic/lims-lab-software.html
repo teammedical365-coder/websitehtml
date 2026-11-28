@@ -74,152 +74,175 @@
 
     <!-- JSON-LD Comprehensive Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "SoftwareApplication",
+      "@id": "https://www.medical365.in/diagnostic/lims-lab-software#software",
+      "name": "Medical365 LIMS Diagnostic Laboratory Software",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
+      "description": "NABL-compliant Laboratory Information Management System (LIMS) offering bidirectional analyzer interfacing, automated specimen barcoding, real-time delta checks, and WhatsApp QR report delivery.",
+      "url": "https://www.medical365.in/diagnostic/lims-lab-software",
+      "author": {
+        "@id": "https://www.medical365.in/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://www.medical365.in/#organization"
+        }
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.medical365.in/#organization",
+      "name": "Medical365 - Chonexa Technologies Pvt Ltd",
+      "url": "https://www.medical365.in/",
+      "logo": "https://www.medical365.in/medical365logo1.png",
+      "image": "https://www.medical365.in/img/redesign/lab_automation_isometric.webp",
+      "telephone": "+91-7791910007",
+      "email": "support@medical365.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "postalCode": "302017",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "26.8528",
+        "longitude": "75.8054"
+      },
+      "areaServed": [
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://www.medical365.in/diagnostic/lims-lab-software#software",
-          "name": "Medical365 LIMS Diagnostic Laboratory Software",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
-          "description": "NABL-compliant Laboratory Information Management System (LIMS) offering bidirectional analyzer interfacing, automated specimen barcoding, real-time delta checks, and WhatsApp QR report delivery.",
-          "url": "https://www.medical365.in/diagnostic/lims-lab-software",
-          "author": {
-            "@id": "https://www.medical365.in/#organization"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
-            "availability": "https://schema.org/InStock",
-            "seller": {
-              "@id": "https://www.medical365.in/#organization"
-            }
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "136",
-            "bestRating": "5",
-            "worstRating": "1"
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "State",
+          "name": "Rajasthan"
+        },
+        {
+          "@type": "State",
+          "name": "Delhi"
+        },
+        {
+          "@type": "State",
+          "name": "Maharashtra"
+        },
+        {
+          "@type": "State",
+          "name": "Karnataka"
+        },
+        {
+          "@type": "State",
+          "name": "Gujarat"
+        },
+        {
+          "@type": "State",
+          "name": "Uttar Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Tamil Nadu"
+        },
+        {
+          "@type": "State",
+          "name": "Madhya Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Telangana"
+        }
+      ],
+      "priceRange": "₹₹",
+      "sameAs": [
+        "https://www.linkedin.com/company/medical365/",
+        "https://x.com/medical_365",
+        "https://www.facebook.com/medical365HMS/",
+        "https://www.youtube.com/@Medical365-HMS"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.medical365.in/diagnostic/lims-lab-software#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.medical365.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Diagnostic",
+          "item": "https://www.medical365.in/lims"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "LIMS Lab Software",
+          "item": "https://www.medical365.in/diagnostic/lims-lab-software"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.medical365.in/diagnostic/lims-lab-software#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is bidirectional analyzer interfacing in Medical365 LIMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bidirectional interfacing allows the LIMS to transmit test worklists directly to medical lab analyzers (via ASTM/HL7 protocols) and automatically fetch analyzed results without manual data entry. This eliminates transcription typos, accelerates report generation by 80%, and guarantees absolute clinical data integrity."
           }
         },
         {
-          "@type": "LocalBusiness",
-          "@id": "https://www.medical365.in/#organization",
-          "name": "Medical365 - Chonexa Technologies Pvt Ltd",
-          "url": "https://www.medical365.in/",
-          "logo": "https://www.medical365.in/medical365logo1.png",
-          "image": "https://www.medical365.in/img/redesign/lab_automation_isometric.webp",
-          "telephone": "+91-7791910007",
-          "email": "support@medical365.in",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
-            "addressLocality": "Jaipur",
-            "addressRegion": "Rajasthan",
-            "postalCode": "302017",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "26.8528",
-            "longitude": "75.8054"
-          },
-          "areaServed": [
-            { "@type": "Country", "name": "India" },
-            { "@type": "State", "name": "Rajasthan" },
-            { "@type": "State", "name": "Delhi" },
-            { "@type": "State", "name": "Maharashtra" },
-            { "@type": "State", "name": "Karnataka" },
-            { "@type": "State", "name": "Gujarat" },
-            { "@type": "State", "name": "Uttar Pradesh" },
-            { "@type": "State", "name": "Tamil Nadu" },
-            { "@type": "State", "name": "Madhya Pradesh" },
-            { "@type": "State", "name": "Telangana" }
-          ],
-          "priceRange": "₹₹",
-          "sameAs": [
-            "https://www.linkedin.com/company/medical365/",
-            "https://x.com/medical_365",
-            "https://www.facebook.com/medical365HMS/",
-            "https://www.youtube.com/@Medical365-HMS"
-          ]
+          "@type": "Question",
+          "name": "Which clinical analyzer brands are compatible with Medical365 LIMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 interfaces with over 150 leading clinical chemistry, hematology, immunology, and coagulation analyzers including Roche (Cobas), Abbott (Architect), Mindray, Sysmex, Beckman Coulter, Siemens, Bio-Rad, Horiba, Erba, and Transasia."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://www.medical365.in/diagnostic/lims-lab-software#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.medical365.in/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Diagnostic",
-              "item": "https://www.medical365.in/lims"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "LIMS Lab Software",
-              "item": "https://www.medical365.in/diagnostic/lims-lab-software"
-            }
-          ]
+          "@type": "Question",
+          "name": "How does Medical365 support NABL accreditation compliance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The software includes automated Levey-Jennings (LJ) quality control charts, Westgard multi-rule violation alerts, equipment calibration logs, sample rejection tracking, turnaround time (TAT) monitoring, and tamper-proof electronic pathologist authorization."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://www.medical365.in/diagnostic/lims-lab-software#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is bidirectional analyzer interfacing in Medical365 LIMS?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Bidirectional interfacing allows the LIMS to transmit test worklists directly to medical lab analyzers (via ASTM/HL7 protocols) and automatically fetch analyzed results without manual data entry. This eliminates transcription typos, accelerates report generation by 80%, and guarantees absolute clinical data integrity."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Which clinical analyzer brands are compatible with Medical365 LIMS?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Medical365 interfaces with over 150 leading clinical chemistry, hematology, immunology, and coagulation analyzers including Roche (Cobas), Abbott (Architect), Mindray, Sysmex, Beckman Coulter, Siemens, Bio-Rad, Horiba, Erba, and Transasia."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does Medical365 support NABL accreditation compliance?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The software includes automated Levey-Jennings (LJ) quality control charts, Westgard multi-rule violation alerts, equipment calibration logs, sample rejection tracking, turnaround time (TAT) monitoring, and tamper-proof electronic pathologist authorization."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can patients download diagnostic reports via WhatsApp and QR codes?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Upon pathologist verification, a secure PDF with the lab's accredited header, digital signature, and verification QR code is immediately sent via WhatsApp and SMS to the patient and referring doctor."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does the system manage B2B collection centers and doctor commissions?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Medical365 features a complete multi-tier commercial management suite for B2B collection franchises, sample batch tracking, customized price lists, wallet balances, referral accounting, and GST-compliant invoicing."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Can patients download diagnostic reports via WhatsApp and QR codes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Upon pathologist verification, a secure PDF with the lab's accredited header, digital signature, and verification QR code is immediately sent via WhatsApp and SMS to the patient and referring doctor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the system manage B2B collection centers and doctor commissions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 features a complete multi-tier commercial management suite for B2B collection franchises, sample batch tracking, customized price lists, wallet balances, referral accounting, and GST-compliant invoicing."
+          }
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         .lims-hero-gradient {

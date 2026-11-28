@@ -74,152 +74,175 @@
 
     <!-- JSON-LD Comprehensive Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "SoftwareApplication",
+      "@id": "https://www.medical365.in/solutions/electronic-medical-records-emr#software",
+      "name": "Medical365 AI Electronic Medical Records (EMR/EHR)",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
+      "description": "Next-generation cloud EMR/EHR system featuring an ambient AI clinical scribe, 40+ specialty templates, drug-drug interaction safeguards, automated WhatsApp prescription delivery, and full NABH compliance.",
+      "url": "https://www.medical365.in/solutions/electronic-medical-records-emr",
+      "author": {
+        "@id": "https://www.medical365.in/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://www.medical365.in/#organization"
+        }
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.medical365.in/#organization",
+      "name": "Medical365 - Chonexa Technologies Pvt Ltd",
+      "url": "https://www.medical365.in/",
+      "logo": "https://www.medical365.in/medical365logo1.png",
+      "image": "https://www.medical365.in/img/redesign/emr_icon_3d_1775221267246.webp",
+      "telephone": "+91-7791910007",
+      "email": "support@medical365.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "postalCode": "302017",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "26.8528",
+        "longitude": "75.8054"
+      },
+      "areaServed": [
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://www.medical365.in/solutions/electronic-medical-records-emr#software",
-          "name": "Medical365 AI Electronic Medical Records (EMR/EHR)",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
-          "description": "Next-generation cloud EMR/EHR system featuring an ambient AI clinical scribe, 40+ specialty templates, drug-drug interaction safeguards, automated WhatsApp prescription delivery, and full NABH compliance.",
-          "url": "https://www.medical365.in/solutions/electronic-medical-records-emr",
-          "author": {
-            "@id": "https://www.medical365.in/#organization"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
-            "availability": "https://schema.org/InStock",
-            "seller": {
-              "@id": "https://www.medical365.in/#organization"
-            }
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "142",
-            "bestRating": "5",
-            "worstRating": "1"
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "State",
+          "name": "Rajasthan"
+        },
+        {
+          "@type": "State",
+          "name": "Delhi"
+        },
+        {
+          "@type": "State",
+          "name": "Maharashtra"
+        },
+        {
+          "@type": "State",
+          "name": "Karnataka"
+        },
+        {
+          "@type": "State",
+          "name": "Gujarat"
+        },
+        {
+          "@type": "State",
+          "name": "Uttar Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Tamil Nadu"
+        },
+        {
+          "@type": "State",
+          "name": "Madhya Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Telangana"
+        }
+      ],
+      "priceRange": "₹₹",
+      "sameAs": [
+        "https://www.linkedin.com/company/medical365/",
+        "https://x.com/medical_365",
+        "https://www.facebook.com/medical365HMS/",
+        "https://www.youtube.com/@Medical365-HMS"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.medical365.in/solutions/electronic-medical-records-emr#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.medical365.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Solutions",
+          "item": "https://www.medical365.in/hims-software"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Electronic Medical Records (EMR)",
+          "item": "https://www.medical365.in/solutions/electronic-medical-records-emr"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.medical365.in/solutions/electronic-medical-records-emr#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Medical365's AI clinical scribe save doctor consultation time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365's integrated AI Clinical Scribe listens to ambient doctor-patient consultations and converts conversational speech into structured clinical SOAP notes (Subjective, Objective, Assessment, Plan) with 99.2% clinical accuracy. Doctors spend up to 70% less time typing on keyboards, allowing them to focus entirely on direct patient care."
           }
         },
         {
-          "@type": "LocalBusiness",
-          "@id": "https://www.medical365.in/#organization",
-          "name": "Medical365 - Chonexa Technologies Pvt Ltd",
-          "url": "https://www.medical365.in/",
-          "logo": "https://www.medical365.in/medical365logo1.png",
-          "image": "https://www.medical365.in/img/redesign/emr_icon_3d_1775221267246.webp",
-          "telephone": "+91-7791910007",
-          "email": "support@medical365.in",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
-            "addressLocality": "Jaipur",
-            "addressRegion": "Rajasthan",
-            "postalCode": "302017",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "26.8528",
-            "longitude": "75.8054"
-          },
-          "areaServed": [
-            { "@type": "Country", "name": "India" },
-            { "@type": "State", "name": "Rajasthan" },
-            { "@type": "State", "name": "Delhi" },
-            { "@type": "State", "name": "Maharashtra" },
-            { "@type": "State", "name": "Karnataka" },
-            { "@type": "State", "name": "Gujarat" },
-            { "@type": "State", "name": "Uttar Pradesh" },
-            { "@type": "State", "name": "Tamil Nadu" },
-            { "@type": "State", "name": "Madhya Pradesh" },
-            { "@type": "State", "name": "Telangana" }
-          ],
-          "priceRange": "₹₹",
-          "sameAs": [
-            "https://www.linkedin.com/company/medical365/",
-            "https://x.com/medical_365",
-            "https://www.facebook.com/medical365HMS/",
-            "https://www.youtube.com/@Medical365-HMS"
-          ]
+          "@type": "Question",
+          "name": "Does Medical365 EMR support specialty-specific clinical templates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 features over 40 pre-configured clinical templates designed for specific medical branches including Cardiology, Pediatrics (with WHO growth charts and immunization tracking), OB-GYN (antenatal care and delivery records), Orthopedics, Ophthalmology (visual acuity and IOP charts), Dermatology, and Oncology."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://www.medical365.in/solutions/electronic-medical-records-emr#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.medical365.in/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Solutions",
-              "item": "https://www.medical365.in/hims-software"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Electronic Medical Records (EMR)",
-              "item": "https://www.medical365.in/solutions/electronic-medical-records-emr"
-            }
-          ]
+          "@type": "Question",
+          "name": "How does the system prevent medication errors and adverse drug reactions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our smart e-prescribing module features a real-time clinical decision support system (CDSS) that alerts physicians to severe drug-drug interactions, duplicate therapies, dosage anomalies, and registered patient drug/food allergies before a prescription is finalized."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://www.medical365.in/solutions/electronic-medical-records-emr#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How does Medical365's AI clinical scribe save doctor consultation time?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Medical365's integrated AI Clinical Scribe listens to ambient doctor-patient consultations and converts conversational speech into structured clinical SOAP notes (Subjective, Objective, Assessment, Plan) with 99.2% clinical accuracy. Doctors spend up to 70% less time typing on keyboards, allowing them to focus entirely on direct patient care."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does Medical365 EMR support specialty-specific clinical templates?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Medical365 features over 40 pre-configured clinical templates designed for specific medical branches including Cardiology, Pediatrics (with WHO growth charts and immunization tracking), OB-GYN (antenatal care and delivery records), Orthopedics, Ophthalmology (visual acuity and IOP charts), Dermatology, and Oncology."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does the system prevent medication errors and adverse drug reactions?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Our smart e-prescribing module features a real-time clinical decision support system (CDSS) that alerts physicians to severe drug-drug interactions, duplicate therapies, dosage anomalies, and registered patient drug/food allergies before a prescription is finalized."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can patients receive their digital prescriptions via WhatsApp and SMS?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. As soon as a doctor signs the e-prescription, an official branded PDF with hospital letterhead, digital signature, and secure QR code is automatically dispatched to the patient's WhatsApp and registered phone number, eliminating illegible paper slips."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is Medical365 EMR compliant with NABH and ABDM digital standards?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Medical365 complies with all NABH digital record documentation benchmarks (audit trails, time stamps, version history, non-erasable doctor notes) and is certified for National Health Authority ABDM M1, M2, and M3 data exchange."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Can patients receive their digital prescriptions via WhatsApp and SMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. As soon as a doctor signs the e-prescription, an official branded PDF with hospital letterhead, digital signature, and secure QR code is automatically dispatched to the patient's WhatsApp and registered phone number, eliminating illegible paper slips."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Medical365 EMR compliant with NABH and ABDM digital standards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 complies with all NABH digital record documentation benchmarks (audit trails, time stamps, version history, non-erasable doctor notes) and is certified for National Health Authority ABDM M1, M2, and M3 data exchange."
+          }
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         .emr-hero-gradient {

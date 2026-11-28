@@ -50,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -93,19 +93,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "price": "0",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "240"
       }
     },
     {
-      "@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the implementation timeline of Medical365 compare to SoftClinic GenX?","acceptedAnswer":{"@type":"Answer","text":"While legacy hospital ERPs like SoftClinic often take 2 to 4 months to deploy, Medical365 achieves full hospital-wide go-live in 7 to 14 business days."}},{"@type":"Question","name":"Can our hospital transfer decades of patient records and financial ledgers from SoftClinic?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our data engineers extract and cleanse legacy databases, migrating patient demographics, historical case notes, and financial archives into Medical365."}},{"@type":"Question","name":"Does Medical365 support NABH audit documentation and reporting?","acceptedAnswer":{"@type":"Answer","text":"Yes. Medical365 includes pre-built NABH clinical safety checklists, medication error reporting, infection control audits, and patient incident logs."}},{"@type":"Question","name":"What happens if our hospital's internet connection experiences an outage?","acceptedAnswer":{"@type":"Answer","text":"Medical365 features an offline-first architecture that caches active clinical sessions locally, automatically re-synchronizing when connectivity restores."}}]
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does the implementation timeline of Medical365 compare to SoftClinic GenX?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While legacy hospital ERPs like SoftClinic often take 2 to 4 months to deploy, Medical365 achieves full hospital-wide go-live in 7 to 14 business days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can our hospital transfer decades of patient records and financial ledgers from SoftClinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our data engineers extract and cleanse legacy databases, migrating patient demographics, historical case notes, and financial archives into Medical365."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Medical365 support NABH audit documentation and reporting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 includes pre-built NABH clinical safety checklists, medication error reporting, infection control audits, and patient incident logs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if our hospital's internet connection experiences an outage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medical365 features an offline-first architecture that caches active clinical sessions locally, automatically re-synchronizing when connectivity restores."
+          }
+        }
+      ]
     }
   ]
 }
-  </script>
+</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->

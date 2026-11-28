@@ -74,152 +74,175 @@
 
     <!-- JSON-LD Comprehensive Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "SoftwareApplication",
+      "@id": "https://www.medical365.in/solutions/abdm-abha-compliant-hims#software",
+      "name": "Medical365 ABDM & ABHA Compliant HIMS",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
+      "description": "Government-certified ABDM Milestone 1, 2 & 3 compliant Hospital Information Management System supporting instant ABHA ID creation, FHIR R4 clinical data exchange, and NHA DHIS incentive claims.",
+      "url": "https://www.medical365.in/solutions/abdm-abha-compliant-hims",
+      "author": {
+        "@id": "https://www.medical365.in/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://www.medical365.in/#organization"
+        }
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.medical365.in/#organization",
+      "name": "Medical365 - Chonexa Technologies Pvt Ltd",
+      "url": "https://www.medical365.in/",
+      "logo": "https://www.medical365.in/medical365logo1.png",
+      "image": "https://www.medical365.in/img/redesign/secure_cloud_isometric.webp",
+      "telephone": "+91-7791910007",
+      "email": "support@medical365.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "postalCode": "302017",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "26.8528",
+        "longitude": "75.8054"
+      },
+      "areaServed": [
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://www.medical365.in/solutions/abdm-abha-compliant-hims#software",
-          "name": "Medical365 ABDM & ABHA Compliant HIMS",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web, Cloud, Windows, macOS, Android, iOS",
-          "description": "Government-certified ABDM Milestone 1, 2 & 3 compliant Hospital Information Management System supporting instant ABHA ID creation, FHIR R4 clinical data exchange, and NHA DHIS incentive claims.",
-          "url": "https://www.medical365.in/solutions/abdm-abha-compliant-hims",
-          "author": {
-            "@id": "https://www.medical365.in/#organization"
-          },
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR",
-            "availability": "https://schema.org/InStock",
-            "seller": {
-              "@id": "https://www.medical365.in/#organization"
-            }
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "128",
-            "bestRating": "5",
-            "worstRating": "1"
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "State",
+          "name": "Rajasthan"
+        },
+        {
+          "@type": "State",
+          "name": "Delhi"
+        },
+        {
+          "@type": "State",
+          "name": "Maharashtra"
+        },
+        {
+          "@type": "State",
+          "name": "Karnataka"
+        },
+        {
+          "@type": "State",
+          "name": "Gujarat"
+        },
+        {
+          "@type": "State",
+          "name": "Uttar Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Tamil Nadu"
+        },
+        {
+          "@type": "State",
+          "name": "Madhya Pradesh"
+        },
+        {
+          "@type": "State",
+          "name": "Telangana"
+        }
+      ],
+      "priceRange": "₹₹",
+      "sameAs": [
+        "https://www.linkedin.com/company/medical365/",
+        "https://x.com/medical_365",
+        "https://www.facebook.com/medical365HMS/",
+        "https://www.youtube.com/@Medical365-HMS"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.medical365.in/solutions/abdm-abha-compliant-hims#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.medical365.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Solutions",
+          "item": "https://www.medical365.in/hims-software"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ABDM & ABHA Compliant HIMS",
+          "item": "https://www.medical365.in/solutions/abdm-abha-compliant-hims"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.medical365.in/solutions/abdm-abha-compliant-hims#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is ABDM compliance in hospital management software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ABDM (Ayushman Bharat Digital Mission) compliance means that hospital software adheres to National Health Authority (NHA) standards. It enables seamless integration with the ABHA system for patient identification, Health Facility Registry (HFR), Health Professional Registry (HPR), and standardized FHIR R4 interoperable data exchange across India."
           }
         },
         {
-          "@type": "LocalBusiness",
-          "@id": "https://www.medical365.in/#organization",
-          "name": "Medical365 - Chonexa Technologies Pvt Ltd",
-          "url": "https://www.medical365.in/",
-          "logo": "https://www.medical365.in/medical365logo1.png",
-          "image": "https://www.medical365.in/img/redesign/secure_cloud_isometric.webp",
-          "telephone": "+91-7791910007",
-          "email": "support@medical365.in",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Bhamashah Techno Hub Sansthan Path, Jhalana Gram, Malviya Nagar",
-            "addressLocality": "Jaipur",
-            "addressRegion": "Rajasthan",
-            "postalCode": "302017",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "26.8528",
-            "longitude": "75.8054"
-          },
-          "areaServed": [
-            { "@type": "Country", "name": "India" },
-            { "@type": "State", "name": "Rajasthan" },
-            { "@type": "State", "name": "Delhi" },
-            { "@type": "State", "name": "Maharashtra" },
-            { "@type": "State", "name": "Karnataka" },
-            { "@type": "State", "name": "Gujarat" },
-            { "@type": "State", "name": "Uttar Pradesh" },
-            { "@type": "State", "name": "Tamil Nadu" },
-            { "@type": "State", "name": "Madhya Pradesh" },
-            { "@type": "State", "name": "Telangana" }
-          ],
-          "priceRange": "₹₹",
-          "sameAs": [
-            "https://www.linkedin.com/company/medical365/",
-            "https://x.com/medical_365",
-            "https://www.facebook.com/medical365HMS/",
-            "https://www.youtube.com/@Medical365-HMS"
-          ]
+          "@type": "Question",
+          "name": "What are ABDM Milestones M1, M2, and M3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Milestone 1 (M1) covers ABHA ID creation, Aadhaar/mobile verification, and QR code scan-and-share for zero-wait OPD registration. Milestone 2 (M2) designates the hospital as a Health Information Provider (HIP) to securely share diagnostic and discharge records. Milestone 3 (M3) designates the hospital as a Health Information User (HIU), enabling doctors to view longitudinal patient medical history with patient digital consent."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://www.medical365.in/solutions/abdm-abha-compliant-hims#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.medical365.in/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Solutions",
-              "item": "https://www.medical365.in/hims-software"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "ABDM & ABHA Compliant HIMS",
-              "item": "https://www.medical365.in/solutions/abdm-abha-compliant-hims"
-            }
-          ]
+          "@type": "Question",
+          "name": "How does Medical365 help hospitals claim ABDM DHIS financial incentives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The National Health Authority offers the Digital Health Incentive Scheme (DHIS), paying hospitals financial incentives (up to ₹4 crore) for transactions linked to ABHA. Medical365 automatically registers eligible ABHA OPD/IPD events and submits compliant transaction logs to the NHA portal so your hospital maximizes incentive payouts without manual bookkeeping."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://www.medical365.in/solutions/abdm-abha-compliant-hims#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is ABDM compliance in hospital management software?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "ABDM (Ayushman Bharat Digital Mission) compliance means that hospital software adheres to National Health Authority (NHA) standards. It enables seamless integration with the ABHA system for patient identification, Health Facility Registry (HFR), Health Professional Registry (HPR), and standardized FHIR R4 interoperable data exchange across India."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are ABDM Milestones M1, M2, and M3?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Milestone 1 (M1) covers ABHA ID creation, Aadhaar/mobile verification, and QR code scan-and-share for zero-wait OPD registration. Milestone 2 (M2) designates the hospital as a Health Information Provider (HIP) to securely share diagnostic and discharge records. Milestone 3 (M3) designates the hospital as a Health Information User (HIU), enabling doctors to view longitudinal patient medical history with patient digital consent."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does Medical365 help hospitals claim ABDM DHIS financial incentives?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The National Health Authority offers the Digital Health Incentive Scheme (DHIS), paying hospitals financial incentives (up to ₹4 crore) for transactions linked to ABHA. Medical365 automatically registers eligible ABHA OPD/IPD events and submits compliant transaction logs to the NHA portal so your hospital maximizes incentive payouts without manual bookkeeping."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is Medical365 compliant with DPDP Act 2023 and healthcare data privacy?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Medical365 is fully compliant with India's Digital Personal Data Protection (DPDP) Act 2023. All patient records, prescriptions, and diagnostic reports are encrypted at rest (AES-256) and in transit (TLS 1.3), hosted on secure Indian cloud infrastructure with granular, consent-driven role-based access control."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How quickly can our hospital integrate ABDM with Medical365?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Because Medical365 has pre-certified NHA sandbox connectors, our team can migrate your existing facility and operationalize ABDM M1, M2, and M3 workflows within 3 to 7 business days, including HFR and HPR registry onboarding."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Is Medical365 compliant with DPDP Act 2023 and healthcare data privacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical365 is fully compliant with India's Digital Personal Data Protection (DPDP) Act 2023. All patient records, prescriptions, and diagnostic reports are encrypted at rest (AES-256) and in transit (TLS 1.3), hosted on secure Indian cloud infrastructure with granular, consent-driven role-based access control."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can our hospital integrate ABDM with Medical365?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because Medical365 has pre-certified NHA sandbox connectors, our team can migrate your existing facility and operationalize ABDM M1, M2, and M3 workflows within 3 to 7 business days, including HFR and HPR registry onboarding."
+          }
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         .spoke-hero-gradient {
