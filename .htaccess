@@ -71,6 +71,19 @@ RewriteRule ^hospital-management-software-baddi(\.html)?$ /location/baddi/best-h
 RewriteRule ^hospital-management-software-mandi(\.html)?$ /location/mandi/best-hospital-management-software-in-mandi [R=301,L]
 RewriteRule ^best-hospital-management-software-rajasthan(\.html)?$ /location/rajasthan/best-hospital-management-software-in-rajasthan [R=301,L]
 
+# ==============================================================================
+# BATCH 2G: 301 REDIRECTS FOR 9 SECONDARY CITY HMS FILES -> NESTED /location/[slug]/
+# ==============================================================================
+RewriteRule ^hospital-management-software-ajmer(\.html)?$ /location/ajmer/best-hospital-management-software-in-ajmer [R=301,L]
+RewriteRule ^hospital-management-software-alwar(\.html)?$ /location/alwar/best-hospital-management-software-in-alwar [R=301,L]
+RewriteRule ^hospital-management-software-bharatpur(\.html)?$ /location/bharatpur/best-hospital-management-software-in-bharatpur [R=301,L]
+RewriteRule ^hospital-management-software-bhilwara(\.html)?$ /location/bhilwara/best-hospital-management-software-in-bhilwara [R=301,L]
+RewriteRule ^hospital-management-software-bikaner(\.html)?$ /location/bikaner/best-hospital-management-software-in-bikaner [R=301,L]
+RewriteRule ^hospital-management-software-nashik(\.html)?$ /location/nashik/best-hospital-management-software-in-nashik [R=301,L]
+RewriteRule ^hospital-management-software-pali(\.html)?$ /location/pali/best-hospital-management-software-in-pali [R=301,L]
+RewriteRule ^hospital-management-software-sikar(\.html)?$ /location/sikar/best-hospital-management-software-in-sikar [R=301,L]
+RewriteRule ^hospital-management-software-sri-ganganagar(\.html)?$ /location/sri-ganganagar/best-hospital-management-software-in-sri-ganganagar [R=301,L]
+
 # 2. Redirect external .html requests to the clean, extensionless URL
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^\ ]+)\.html
 RewriteRule ^/?(.*)\.html$ /$1 [L,R=301]
