@@ -61,7 +61,7 @@
   gap: 8px;
   padding: 4px 14px;
   background: var(--m365-primary);
-  color: var(--m365-white);
+  color: #ffffff !important;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.05em;
@@ -73,13 +73,13 @@
 .m365-seo-aeo-title {
   font-size: 1.25rem;
   font-weight: 800;
-  color: var(--m365-slate-900);
+  color: var(--m365-slate-900) !important;
   margin: 0 0 10px;
 }
 
 .m365-seo-aeo-text {
   font-size: 1.05rem;
-  color: var(--m365-slate-700);
+  color: var(--m365-slate-800) !important;
   line-height: 1.7;
   margin: 0 0 16px;
 }
@@ -267,7 +267,7 @@
 
 .m365-seo-table th {
   background: var(--m365-slate-900);
-  color: var(--m365-white);
+  color: #ffffff !important;
   padding: 16px 20px;
   font-weight: 750;
   font-size: 0.94rem;
@@ -389,23 +389,26 @@
   border-radius: var(--m365-radius-xl);
   padding: 50px 36px;
   text-align: center;
-  color: var(--m365-white);
+  color: #ffffff !important;
   margin: 60px auto 40px;
   box-shadow: var(--m365-shadow-lg);
 }
 
+.m365-seo-cta-banner h2,
+.m365-seo-cta-banner h3,
 .m365-seo-cta-title {
   font-size: 2.2rem;
   font-weight: 850;
   margin: 0 0 14px;
-  color: var(--m365-white);
+  color: #ffffff !important;
 }
 
+.m365-seo-cta-banner p,
 .m365-seo-cta-text {
   font-size: 1.12rem;
   max-width: 720px;
   margin: 0 auto 28px;
-  opacity: 0.92;
+  color: rgba(255, 255, 255, 0.96) !important;
   line-height: 1.65;
 }
 
@@ -417,26 +420,27 @@
 }
 
 .m365-seo-btn-white {
-  background: var(--m365-white);
-  color: var(--m365-primary);
+  background: var(--m365-white) !important;
+  color: var(--m365-primary) !important;
   padding: 14px 34px;
   border-radius: 9999px;
   font-weight: 800;
   font-size: 1.02rem;
   text-decoration: none;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
   transition: all 0.2s ease;
 }
 
 .m365-seo-btn-white:hover {
-  background: #f8fafc;
+  background: #f8fafc !important;
+  color: var(--m365-primary-dark) !important;
   transform: translateY(-2px);
 }
 
 .m365-seo-btn-outline {
   background: transparent;
-  color: var(--m365-white);
-  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  color: #ffffff !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
   padding: 14px 32px;
   border-radius: 9999px;
   font-weight: 700;
@@ -446,7 +450,8 @@
 }
 
 .m365-seo-btn-outline:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff !important;
 }
 
 /* Inter-Pillar Navigation Grid */
