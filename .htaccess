@@ -22,6 +22,7 @@ RewriteRule ^index(\.html|\.php)?$ https://www.medical365.in/ [L,R=301]
 # ==============================================================================
 # Redirect /location to /location/
 RewriteRule ^location$ /location/ [R=301,L]
+RewriteRule ^locations(\.html)?$ /location/ [R=301,L]
 
 RewriteRule ^hospital-management-software-andhra-pradesh(\.html)?$ /location/andhra-pradesh/best-hospital-management-software-in-andhra-pradesh [R=301,L]
 RewriteRule ^hospital-management-software-arunachal-pradesh(\.html)?$ /location/arunachal-pradesh/best-hospital-management-software-in-arunachal-pradesh [R=301,L]

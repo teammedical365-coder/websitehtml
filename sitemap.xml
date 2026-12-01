@@ -289,12 +289,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/administrative/revenue-cycle-management-billing</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.medical365.in/allergy-tracking</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -347,18 +341,6 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/billing-invoicing</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/billing-reports</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/blogs</loc>
@@ -1156,7 +1138,7 @@
     <loc>https://www.medical365.in/diagnostic/lims-lab-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/digital-marketing</loc>
@@ -1201,22 +1183,10 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/emr</loc>
+    <loc>https://www.medical365.in/emr-ehr-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/emr-ehr-system</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/emr-software</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/emr-software-agra</loc>
@@ -2575,18 +2545,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/hospital-bed-management</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/hospital-bed-management-software</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.medical365.in/hospital-bed-management-software-agra</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -2825,6 +2783,12 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.medical365.in/hospital-billing-software</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/hospital-communication-management-jodhpur</loc>
@@ -4105,6 +4069,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.medical365.in/icu-management-software</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.medical365.in/implant-records</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -4112,18 +4082,6 @@
   </url>
   <url>
     <loc>https://www.medical365.in/implementation</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/inpatient</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/inpatient-management-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -4627,13 +4585,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/joint-mobility-tracking</loc>
+    <loc>https://www.medical365.in/ipd-management-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/lab-integration</loc>
+    <loc>https://www.medical365.in/joint-mobility-tracking</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -4652,18 +4610,6 @@
   </url>
   <url>
     <loc>https://www.medical365.in/ledger</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/lims</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/lims-laboratory-information-management</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -5965,12 +5911,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/locations</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.medical365.in/medical-asset-inventory-management</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -7156,7 +7096,7 @@
     <loc>https://www.medical365.in/nabh-compliant-hospital-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/neonatal-records</loc>
@@ -7459,12 +7399,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/operation-theater-management</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.medical365.in/operation-theater-management-agra</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -7717,16 +7651,10 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/outpatient</loc>
+    <loc>https://www.medical365.in/ot-management-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/outpatient-software-solutions</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/outpatient-software-solutions-agra</loc>
@@ -8284,7 +8212,7 @@
     <loc>https://www.medical365.in/pharmacy</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/physiotherapy-notes</loc>
@@ -8372,12 +8300,6 @@
   </url>
   <url>
     <loc>https://www.medical365.in/retina-imaging-integration</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/revenue-cycle-management</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -8626,7 +8548,7 @@
     <loc>https://www.medical365.in/ris-pacs</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/ris-pacs-software-providers-jodhpur</loc>
@@ -8683,12 +8605,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.medical365.in/solutions/electronic-medical-records-emr</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.medical365.in/speech-to-text</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -8714,12 +8630,6 @@
   </url>
   <url>
     <loc>https://www.medical365.in/supply-chain</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.medical365.in/surgery-planning</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -9268,7 +9178,7 @@
     <loc>https://www.medical365.in/virtual-opd</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/virtual-opd-software-ajmer</loc>
