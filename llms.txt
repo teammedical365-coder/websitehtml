@@ -187,6 +187,15 @@
 - [Pathology Lab & LIMS Software Udaipur](https://www.medical365.in/location/udaipur/lab-management-software-in-udaipur): NABL-ready LIMS with barcode specimen tracking, HL7/ASTM analyzer interfacing, and WhatsApp PDF report dispatch in Udaipur.
 - [Pathology Lab & LIMS Software Kota](https://www.medical365.in/location/kota/lab-management-software-in-kota): NABL-ready LIMS with barcode specimen tracking, HL7/ASTM analyzer interfacing, and WhatsApp PDF report dispatch in Kota.
 
+## Buyer Guides, Pricing & Regulatory Pillars
+
+- [Medical365 vs Easy Solution](https://www.medical365.in/medical365-vs-easy-solution): Objective architectural comparison covering Medical365's dual offline+cloud engine, UI speed, ABDM M1–M3, NHCX readiness, and 5-day migration versus legacy desktop HMS.
+- [Hospital Software Pricing India](https://www.medical365.in/hospital-management-software-pricing-india): Transparent Indian HMS pricing models across solo clinics (₹6,000/year Starter Plan), 10–50 bed nursing homes, multi-speciality hospitals, and 3-year SaaS vs on-premise TCO.
+- [ABDM & NHCX Compliant HMS Guide](https://www.medical365.in/abdm-nhcx-compliant-hospital-software-guide): Operational handbook covering ABDM Milestone 1 (ABHA & Scan and Share), Milestone 2 (HIP records), Milestone 3 (HIU consent access), and NHCX digital claims.
+- [PM-JAY & Cashless TPA Billing](https://www.medical365.in/pmjay-tpa-cashless-hospital-billing-software): Revenue cycle controls eliminating TPA rejections while automating PM-JAY and state schemes (RGHS, MJPJAY, Aarogyasri, CMCHIS) and rapid IPD discharge.
+- [NABH Compliant Hospital Software](https://www.medical365.in/nabh-compliant-hospital-management-software): Digital eMAR 5-Rights charting, WHO surgical safety checklists, biomedical equipment calibration alerts, infection surveillance, and automated NABH KPI reporting.
+- [HMS for Small Hospitals (10–50 Beds)](https://www.medical365.in/hospital-management-software-for-small-hospitals): Integrated OPD, IPD, pharmacy, mini-lab, and GST billing engineered for 10 to 50-bed nursing homes without dedicated IT server teams.
+
 ## Pricing & Demo
 
 - [Transparent Pricing](https://www.medical365.in/pricing): Simple, transparent plans starting with the Starter Plan at ₹6,000/year for individual clinics up to Bespoke Enterprise Quotes for multi-specialty hospitals.
