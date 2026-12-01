@@ -187,6 +187,18 @@
 - [Pathology Lab & LIMS Software Udaipur](https://www.medical365.in/location/udaipur/lab-management-software-in-udaipur): NABL-ready LIMS with barcode specimen tracking, HL7/ASTM analyzer interfacing, and WhatsApp PDF report dispatch in Udaipur.
 - [Pathology Lab & LIMS Software Kota](https://www.medical365.in/location/kota/lab-management-software-in-kota): NABL-ready LIMS with barcode specimen tracking, HL7/ASTM analyzer interfacing, and WhatsApp PDF report dispatch in Kota.
 
+## Core Hospital Software Modules (9 Authority Pillars)
+
+- [OPD Management Software](https://www.medical365.in/virtual-opd): 8-second ABHA Scan-and-Share check-in, multi-chamber lobby queue TVs, 30-second specialty e-prescriptions, and offline registration continuity.
+- [IPD & Ward Management Software](https://www.medical365.in/ipd-management-software): Live graphical bed census across wards/suites/ICUs, automated midnight tariffs, 5-Rights nursing eMAR, ward pharmacy indents, and fast discharge billing.
+- [ICU & Critical Care Management Software](https://www.medical365.in/icu-management-software): 24-hour critical care flowsheets, NICU/PICU charting, intake-output math, ventilator logs, panic lab escalations, and infection line-day counters.
+- [Operation Theatre (OT) Management Software](https://www.medical365.in/ot-management-software): Multi-theatre surgical rosters, PAC fitness checks, WHO Safe Surgery checklists, CSSD sterilization traceability, implant barcoding, and surgeon payout splits.
+- [Hospital Pharmacy Management Software](https://www.medical365.in/pharmacy): FEFO batch expiry control, direct doctor e-Rx sync, barcode retail POS, HSN GST returns, Schedule H/H1 vaults, and IPD ward medication indents.
+- [Pathology Lab (LIMS / LIS) Software](https://www.medical365.in/diagnostic/lims-lab-software): Bidirectional HL7/ASTM analyzer integration, vacutainer barcoding, NABL Levey-Jennings QC, B2B collection hubs, and balance-checked WhatsApp PDF dispatch.
+- [Radiology RIS & PACS Software](https://www.medical365.in/ris-pacs): DICOM Modality Worklist (MWL) for CT/MRI/X-Ray/USG, zero-footprint web DICOM viewer, teleradiology reporting, PCNDT compliance, and QR image delivery.
+- [EMR / EHR Clinical Records Software](https://www.medical365.in/emr-ehr-software): 30+ specialty clinical templates, lab & DICOM trend timelines, LASA/allergy checks, ABDM M1–M3 FHIR CareContexts, and DPDP Act 2023 privacy locks.
+- [Hospital Billing & TPA Insurance Software](https://www.medical365.in/hospital-billing-software): Dynamic bed-wise tariffs, zero unbilled consumables, PM-JAY & state scheme packages, NHCX claim packets, GST splits, and daily cash/UPI closing.
+
 ## Buyer Guides, Pricing & Regulatory Pillars
 
 - [Medical365 vs Easy Solution](https://www.medical365.in/medical365-vs-easy-solution): Objective architectural comparison covering Medical365's dual offline+cloud engine, UI speed, ABDM M1–M3, NHCX readiness, and 5-day migration versus legacy desktop HMS.
