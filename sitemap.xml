@@ -1138,7 +1138,7 @@
     <loc>https://www.medical365.in/diagnostic/lims-lab-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/digital-marketing</loc>
@@ -1186,7 +1186,7 @@
     <loc>https://www.medical365.in/emr-ehr-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/emr-software-agra</loc>
@@ -2788,7 +2788,7 @@
     <loc>https://www.medical365.in/hospital-billing-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/hospital-communication-management-jodhpur</loc>
@@ -4072,7 +4072,7 @@
     <loc>https://www.medical365.in/icu-management-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/implant-records</loc>
@@ -4588,7 +4588,7 @@
     <loc>https://www.medical365.in/ipd-management-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/joint-mobility-tracking</loc>
@@ -6733,6 +6733,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.medical365.in/medical365-vs-karexpert</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.medical365.in/medical365-vs-kivihealth</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -6754,7 +6760,7 @@
     <loc>https://www.medical365.in/medical365-vs-mocdoc</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/medical365-vs-myopd</loc>
@@ -6769,10 +6775,22 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.medical365.in/medical365-vs-practo-insta</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.medical365.in/medical365-vs-practo-ray</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.medical365.in/medical365-vs-softclinic</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/medical365-vs-softclinic-genx</loc>
@@ -7654,7 +7672,7 @@
     <loc>https://www.medical365.in/ot-management-software</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/outpatient-software-solutions-agra</loc>
@@ -8212,7 +8230,7 @@
     <loc>https://www.medical365.in/pharmacy</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/physiotherapy-notes</loc>
@@ -8548,7 +8566,7 @@
     <loc>https://www.medical365.in/ris-pacs</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/ris-pacs-software-providers-jodhpur</loc>
@@ -9178,7 +9196,7 @@
     <loc>https://www.medical365.in/virtual-opd</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.medical365.in/virtual-opd-software-ajmer</loc>
