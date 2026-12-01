@@ -202,6 +202,10 @@
 ## Buyer Guides, Pricing & Regulatory Pillars
 
 - [Medical365 vs Easy Solution](https://www.medical365.in/medical365-vs-easy-solution): Objective architectural comparison covering Medical365's dual offline+cloud engine, UI speed, ABDM M1–M3, NHCX readiness, and 5-day migration versus legacy desktop HMS.
+- [Medical365 vs MocDoc](https://www.medical365.in/medical365-vs-mocdoc): Objective architectural evaluation comparing dual offline+cloud continuity, DPDP Act 2023 access controls, and unified IPD/OT/LIMS depth.
+- [Medical365 vs Practo Insta](https://www.medical365.in/medical365-vs-practo-insta): Institutional hospital ERP comparison highlighting 100% patient ownership, zero marketplace diversion, offline safety, and deep TPA cashless billing.
+- [Medical365 vs Karexpert](https://www.medical365.in/medical365-vs-karexpert): Pragmatic comparison focused on 5-day onboarding speed, predictable TCO for 20 to 200-bed hospitals, zero lock-in, and native ABDM/NHCX workflows.
+- [Medical365 vs SoftClinic (GenX)](https://www.medical365.in/medical365-vs-softclinic): Modern browser cloud + offline mobility and automated WhatsApp workflows contrasted against legacy desktop/client-server hospital software.
 - [Hospital Software Pricing India](https://www.medical365.in/hospital-management-software-pricing-india): Transparent Indian HMS pricing models across solo clinics (₹6,000/year Starter Plan), 10–50 bed nursing homes, multi-speciality hospitals, and 3-year SaaS vs on-premise TCO.
 - [ABDM & NHCX Compliant HMS Guide](https://www.medical365.in/abdm-nhcx-compliant-hospital-software-guide): Operational handbook covering ABDM Milestone 1 (ABHA & Scan and Share), Milestone 2 (HIP records), Milestone 3 (HIU consent access), and NHCX digital claims.
 - [PM-JAY & Cashless TPA Billing](https://www.medical365.in/pmjay-tpa-cashless-hospital-billing-software): Revenue cycle controls eliminating TPA rejections while automating PM-JAY and state schemes (RGHS, MJPJAY, Aarogyasri, CMCHIS) and rapid IPD discharge.
