@@ -4,9 +4,9 @@
  * - Book a Demo Form (#demo-form): Integrated with Leads365 CRM API (source: 'Website') + Automated Email Notification via Web3Forms
  */
 
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     // --- LEADS365 CRM CONFIGURATION (BOOK A DEMO FORM ONLY) ---
-    var LEADS365_ENDPOINT = "https://leadmanagementsystem-hdtp.onrender.com/api/integrations/leads/website";
+    var LEADS365_ENDPOINT = "https://leadmanagementsystem-ji6g.onrender.com/api/integrations/leads/website";
     var LEADS365_SITE_KEY = "lf_site_8a931b7f0132ecb5252602a95c1cf696";
 
     // --- WEB3FORMS CONFIGURATION ---
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
     var contactForm = document.getElementById('contact-form');
     if (contactForm && !contactForm.dataset.handlerAttached) {
         contactForm.dataset.handlerAttached = 'true';
-        contactForm.addEventListener('submit', function(e) {
+        contactForm.addEventListener('submit', function (e) {
             handleContactFormSubmit(e);
         });
     }
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function() {
     var demoForm = document.getElementById('demo-form');
     if (demoForm && !demoForm.dataset.handlerAttached) {
         demoForm.dataset.handlerAttached = 'true';
-        demoForm.addEventListener('submit', function(e) {
+        demoForm.addEventListener('submit', function (e) {
             handleDemoFormSubmit(e);
         });
     }
@@ -75,8 +75,8 @@ document.addEventListener('DOMContentLoaded', function() {
             submitBtn.disabled = true;
             submitBtn.innerHTML = '<span style="display:flex; align-items:center; justify-content:center; gap:10px;">' +
                 '<svg class="animate-spin" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">' +
-                    '<circle cx="12" cy="12" r="10" stroke-opacity="0.25" stroke="currentColor"></circle>' +
-                    '<path d="M4 12a8 8 0 018-8" stroke="currentColor"></path>' +
+                '<circle cx="12" cy="12" r="10" stroke-opacity="0.25" stroke="currentColor"></circle>' +
+                '<path d="M4 12a8 8 0 018-8" stroke="currentColor"></path>' +
                 '</svg>' +
                 'Sending...' +
                 '</span>';
@@ -84,7 +84,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         var formData = new FormData(form);
         var object = {};
-        formData.forEach(function(value, key) {
+        formData.forEach(function (value, key) {
             object[key] = value;
         });
 
@@ -104,21 +104,21 @@ document.addEventListener('DOMContentLoaded', function() {
             },
             body: JSON.stringify(object)
         })
-        .then(function(response) {
-            return response.json().then(function(result) {
-                if (response.status === 200) {
-                    window.location.href = THANK_YOU_PAGE;
-                } else {
-                    alert(result.message || "Something went wrong. Please try again.");
-                    resetBtn();
-                }
+            .then(function (response) {
+                return response.json().then(function (result) {
+                    if (response.status === 200) {
+                        window.location.href = THANK_YOU_PAGE;
+                    } else {
+                        alert(result.message || "Something went wrong. Please try again.");
+                        resetBtn();
+                    }
+                });
+            })
+            .catch(function (error) {
+                console.error("Connection Error:", error);
+                alert("Could not connect to the form server. Please check your internet or try again later.");
+                resetBtn();
             });
-        })
-        .catch(function(error) {
-            console.error("Connection Error:", error);
-            alert("Could not connect to the form server. Please check your internet or try again later.");
-            resetBtn();
-        });
 
         function resetBtn() {
             if (submitBtn) {
@@ -148,13 +148,13 @@ document.addEventListener('DOMContentLoaded', function() {
     async function handleDemoFormSubmit(event) {
         event.preventDefault();
         var form = event.target;
-        var btn = form.querySelector('#leads365-demo-submit-btn') || 
-                  form.querySelector('#leads365-submit-btn') || 
-                  form.querySelector('button[type="submit"]');
-        var statusDiv = form.querySelector('#leads365-status') || 
-                        form.querySelector('#leads365-demo-status') || 
-                        document.getElementById('leads365-status') || 
-                        document.getElementById('leads365-demo-status');
+        var btn = form.querySelector('#leads365-demo-submit-btn') ||
+            form.querySelector('#leads365-submit-btn') ||
+            form.querySelector('button[type="submit"]');
+        var statusDiv = form.querySelector('#leads365-status') ||
+            form.querySelector('#leads365-demo-status') ||
+            document.getElementById('leads365-status') ||
+            document.getElementById('leads365-demo-status');
 
         if (!btn) return;
         var originalBtnText = btn.innerHTML;
@@ -241,8 +241,8 @@ document.addEventListener('DOMContentLoaded', function() {
         form.dataset.submitting = 'true';
         btn.innerHTML = '<span style="display:inline-flex; align-items:center; justify-content:center; gap:8px;">' +
             '<svg class="animate-spin" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">' +
-                '<circle cx="12" cy="12" r="10" stroke-opacity="0.25" stroke="currentColor"></circle>' +
-                '<path d="M4 12a8 8 0 018-8" stroke="currentColor"></path>' +
+            '<circle cx="12" cy="12" r="10" stroke-opacity="0.25" stroke="currentColor"></circle>' +
+            '<path d="M4 12a8 8 0 018-8" stroke="currentColor"></path>' +
             '</svg>' +
             'Sending...' +
             '</span>';
@@ -265,7 +265,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         // Sync local demo storage
         var localObj = {};
-        formData.forEach(function(v, k) { localObj[k] = v; });
+        formData.forEach(function (v, k) { localObj[k] = v; });
         localObj.name = fullName;
         localObj.email = email;
         localObj.phone = phone;
@@ -358,7 +358,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     body: JSON.stringify(emailPayload)
                 });
 
-                var emailResult = await emailResponse.json().catch(function() { return {}; });
+                var emailResult = await emailResponse.json().catch(function () { return {}; });
                 if (!emailResponse.ok || !emailResult.success) {
                     console.warn('[Leads365] CRM lead created successfully (ID: ' + crmLeadId + '), but email notification delivery failed:', emailResult);
                 } else {
@@ -446,7 +446,7 @@ document.addEventListener('DOMContentLoaded', function() {
             existingLeads.unshift(crmLead);
             localStorage.setItem('m365_crm_leads', JSON.stringify(existingLeads.slice(0, 100)));
             window.dispatchEvent(new CustomEvent('m365_lead_captured', { detail: crmLead }));
-        } catch(e) {}
+        } catch (e) { }
     }
 
     /**
@@ -456,9 +456,9 @@ document.addEventListener('DOMContentLoaded', function() {
         var chips = document.querySelectorAll('.topic-chips .chip');
         var topicInput = document.getElementById('topic-value');
         if (chips.length && topicInput) {
-            chips.forEach(function(chip) {
-                chip.addEventListener('click', function() {
-                    chips.forEach(function(c) { c.classList.remove('selected'); });
+            chips.forEach(function (chip) {
+                chip.addEventListener('click', function () {
+                    chips.forEach(function (c) { c.classList.remove('selected'); });
                     this.classList.add('selected');
                     topicInput.value = this.getAttribute('data-value');
                 });
@@ -471,7 +471,7 @@ document.addEventListener('DOMContentLoaded', function() {
      */
     function initMathCaptcha() {
         var captchaContainers = document.querySelectorAll('.math-captcha-container');
-        captchaContainers.forEach(function(container) {
+        captchaContainers.forEach(function (container) {
             var form = container.closest('form');
             if (!form) return;
             var formId = form.id;
@@ -499,7 +499,7 @@ document.addEventListener('DOMContentLoaded', function() {
             generateProblem();
 
             if (refreshBtn) {
-                refreshBtn.addEventListener('click', function(e) {
+                refreshBtn.addEventListener('click', function (e) {
                     e.preventDefault();
                     generateProblem();
                 });
