@@ -124,5 +124,47 @@
     "slug": "open-dental",
     "category": "On-Premise Dental Software",
     "short_description": "Compare our unified AI hospital management system against Open Dental's on-premise dental tool for multi-specialty cloud expansion and zero backup headaches."
+  },
+  {
+    "name": "InterSystems TrakCare",
+    "slug": "intersystems-trakcare",
+    "region": "GCC",
+    "category": "GCC Enterprise Hospital Information System",
+    "short_description": "Compare Medical365 agile GCC cloud & AI Clinical Scribe against InterSystems TrakCare multi-month enterprise HIS rollouts."
+  },
+  {
+    "name": "Oracle Health (Cerner)",
+    "slug": "oracle-health-cerner",
+    "region": "GCC",
+    "category": "Global Legacy Enterprise EHR",
+    "short_description": "Contrast fast 5-day GCC onboarding, NPHIES/DHPO workflows, and AI Medical Scribe against Cerner Millennium complexity."
+  },
+  {
+    "name": "MedicaCloudCare",
+    "slug": "medicacloudcare",
+    "region": "GCC",
+    "category": "Middle East Cloud Clinic & HMS",
+    "short_description": "Compare built-in Ambient AI Clinical Scribe, offline edge continuity, and WhatsApp patient portals across UAE and KSA."
+  },
+  {
+    "name": "Insta HMS (GCC)",
+    "slug": "insta-hms-gcc",
+    "region": "GCC",
+    "category": "GCC Polyclinic & Day-Surgery HMS",
+    "short_description": "Evaluate modern Arabic RTL workflows, DHPO/Shafafiya/NPHIES RCM, and Ambient AI charting over legacy clinic software."
+  },
+  {
+    "name": "athenahealth",
+    "slug": "athenahealth-outpatient",
+    "region": "GLOBAL",
+    "category": "US Outpatient EHR & RCM Network",
+    "short_description": "Compare flat predictable USD outpatient licensing and native Ambient AI Scribe against percentage-of-collections retainers."
+  },
+  {
+    "name": "Tebra (Kareo)",
+    "slug": "tebra-kareo",
+    "region": "GLOBAL",
+    "category": "Independent Practice EHR & Billing",
+    "short_description": "Contrast unified HIPAA BAA Ambient AI Scribe, SMS intake, and autonomous outpatient billing against stitched clinic tiers."
   }
 ]

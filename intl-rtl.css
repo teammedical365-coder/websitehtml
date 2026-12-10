@@ -1,0 +1,83 @@
+/* ==============================================================================
+   Medical365 International RTL & Arabic Typography Override Sheet
+   Active when <html dir="rtl"> is enabled on GCC / MENA pages.
+   ============================================================================== */
+
+html[dir="rtl"],
+html[dir="rtl"] body,
+html[dir="rtl"] .m365-seo-wrapper,
+html[dir="rtl"] #m365-intl-footer {
+  font-family: 'Noto Sans Arabic', 'Cairo', 'Tajawal', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  text-align: start;
+}
+
+html[dir="rtl"] .m365-seo-hero,
+html[dir="rtl"] .m365-seo-section,
+html[dir="rtl"] .m365-seo-card,
+html[dir="rtl"] .m365-seo-aeo-box,
+html[dir="rtl"] .m365-intl-demo-card,
+html[dir="rtl"] .m365-intl-demo-info-step,
+html[dir="rtl"] .m365-intl-wedge-band {
+  text-align: start;
+}
+
+/* Logical Accent Borders for AEO Direct Answer Box */
+html[dir="rtl"] .m365-seo-aeo-box {
+  border-left: 1.5px solid #bfdbfe;
+  border-right: 6px solid #1A56DB;
+}
+
+/* Logical Lists & FAQ Answer Indentation */
+html[dir="rtl"] .m365-seo-list {
+  padding-inline-start: 20px;
+  padding-inline-end: 0;
+}
+
+html[dir="rtl"] .m365-seo-faq-answer {
+  padding-left: 0;
+  padding-inline-start: 38px;
+}
+
+/* Tables Align Right Cleanly in RTL */
+html[dir="rtl"] .m365-seo-table th,
+html[dir="rtl"] .m365-seo-table td {
+  text-align: right;
+}
+
+/* Mirror Directional Arrows in CTA & Cross-Link Pills */
+html[dir="rtl"] .m365-intl-arrow {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+/* Header & Navigation Flow in RTL */
+html[dir="rtl"] .header-container {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .nav-list {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .m365-intl-topbar-inner,
+html[dir="rtl"] .m365-intl-regions,
+html[dir="rtl"] .m365-intl-controls,
+html[dir="rtl"] .m365-intl-footer-bottom,
+html[dir="rtl"] .m365-seo-hero-cta,
+html[dir="rtl"] .m365-seo-pills,
+html[dir="rtl"] .m365-seo-aeo-highlights {
+  direction: rtl;
+}
+
+/* WhatsApp Floating Launcher Follows Logical Inline End (Left in RTL) */
+html[dir="rtl"] .m365-intl-wa-float {
+  align-items: flex-start;
+  inset-inline-end: 22px;
+  inset-inline-start: auto;
+}
+
+@media (max-width: 768px) {
+  html[dir="rtl"] .m365-seo-faq-answer {
+    padding-inline-start: 0;
+  }
+}

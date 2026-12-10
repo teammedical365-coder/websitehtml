@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<head>
+  <!-- Google Tag Manager & GA4 -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-W5H82GQ7');</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RMGG2LX0RF"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-RMGG2LX0RF');</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{META_DESC}}">
+  <meta name="author" content="Medical365 by Chonexa Technologies">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+  {{HREFLANG_LINKS}}
+
+  <!-- Open Graph & Social -->
+  <meta property="og:locale" content="{{OG_LOCALE}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{META_DESC}}">
+  <meta property="og:url" content="{{CANONICAL_URL}}">
+  <meta property="og:site_name" content="Medical365 Global Healthcare Platform">
+  <meta property="og:image" content="https://www.medical365.in/{{OG_IMAGE}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}}">
+  <meta name="twitter:description" content="{{META_DESC}}">
+  <meta name="twitter:image" content="https://www.medical365.in/{{OG_IMAGE}}">
+
+  <link rel="icon" type="image/webp" href="{{ASSET_PREFIX}}medical365fav.webp">
+  <link rel="apple-touch-icon" href="{{ASSET_PREFIX}}medical365fav.webp">
+
+  <!-- Fonts including Arabic RTL support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Core Brand Design System + Scoped International & RTL Sheets -->
+  <link rel="stylesheet" href="{{ASSET_PREFIX}}global-styles.css?v=4.5">
+  <link rel="stylesheet" href="{{ASSET_PREFIX}}redesign.css?v=1.2">
+  <link rel="stylesheet" href="{{ASSET_PREFIX}}seo-pages.css?v=1.0">
+  <link rel="stylesheet" href="{{ASSET_PREFIX}}intl-styles.css?v=1.0">
+  <link rel="stylesheet" href="{{ASSET_PREFIX}}intl-rtl.css?v=1.0">
+
+  <script type="application/ld+json">
+{{SCHEMA_JSON}}
+  </script>
+</head>
+<body class="m365-intl-body" data-region="{{REGION_CODE}}" data-currency="{{CURRENCY_CODE}}">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W5H82GQ7" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <!-- Decoupled International Header (with Region & Language Switcher Topbar) -->
+  {{INTL_HEADER_HTML}}
+
+  <main>
+    <!-- Hero Section -->
+    <section class="m365-seo-hero">
+      <div class="m365-seo-container">
+        <div class="m365-seo-eyebrow">{{HERO_EYEBROW}}</div>
+        <h1 class="m365-seo-h1" data-en="{{HERO_H1_ESC}}" data-ar="{{HERO_H1_AR}}">{{HERO_H1}}</h1>
+        <p class="m365-seo-lead">{{HERO_LEAD}}</p>
+        <div class="m365-seo-pills">
+          {{HERO_PILLS_HTML}}
+        </div>
+        <div class="m365-seo-hero-cta">
+          <a href="#m365-intl-demo" class="m365-seo-btn-primary" data-en="{{CTA_PRIMARY_EN}}" data-ar="{{CTA_PRIMARY_AR}}">{{CTA_PRIMARY_EN}} <span class="m365-intl-arrow">→</span></a>
+          <a href="#m365-intl-comparison" class="m365-seo-btn-secondary">Compare Regional Capabilities</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AEO Direct-Answer Summary Box -->
+    <div class="m365-seo-container">
+      <div class="m365-seo-aeo-box">
+        <div class="m365-seo-aeo-badge">{{AEO_BADGE}}</div>
+        <h2 class="m365-seo-aeo-title">{{AEO_Q}}</h2>
+        <p class="m365-seo-aeo-text">{{AEO_A}}</p>
+        <div class="m365-seo-aeo-highlights">{{AEO_PILLS_HTML}}</div>
+      </div>
+    </div>
+
+    <!-- Product Visual 1 -->
+    <div class="m365-seo-container">
+      <div class="m365-seo-media-block">
+        <img src="{{ASSET_PREFIX}}{{FIG1_SRC}}" alt="{{FIG1_ALT}}" width="{{FIG1_W}}" height="{{FIG1_H}}" fetchpriority="high" class="m365-seo-img">
+        <div class="m365-seo-caption">{{FIG1_CAPTION}}</div>
+      </div>
+    </div>
+
+    <!-- AI Wedge Highlight Band -->
+    <div class="m365-seo-container">
+      <div class="m365-intl-wedge-band">
+        <div>
+          <span class="m365-intl-wedge-kicker">{{WEDGE_KICKER}}</span>
+          <h2 class="m365-intl-wedge-title">{{WEDGE_TITLE}}</h2>
+          <p class="m365-intl-wedge-text">{{WEDGE_TEXT}}</p>
+        </div>
+        <ul class="m365-intl-wedge-list">
+          {{WEDGE_BULLETS_HTML}}
+        </ul>
+      </div>
+    </div>
+
+    <!-- Regional Workflow Steps -->
+    <section class="m365-seo-section" style="background:#ffffff; padding:56px 0;">
+      <div class="m365-seo-container">
+        <div class="m365-seo-section-header">
+          <span class="m365-seo-eyebrow">{{WORKFLOW_EYEBROW}}</span>
+          <h2 class="m365-seo-h2">{{WORKFLOW_H2}}</h2>
+          <p class="m365-seo-lead">{{WORKFLOW_LEAD}}</p>
+        </div>
+        <div class="m365-seo-grid" style="grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));">
+          {{WORKFLOW_STEPS_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Regional Modules & Clinical Capabilities -->
+    <section class="m365-seo-section" style="background:#f8fafc; padding:60px 0;">
+      <div class="m365-seo-container">
+        <div class="m365-seo-section-header">
+          <span class="m365-seo-eyebrow">{{CAP_EYEBROW}}</span>
+          <h2 class="m365-seo-h2">{{CAP_H2}}</h2>
+          <p class="m365-seo-lead">{{CAP_LEAD}}</p>
+        </div>
+        <div class="m365-seo-grid">
+          {{CAP_CARDS_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Visual 2 -->
+    <div class="m365-seo-container">
+      <div class="m365-seo-media-block">
+        <img src="{{ASSET_PREFIX}}{{FIG2_SRC}}" alt="{{FIG2_ALT}}" width="{{FIG2_W}}" height="{{FIG2_H}}" loading="lazy" class="m365-seo-img">
+        <div class="m365-seo-caption">{{FIG2_CAPTION}}</div>
+      </div>
+    </div>
+
+    <!-- GEO Structured Comparison Table -->
+    <section id="m365-intl-comparison" class="m365-seo-section" style="background:#ffffff; padding:60px 0;">
+      <div class="m365-seo-container">
+        <div class="m365-seo-section-header">
+          <span class="m365-seo-eyebrow">{{TABLE_EYEBROW}}</span>
+          <h2 class="m365-seo-h2">{{TABLE_H2}}</h2>
+          <p class="m365-seo-lead">{{TABLE_LEAD}}</p>
+        </div>
+        <div class="m365-seo-table-wrapper">
+          <table class="m365-seo-table">
+            <thead>
+              <tr>
+                <th style="width:24%;">{{TABLE_COL_0}}</th>
+                <th style="width:40%;" class="m365-seo-col-highlight">{{TABLE_COL_1}}</th>
+                <th style="width:36%;">{{TABLE_COL_2}}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{TABLE_ROWS_HTML}}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Regional Regulatory & TCO Sections -->
+    {{DEEP_SECTIONS_HTML}}
+
+    <!-- Regional Conversion Form (#demo-form powered cleanly by form-handler.js) -->
+    <section id="m365-intl-demo" class="m365-intl-demo-section">
+      <div class="m365-seo-container">
+        <div class="m365-intl-demo-grid">
+          <div>
+            <span class="m365-seo-eyebrow">{{DEMO_EYEBROW}}</span>
+            <h2 class="m365-seo-h2" style="text-align:start; margin-top:8px;">{{DEMO_TITLE}}</h2>
+            <p class="m365-seo-lead" style="margin-inline:0; text-align:start;">{{DEMO_SUBTITLE}}</p>
+            <div style="margin-top:24px;">
+              <div class="m365-intl-demo-info-step">
+                <span class="m365-intl-step-num">1</span>
+                <div>
+                  <div style="font-weight:800; color:#0f172a; margin-bottom:4px;">{{DEMO_STEP1_TITLE}}</div>
+                  <div style="font-size:0.9rem; color:#475569;">{{DEMO_STEP1_TEXT}}</div>
+                </div>
+              </div>
+              <div class="m365-intl-demo-info-step">
+                <span class="m365-intl-step-num">2</span>
+                <div>
+                  <div style="font-weight:800; color:#0f172a; margin-bottom:4px;">{{DEMO_STEP2_TITLE}}</div>
+                  <div style="font-size:0.9rem; color:#475569;">{{DEMO_STEP2_TEXT}}</div>
+                </div>
+              </div>
+              <div class="m365-intl-demo-info-step">
+                <span class="m365-intl-step-num">3</span>
+                <div>
+                  <div style="font-weight:800; color:#0f172a; margin-bottom:4px;">{{DEMO_STEP3_TITLE}}</div>
+                  <div style="font-size:0.9rem; color:#475569;">{{DEMO_STEP3_TEXT}}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="m365-intl-demo-card">
+            <h3 class="form-title">Schedule Your {{REGION_NAME}} Live Demo</h3>
+            <p class="form-subtitle">Direct onboarding response from our international healthcare team within 24 hours.</p>
+            <form id="demo-form" action="https://leadmanagementsystem-hdtp.onrender.com/api/integrations/leads/website" method="POST">
+              <input type="text" name="_hp_trap" style="display:none !important;" tabindex="-1" autocomplete="off">
+              <input type="hidden" name="access_key" value="a58a7a41-4d2b-4c70-baa6-8255ee7f5be0">
+              <input type="hidden" name="intl_region" value="{{REGION_NAME}} ({{CURRENCY_CODE}})">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name *</label>
+                  <input type="text" id="first-name" name="first_name" placeholder="{{PLACEHOLDER_FIRST}}" required>
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name *</label>
+                  <input type="text" id="last-name" name="last_name" placeholder="{{PLACEHOLDER_LAST}}" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Work Email</label>
+                <input type="email" id="email" name="email" placeholder="director@medicalcenter.org">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp Number *</label>
+                <input type="tel" id="phone" name="phone_number" placeholder="{{PLACEHOLDER_PHONE}}" required>
+              </div>
+              <div class="form-group">
+                <label for="facility-name">{{ORG_LABEL}}</label>
+                <input type="text" id="facility-name" name="organization_name" placeholder="{{PLACEHOLDER_ORG}}" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="facility-type">Facility Type *</label>
+                  <select id="facility-type" name="facility_type" required>
+                    {{FACILITY_OPTIONS}}
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="bed-count">{{SCALE_LABEL}}</label>
+                  <select id="bed-count" name="bed_count">
+                    {{SCALE_OPTIONS}}
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Primary Workflows Needed (Optional)</label>
+                <textarea id="message" name="challenges" placeholder="{{PLACEHOLDER_MSG}}"></textarea>
+              </div>
+              <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
+              <div class="math-captcha-container">
+                <div class="math-captcha-box">
+                  <label class="math-captcha-label">
+                    Security Check: <span class="math-problem-badge math-problem-text">...</span>
+                  </label>
+                  <div class="math-captcha-input-row">
+                    <input type="number" class="math-captcha-input" placeholder="Enter sum" required autocomplete="off">
+                    <button type="button" class="math-captcha-refresh" title="New math question" aria-label="Refresh Captcha">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                    </button>
+                  </div>
+                  <p class="captcha-error-msg">Incorrect answer. Please solve the new problem.</p>
+                </div>
+              </div>
+              <button type="submit" id="leads365-demo-submit-btn" class="form-submit" data-en="Schedule My Free Demo →" data-ar="احجز عرضاً توضيحياً مجانياً ←">Schedule My Free Demo <span class="m365-intl-arrow">→</span></button>
+              <div id="leads365-status" class="leads365-status" style="margin-top:14px; display:none; padding:12px 16px; border-radius:8px; font-weight:500; font-size:0.94rem; text-align:center;"></div>
+              <p class="form-note">Protected via TLS encryption &amp; strict tenant isolation.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="m365-seo-section" style="background:#ffffff;">
+      <div class="m365-seo-container">
+        <div class="m365-seo-section-header">
+          <span class="m365-seo-eyebrow">Frequently Asked Questions</span>
+          <h2 class="m365-seo-h2">{{FAQ_H2}}</h2>
+          <p class="m365-seo-lead">{{FAQ_LEAD}}</p>
+        </div>
+        <div class="m365-seo-faq-list">
+          {{FAQ_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Regional Hub Navigation -->
+    <section class="m365-seo-section" style="background:#f8fafc; padding:40px 0;">
+      <div class="m365-seo-container" style="text-align:center;">
+        <h3 style="font-size:1.15rem; font-weight:800; color:#0f172a; margin-bottom:12px;">Explore Global &amp; GCC Healthcare Compliance Editions</h3>
+        <div class="m365-seo-nav-grid">
+          {{CROSS_LINKS_HTML}}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Decoupled International Footer -->
+  {{INTL_FOOTER_HTML}}
+
+  <!-- Isolated Floating International WhatsApp Widget -->
+  <div class="m365-intl-wa-float">
+    <div id="m365-intl-wa-panel" class="m365-intl-wa-panel" role="dialog" aria-label="Chat with Medical365 Global Team">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <strong style="font-size:0.95rem; color:#0f172a;">Medical365 Global Desk</strong>
+        <button id="m365-intl-wa-close" type="button" aria-label="Close chat" style="background:none; border:none; cursor:pointer; font-size:1.1rem; color:#64748b;">✕</button>
+      </div>
+      <p id="m365-intl-wa-greeting" style="font-size:0.84rem; color:#475569; margin:0 0 12px; line-height:1.5;">Connect with our international deployment team on WhatsApp.</p>
+      <form id="m365-intl-wa-form">
+        <input id="m365-intl-wa-name" type="text" placeholder="Your Name" required style="width:100%; box-sizing:border-box; margin-bottom:8px; padding:9px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:0.86rem;">
+        <input id="m365-intl-wa-org" type="text" placeholder="Hospital / Clinic Name" style="width:100%; box-sizing:border-box; margin-bottom:10px; padding:9px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:0.86rem;">
+        <button type="submit" style="width:100%; background:#0D9488; color:#fff; border:none; border-radius:8px; padding:10px; font-weight:700; cursor:pointer;">Start WhatsApp Chat</button>
+      </form>
+    </div>
+    <button id="m365-intl-wa-btn" type="button" class="m365-intl-wa-btn" aria-label="Chat with International Team">
+      <span>💬</span> <span>International Demo Desk</span>
+    </button>
+  </div>
+
+  <script>
+    window.M365_INTL_CONFIG = {{INTL_CONFIG_JSON}};
+  </script>
+  <script src="{{ASSET_PREFIX}}intl-scripts.js?v=1.0" defer></script>
+  <script src="{{ASSET_PREFIX}}form-handler.js" defer></script>
+</body>
+</html>

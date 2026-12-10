@@ -741,15 +741,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       type="text" 
       id="competitor-search" 
       class="cmp-search-input" 
-      placeholder="Search 21 comparisons (e.g. Practo, HealthPlix, Marg ERP)..." 
+      placeholder="Search 27 global & India comparisons (e.g. TrakCare, athenahealth, Practo, Marg)..." 
       aria-label="Filter software comparisons"
     >
+  </div>
+
+  <div class="m365-cmp-region-bar" style="display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin:16px auto 28px; max-width:780px;" role="group" aria-label="Filter comparisons by region">
+    <button type="button" class="m365-cmp-region-btn active" data-filter-region="all" style="padding:8px 16px; border-radius:9999px; border:1px solid #1A56DB; background:#1A56DB; color:#fff; font-weight:700; font-size:0.86rem; cursor:pointer;">All Regions (27)</button>
+    <button type="button" class="m365-cmp-region-btn" data-filter-region="in" style="padding:8px 16px; border-radius:9999px; border:1px solid #cbd5e1; background:#ffffff; color:#334155; font-weight:700; font-size:0.86rem; cursor:pointer;">India HMS &amp; Clinics (21)</button>
+    <button type="button" class="m365-cmp-region-btn" data-filter-region="gcc" style="padding:8px 16px; border-radius:9999px; border:1px solid #cbd5e1; background:#ffffff; color:#334155; font-weight:700; font-size:0.86rem; cursor:pointer;">GCC / Middle East (4)</button>
+    <button type="button" class="m365-cmp-region-btn" data-filter-region="global" style="padding:8px 16px; border-radius:9999px; border:1px solid #cbd5e1; background:#ffffff; color:#334155; font-weight:700; font-size:0.86rem; cursor:pointer;">US &amp; Global Outpatient (2)</button>
   </div>
 
   <!-- Comparison Grid -->
   <section class="comparison-grid" id="comparison-grid">
     
-    <a href="/medical365-vs-appointo" class="cmp-card" data-name="appointo" data-category="appointment scheduling plugin">
+    <a href="/medical365-vs-appointo" class="cmp-card" data-region="in" data-name="appointo" data-category="appointment scheduling plugin">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Appointment Scheduling Plugin</span>
@@ -765,7 +772,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-kivihealth" class="cmp-card" data-name="kivihealth" data-category="clinic & e-prescription management">
+    <a href="/medical365-vs-kivihealth" class="cmp-card" data-region="in" data-name="kivihealth" data-category="clinic & e-prescription management">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Clinic & E-Prescription Management</span>
@@ -781,7 +788,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-practo-ray" class="cmp-card" data-name="practo ray" data-category="practice management & marketplace">
+    <a href="/medical365-vs-practo-ray" class="cmp-card" data-region="in" data-name="practo ray" data-category="practice management & marketplace">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Practice Management & Marketplace</span>
@@ -797,7 +804,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-clinicea" class="cmp-card" data-name="clinicea" data-category="clinic & emr software">
+    <a href="/medical365-vs-clinicea" class="cmp-card" data-region="in" data-name="clinicea" data-category="clinic & emr software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Clinic & EMR Software</span>
@@ -813,7 +820,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-sparta-hms" class="cmp-card" data-name="sparta hms" data-category="legacy on-premise hms">
+    <a href="/medical365-vs-sparta-hms" class="cmp-card" data-region="in" data-name="sparta hms" data-category="legacy on-premise hms">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Legacy On-Premise HMS</span>
@@ -829,7 +836,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-docengage" class="cmp-card" data-name="docengage" data-category="healthcare crm & clinic management">
+    <a href="/medical365-vs-docengage" class="cmp-card" data-region="in" data-name="docengage" data-category="healthcare crm & clinic management">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Healthcare CRM & Clinic Management</span>
@@ -845,7 +852,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-healthplix" class="cmp-card" data-name="healthplix" data-category="doctor emr & digital prescription">
+    <a href="/medical365-vs-healthplix" class="cmp-card" data-region="in" data-name="healthplix" data-category="doctor emr & digital prescription">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Doctor EMR & Digital Prescription</span>
@@ -861,7 +868,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-softclinic-genx" class="cmp-card" data-name="softclinic genx" data-category="hospital information management system">
+    <a href="/medical365-vs-softclinic-genx" class="cmp-card" data-region="in" data-name="softclinic genx" data-category="hospital information management system">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Hospital Information Management System</span>
@@ -877,7 +884,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-myopd" class="cmp-card" data-name="myopd" data-category="desktop offline clinic software">
+    <a href="/medical365-vs-myopd" class="cmp-card" data-region="in" data-name="myopd" data-category="desktop offline clinic software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Desktop Offline Clinic Software</span>
@@ -893,7 +900,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-wati" class="cmp-card" data-name="wati" data-category="whatsapp business api tool">
+    <a href="/medical365-vs-wati" class="cmp-card" data-region="in" data-name="wati" data-category="whatsapp business api tool">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">WhatsApp Business API Tool</span>
@@ -909,7 +916,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-mocdoc" class="cmp-card" data-name="mocdoc" data-category="hms & lims software">
+    <a href="/medical365-vs-mocdoc" class="cmp-card" data-region="in" data-name="mocdoc" data-category="hms & lims software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">HMS & LIMS Software</span>
@@ -925,7 +932,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-eka-care" class="cmp-card" data-name="eka care" data-category="emr & personal health records">
+    <a href="/medical365-vs-eka-care" class="cmp-card" data-region="in" data-name="eka care" data-category="emr & personal health records">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">EMR & Personal Health Records</span>
@@ -941,7 +948,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-docpulse" class="cmp-card" data-name="docpulse" data-category="clinic & hospital queue management">
+    <a href="/medical365-vs-docpulse" class="cmp-card" data-region="in" data-name="docpulse" data-category="clinic & hospital queue management">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Clinic & Hospital Queue Management</span>
@@ -957,7 +964,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-docterz" class="cmp-card" data-name="docterz" data-category="pediatric & specialty clinic app">
+    <a href="/medical365-vs-docterz" class="cmp-card" data-region="in" data-name="docterz" data-category="pediatric & specialty clinic app">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Pediatric & Specialty Clinic App</span>
@@ -973,7 +980,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-lybrate" class="cmp-card" data-name="lybrate" data-category="consultation portal & clinic software">
+    <a href="/medical365-vs-lybrate" class="cmp-card" data-region="in" data-name="lybrate" data-category="consultation portal & clinic software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Consultation Portal & Clinic Software</span>
@@ -989,7 +996,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-docon" class="cmp-card" data-name="docon" data-category="tablet emr & prescription software">
+    <a href="/medical365-vs-docon" class="cmp-card" data-region="in" data-name="docon" data-category="tablet emr & prescription software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Tablet EMR & Prescription Software</span>
@@ -1005,7 +1012,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-genamet" class="cmp-card" data-name="genamet" data-category="cloud practice management system">
+    <a href="/medical365-vs-genamet" class="cmp-card" data-region="in" data-name="genamet" data-category="cloud practice management system">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Cloud Practice Management System</span>
@@ -1021,7 +1028,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-adrine" class="cmp-card" data-name="adrine" data-category="hospital information management system">
+    <a href="/medical365-vs-adrine" class="cmp-card" data-region="in" data-name="adrine" data-category="hospital information management system">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Hospital Information Management System</span>
@@ -1037,7 +1044,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-marg-erp" class="cmp-card" data-name="marg erp" data-category="pharma inventory & accounting software">
+    <a href="/medical365-vs-marg-erp" class="cmp-card" data-region="in" data-name="marg erp" data-category="pharma inventory & accounting software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Pharma Inventory & Accounting Software</span>
@@ -1053,7 +1060,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-ehospital-systems" class="cmp-card" data-name="ehospital systems" data-category="legacy enterprise hms suite">
+    <a href="/medical365-vs-ehospital-systems" class="cmp-card" data-region="in" data-name="ehospital systems" data-category="legacy enterprise hms suite">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">Legacy Enterprise HMS Suite</span>
@@ -1069,7 +1076,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
   
 
-    <a href="/medical365-vs-open-dental" class="cmp-card" data-name="open dental" data-category="on-premise dental software">
+    <a href="/medical365-vs-open-dental" class="cmp-card" data-region="in" data-name="open dental" data-category="on-premise dental software">
       <div>
         <div class="cmp-card-header">
           <span class="cmp-category-tag">On-Premise Dental Software</span>
@@ -1084,6 +1091,97 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </a>
   
+
+
+    <a href="/compare/medical365-vs-intersystems-trakcare" class="cmp-card" data-region="gcc" data-name="intersystems trakcare" data-category="gcc enterprise hospital information system">
+      <div>
+        <div class="cmp-card-header">
+          <span class="cmp-category-tag">GCC Enterprise Hospital Information System</span>
+          <span class="cmp-ai-pill">GCC Edition</span>
+        </div>
+        <h3>Medical365 vs InterSystems TrakCare</h3>
+        <p>Compare Medical365 agile GCC cloud & AI Clinical Scribe against InterSystems TrakCare multi-month enterprise HIS rollouts.</p>
+      </div>
+      <div class="cmp-card-footer">
+        <span class="cmp-cta-link">View Comparison &rarr;</span>
+        <span class="cmp-card-tagline">GCC Guide</span>
+      </div>
+    </a>
+
+    <a href="/compare/medical365-vs-oracle-health-cerner" class="cmp-card" data-region="gcc" data-name="oracle health (cerner)" data-category="global legacy enterprise ehr">
+      <div>
+        <div class="cmp-card-header">
+          <span class="cmp-category-tag">Global Legacy Enterprise EHR</span>
+          <span class="cmp-ai-pill">GCC Edition</span>
+        </div>
+        <h3>Medical365 vs Oracle Health (Cerner)</h3>
+        <p>Contrast fast 5-day GCC onboarding, NPHIES/DHPO workflows, and AI Medical Scribe against Cerner Millennium complexity.</p>
+      </div>
+      <div class="cmp-card-footer">
+        <span class="cmp-cta-link">View Comparison &rarr;</span>
+        <span class="cmp-card-tagline">GCC Guide</span>
+      </div>
+    </a>
+
+    <a href="/compare/medical365-vs-medicacloudcare" class="cmp-card" data-region="gcc" data-name="medicacloudcare" data-category="middle east cloud clinic & hms">
+      <div>
+        <div class="cmp-card-header">
+          <span class="cmp-category-tag">Middle East Cloud Clinic & HMS</span>
+          <span class="cmp-ai-pill">GCC Edition</span>
+        </div>
+        <h3>Medical365 vs MedicaCloudCare</h3>
+        <p>Compare built-in Ambient AI Clinical Scribe, offline edge continuity, and WhatsApp patient portals across UAE and KSA.</p>
+      </div>
+      <div class="cmp-card-footer">
+        <span class="cmp-cta-link">View Comparison &rarr;</span>
+        <span class="cmp-card-tagline">GCC Guide</span>
+      </div>
+    </a>
+
+    <a href="/compare/medical365-vs-insta-hms-gcc" class="cmp-card" data-region="gcc" data-name="insta hms (gcc)" data-category="gcc polyclinic & day-surgery hms">
+      <div>
+        <div class="cmp-card-header">
+          <span class="cmp-category-tag">GCC Polyclinic & Day-Surgery HMS</span>
+          <span class="cmp-ai-pill">GCC Edition</span>
+        </div>
+        <h3>Medical365 vs Insta HMS (GCC)</h3>
+        <p>Evaluate modern Arabic RTL workflows, DHPO/Shafafiya/NPHIES RCM, and Ambient AI charting over legacy clinic software.</p>
+      </div>
+      <div class="cmp-card-footer">
+        <span class="cmp-cta-link">View Comparison &rarr;</span>
+        <span class="cmp-card-tagline">GCC Guide</span>
+      </div>
+    </a>
+
+    <a href="/compare/medical365-vs-athenahealth-outpatient" class="cmp-card" data-region="global" data-name="athenahealth" data-category="us outpatient ehr & rcm network">
+      <div>
+        <div class="cmp-card-header">
+          <span class="cmp-category-tag">US Outpatient EHR & RCM Network</span>
+          <span class="cmp-ai-pill">Global AI</span>
+        </div>
+        <h3>Medical365 vs athenahealth</h3>
+        <p>Compare flat predictable USD outpatient licensing and native Ambient AI Scribe against percentage-of-collections retainers.</p>
+      </div>
+      <div class="cmp-card-footer">
+        <span class="cmp-cta-link">View Comparison &rarr;</span>
+        <span class="cmp-card-tagline">GLOBAL Guide</span>
+      </div>
+    </a>
+
+    <a href="/compare/medical365-vs-tebra-kareo" class="cmp-card" data-region="global" data-name="tebra (kareo)" data-category="independent practice ehr & billing">
+      <div>
+        <div class="cmp-card-header">
+          <span class="cmp-category-tag">Independent Practice EHR & Billing</span>
+          <span class="cmp-ai-pill">Global AI</span>
+        </div>
+        <h3>Medical365 vs Tebra (Kareo)</h3>
+        <p>Contrast unified HIPAA BAA Ambient AI Scribe, SMS intake, and autonomous outpatient billing against stitched clinic tiers.</p>
+      </div>
+      <div class="cmp-card-footer">
+        <span class="cmp-cta-link">View Comparison &rarr;</span>
+        <span class="cmp-card-tagline">GLOBAL Guide</span>
+      </div>
+    </a>
   </section>
 
   <!-- No Results Message -->
@@ -1740,31 +1838,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- Filter Script -->
 <script>
-  const searchInput = document.getElementById('competitor-search');
-  const cards = document.querySelectorAll('.cmp-card');
-  const noResults = document.getElementById('no-results');
+  (function() {
+    const searchInput = document.getElementById('competitor-search');
+    const cards = document.querySelectorAll('.cmp-card');
+    const noResults = document.getElementById('no-results');
+    const regionBtns = document.querySelectorAll('.m365-cmp-region-btn');
+    let activeRegion = 'all';
 
-  if (searchInput) {
-    searchInput.addEventListener('input', function(e) {
-      const q = e.target.value.toLowerCase().trim();
+    function applyFilters() {
+      const q = (searchInput ? searchInput.value : '').toLowerCase().trim();
       let visibleCount = 0;
-
       cards.forEach(card => {
         const name = card.getAttribute('data-name') || '';
         const cat = card.getAttribute('data-category') || '';
+        const reg = card.getAttribute('data-region') || 'in';
         const text = card.textContent.toLowerCase();
-
-        if (name.includes(q) || cat.includes(q) || text.includes(q)) {
+        const matchesQuery = !q || name.includes(q) || cat.includes(q) || text.includes(q);
+        const matchesRegion = activeRegion === 'all' || reg === activeRegion;
+        if (matchesQuery && matchesRegion) {
           card.style.display = 'flex';
           visibleCount++;
         } else {
           card.style.display = 'none';
         }
       });
+      if (noResults) noResults.style.display = (visibleCount === 0) ? 'block' : 'none';
+    }
 
-      noResults.style.display = (visibleCount === 0) ? 'block' : 'none';
+    if (searchInput) searchInput.addEventListener('input', applyFilters);
+    regionBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        activeRegion = this.getAttribute('data-filter-region') || 'all';
+        regionBtns.forEach(b => {
+          const isAct = b === this;
+          b.classList.toggle('active', isAct);
+          b.style.background = isAct ? '#1A56DB' : '#ffffff';
+          b.style.color = isAct ? '#ffffff' : '#334155';
+          b.style.borderColor = isAct ? '#1A56DB' : '#cbd5e1';
+        });
+        applyFilters();
+      });
     });
-  }
+  })();
 </script>
 </body>
 </html>

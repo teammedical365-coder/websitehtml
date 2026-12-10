@@ -1,72 +1,115 @@
+/**
+ * Medical365 Sitemap Index Manager (Option B Architecture)
+ * - Validates zero duplicate URLs and zero .html URLs across:
+ *   1. sitemap-main.xml (unchanged)
+ *   2. sitemap-locations.xml (unchanged)
+ *   3. sitemap-intl.xml (Tier 1 GCC, Tier 2 SEA/Africa, Tier 3 US/UK, Regional /compare/)
+ * - Writes clean <sitemapindex> to sitemap.xml referencing all 3 child sitemaps.
+ */
 const fs = require('fs');
 const path = require('path');
 
-const dir = __dirname;
-const mainXmlPath = path.join(dir, 'sitemap-main.xml');
-const locXmlPath = path.join(dir, 'sitemap-locations.xml');
-const outXmlPath = path.join(dir, 'sitemap.xml');
+const ROOT = __dirname;
+const NS = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 
-function parseSitemapUrls(filePath) {
+function parseUrlset(filePath) {
   if (!fs.existsSync(filePath)) return [];
-  const content = fs.readFileSync(filePath, 'utf8');
-  const urlBlocks = content.match(/<url>[\s\S]*?<\/url>/g) || [];
-  
-  return urlBlocks.map(block => {
-    const locMatch = block.match(/<loc>([^<]+)<\/loc>/);
-    const lastmodMatch = block.match(/<lastmod>([^<]+)<\/lastmod>/);
-    const changefreqMatch = block.match(/<changefreq>([^<]+)<\/changefreq>/);
-    const priorityMatch = block.match(/<priority>([^<]+)<\/priority>/);
-
-    return {
-      loc: locMatch ? locMatch[1].trim() : '',
-      lastmod: lastmodMatch ? lastmodMatch[1].trim() : '2026-10-23',
-      changefreq: changefreqMatch ? changefreqMatch[1].trim() : 'weekly',
-      priority: priorityMatch ? priorityMatch[1].trim() : '0.70'
-    };
-  }).filter(item => item.loc.length > 0);
+  const xml = fs.readFileSync(filePath, 'utf8');
+  const matches = xml.match(/<loc>([^<]+)<\/loc>/g) || [];
+  return matches.map((m) => m.replace(/<\/?loc>/g, '').trim()).filter(Boolean);
 }
 
-const mainUrls = parseSitemapUrls(mainXmlPath);
-const locUrls = parseSitemapUrls(locXmlPath);
+function buildSitemapIntl() {
+  const pagesData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'intl_pages.json'), 'utf8'));
+  const pages = Array.isArray(pagesData.pages) ? pagesData.pages : [];
+  const today = '2026-12-10';
 
-console.log(`Parsed ${mainUrls.length} URLs from sitemap-main.xml`);
-console.log(`Parsed ${locUrls.length} URLs from sitemap-locations.xml`);
-
-const urlMap = new Map();
-
-// Insert mainUrls (higher priority)
-for (const item of mainUrls) {
-  urlMap.set(item.loc, item);
+  const urls = Array.from(new Set(pages.map((p) => p.canonical_url))).sort();
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    `<urlset xmlns="${NS}">`,
+  ];
+  for (const loc of urls) {
+    if (loc.endsWith('.html')) {
+      throw new Error(`Invalid .html extension in international URL: ${loc}`);
+    }
+    const priority = loc.includes('/compare/') ? '0.85' : '0.9';
+    lines.push(
+      '  <url>',
+      `    <loc>${loc}</loc>`,
+      `    <lastmod>${today}</lastmod>`,
+      '    <changefreq>weekly</changefreq>',
+      `    <priority>${priority}</priority>`,
+      '  </url>'
+    );
+  }
+  lines.push('</urlset>');
+  const outPath = path.join(ROOT, 'sitemap-intl.xml');
+  fs.writeFileSync(outPath, lines.join('\n') + '\n', 'utf8');
+  return urls;
 }
 
-// Insert locUrls (deduplicate)
-for (const item of locUrls) {
-  if (!urlMap.has(item.loc)) {
-    urlMap.set(item.loc, item);
-  } else {
-    const existing = urlMap.get(item.loc);
-    if (parseFloat(item.priority) > parseFloat(existing.priority)) {
-      urlMap.set(item.loc, item);
+function run() {
+  const mainUrls = parseUrlset(path.join(ROOT, 'sitemap-main.xml'));
+  const locUrls = parseUrlset(path.join(ROOT, 'sitemap-locations.xml'));
+  const intlUrls = buildSitemapIntl();
+
+  const seen = new Map();
+  const children = [
+    ['sitemap-main.xml', mainUrls],
+    ['sitemap-locations.xml', locUrls],
+    ['sitemap-intl.xml', intlUrls],
+  ];
+
+  const dupes = [];
+  const htmlUrls = [];
+
+  for (const [fname, list] of children) {
+    const fileSet = new Set();
+    for (const u of list) {
+      if (u.endsWith('.html')) htmlUrls.push(`${fname}: ${u}`);
+      if (fileSet.has(u)) dupes.push(`${fname} internal dup: ${u}`);
+      fileSet.add(u);
+      if (seen.has(u)) {
+        dupes.push(`Overlap (${seen.get(u)} & ${fname}): ${u}`);
+      } else {
+        seen.set(u, fname);
+      }
     }
   }
+
+  if (htmlUrls.length > 0 || dupes.length > 0) {
+    console.error('Sitemap validation failed:');
+    htmlUrls.forEach((e) => console.error('  .html:', e));
+    dupes.forEach((e) => console.error('  dup:', e));
+    process.exit(1);
+  }
+
+  const indexXml = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    `<sitemapindex xmlns="${NS}">`,
+    '  <sitemap>',
+    '    <loc>https://www.medical365.in/sitemap-main.xml</loc>',
+    '    <lastmod>2026-12-01</lastmod>',
+    '  </sitemap>',
+    '  <sitemap>',
+    '    <loc>https://www.medical365.in/sitemap-locations.xml</loc>',
+    '    <lastmod>2026-12-01</lastmod>',
+    '  </sitemap>',
+    '  <sitemap>',
+    '    <loc>https://www.medical365.in/sitemap-intl.xml</loc>',
+    '    <lastmod>2026-12-10</lastmod>',
+    '  </sitemap>',
+    '</sitemapindex>',
+    '',
+  ].join('\n');
+
+  fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), indexXml, 'utf8');
+  console.log(
+    `Updated sitemap.xml (<sitemapindex>): main=${mainUrls.length}, locations=${locUrls.length}, intl=${intlUrls.length}, total=${seen.size}, overlaps=0`
+  );
 }
 
-console.log(`Total unique deduplicated URLs: ${urlMap.size}`);
-
-// Sort: Homepage first, then by priority descending, then alphabetical
-const sorted = Array.from(urlMap.values()).sort((a, b) => {
-  if (a.loc === 'https://www.medical365.in/' || a.loc === 'https://www.medical365.in') return -1;
-  if (b.loc === 'https://www.medical365.in/' || b.loc === 'https://www.medical365.in') return 1;
-  const pDiff = parseFloat(b.priority) - parseFloat(a.priority);
-  if (Math.abs(pDiff) > 0.001) return pDiff;
-  return a.loc.localeCompare(b.loc);
-});
-
-let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-for (const item of sorted) {
-  xml += `  <url>\n    <loc>${item.loc}</loc>\n    <lastmod>${item.lastmod}</lastmod>\n    <changefreq>${item.changefreq}</changefreq>\n    <priority>${item.priority}</priority>\n  </url>\n`;
+if (require.main === module) {
+  run();
 }
-xml += `</urlset>\n`;
-
-fs.writeFileSync(outXmlPath, xml, 'utf8');
-console.log(`Successfully generated unified sitemap.xml with ${sorted.length} unique URLs!`);
