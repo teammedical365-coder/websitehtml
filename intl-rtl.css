@@ -50,23 +50,31 @@ html[dir="rtl"] .m365-intl-arrow {
   transform: scaleX(-1);
 }
 
-/* Header & Navigation Flow in RTL */
+/* Header, Mega-Menu & Homepage Footer Flow in RTL */
 html[dir="rtl"] .header-container {
   flex-direction: row-reverse;
 }
 
-html[dir="rtl"] .nav-list {
+html[dir="rtl"] .nav-links {
   flex-direction: row-reverse;
 }
 
 html[dir="rtl"] .m365-intl-topbar-inner,
 html[dir="rtl"] .m365-intl-regions,
 html[dir="rtl"] .m365-intl-controls,
-html[dir="rtl"] .m365-intl-footer-bottom,
+html[dir="rtl"] #mega-footer,
+html[dir="rtl"] #mega-footer .mf-cta-inner,
+html[dir="rtl"] #mega-footer .mf-bottom,
 html[dir="rtl"] .m365-seo-hero-cta,
 html[dir="rtl"] .m365-seo-pills,
 html[dir="rtl"] .m365-seo-aeo-highlights {
   direction: rtl;
+  text-align: start;
+}
+
+html[dir="rtl"] .m365-intl-lang-menu {
+  inset-inline-end: 0;
+  inset-inline-start: auto;
 }
 
 /* WhatsApp Floating Launcher Follows Logical Inline End (Left in RTL) */

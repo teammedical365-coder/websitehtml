@@ -38,6 +38,42 @@ function escapeAttr(str) {
     .replace(/>/g, '&gt;');
 }
 
+const INDEX_HTML_PATH = path.join(ROOT, 'index.html');
+let _cachedHomeChrome = null;
+
+function getHomeHeaderAndFooter() {
+  if (_cachedHomeChrome) return _cachedHomeChrome;
+  const homeHtml = fs.readFileSync(INDEX_HTML_PATH, 'utf8');
+
+  const hdrStart = homeHtml.indexOf('<div class="mobile-overlay"');
+  const hdrEnd = homeHtml.indexOf('</header>', hdrStart);
+  if (hdrStart === -1 || hdrEnd === -1) {
+    throw new Error('Could not locate exact homepage header in index.html');
+  }
+  const rawHeader = homeHtml.slice(hdrStart, hdrEnd + '</header>'.length);
+
+  const ftrStart = homeHtml.indexOf('<footer id="mega-footer"');
+  const mfBodyEndToken = '</div><!-- /mf-body -->';
+  const mfBodyEnd = homeHtml.indexOf(mfBodyEndToken, ftrStart);
+  if (ftrStart === -1 || mfBodyEnd === -1) {
+    throw new Error('Could not locate exact homepage #mega-footer in index.html');
+  }
+  const rawFooter = `${homeHtml.slice(ftrStart, mfBodyEnd + mfBodyEndToken.length)}\n    </footer>`;
+
+  _cachedHomeChrome = { rawHeader, rawFooter };
+  return _cachedHomeChrome;
+}
+
+const INTL_LANGUAGES = [
+  { code: 'en', label: 'English (EN)', shortLabel: 'English (EN)', badge: 'EN', dir: 'ltr' },
+  { code: 'ar', label: 'العربية (AR)', shortLabel: 'العربية (AR)', badge: 'AR · RTL', dir: 'rtl' },
+  { code: 'id', label: 'Bahasa Indonesia (ID)', shortLabel: 'Indonesia (ID)', badge: 'ID', dir: 'ltr' },
+  { code: 'vi', label: 'Tiếng Việt (VI)', shortLabel: 'Tiếng Việt (VI)', badge: 'VI', dir: 'ltr' },
+  { code: 'tl', label: 'Filipino (TL)', shortLabel: 'Filipino (TL)', badge: 'TL', dir: 'ltr' },
+  { code: 'fr', label: 'Français (FR)', shortLabel: 'Français (FR)', badge: 'FR', dir: 'ltr' },
+  { code: 'es', label: 'Español (ES)', shortLabel: 'Español (ES)', badge: 'ES', dir: 'ltr' },
+];
+
 function buildRegionSwitcher(page) {
   const regions = [
     { code: 'IN', label: 'India', href: 'https://www.medical365.in/' },
@@ -55,9 +91,10 @@ function buildRegionSwitcher(page) {
     })
     .join('\n          ');
 
-  const rtlBtnHtml = page.rtl_toggle
-    ? `<button type="button" class="m365-intl-rtl-btn" data-rtl-toggle data-rtl-supported="true" aria-pressed="false">العربية (RTL View)</button>`
-    : '';
+  const langOptionsHtml = INTL_LANGUAGES.map(
+    (l, idx) =>
+      `<li role="option" aria-selected="${idx === 0 ? 'true' : 'false'}" data-lang="${l.code}"><button type="button" class="m365-intl-lang-opt${idx === 0 ? ' active' : ''}" data-lang="${l.code}" data-label="${escapeAttr(l.shortLabel)}" data-dir="${l.dir}"><span>${l.label}</span><span class="m365-intl-lang-code">${l.badge}</span></button></li>`
+  ).join('\n              ');
 
   return `<div class="m365-intl-topbar" role="region" aria-label="Region and Language Switcher">
       <div class="m365-intl-topbar-inner">
@@ -67,188 +104,49 @@ function buildRegionSwitcher(page) {
         </div>
         <div class="m365-intl-controls">
           <span class="m365-intl-badge-inline">${escapeAttr(page.compliance_short || 'Cloud HIMS')} • ${escapeAttr(page.currency_code || 'USD')}</span>
-          ${rtlBtnHtml}
+          <div class="m365-intl-lang-dropdown notranslate" id="m365-intl-lang-dropdown">
+            <button type="button" id="m365-intl-lang-btn" class="m365-intl-lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Change Language">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span id="m365-intl-lang-current">English (EN)</span>
+              <svg class="m365-intl-lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <ul id="m365-intl-lang-menu" class="m365-intl-lang-menu" role="listbox" aria-label="Select Language" hidden>
+              ${langOptionsHtml}
+            </ul>
+          </div>
+          <div id="google_translate_element" class="m365-gt-hidden" aria-hidden="true"></div>
         </div>
       </div>
     </div>`;
 }
 
 function buildIntlHeader(page, assetPrefix) {
+  const { rawHeader } = getHomeHeaderAndFooter();
   const switcherHtml = buildRegionSwitcher(page);
-  return `<div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
-  <header class="main-header" id="main-header">
-    ${switcherHtml}
-    <div class="header-container">
-      <div class="logo">
-        <a href="${page.canonical_url}" aria-label="Medical365 International Home">
-          <img src="${assetPrefix}medical365fav.webp" alt="Medical365 Global Logo" width="42" height="42">
-          <span class="logo-text">MEDICAL<span>365</span></span>
-        </a>
-      </div>
-
-      <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="main-nav" id="main-nav" aria-label="International Primary Navigation">
-        <div class="mobile-drawer-header">
-          <div class="mobile-drawer-logo">
-            <img src="${assetPrefix}medical365fav.webp" alt="Medical365 Logo" width="32" height="32">
-            <span>MEDICAL<span>365</span></span>
-          </div>
-          <button class="mobile-close-btn" id="close-menu" aria-label="Close navigation menu">×</button>
-        </div>
-
-        <div class="mobile-nav-scroll">
-          <ul class="nav-list">
-            <li class="nav-item dropdown">
-              <button class="nav-link solutions-toggle" aria-expanded="false">
-                Global Solutions <span class="chevron">▾</span>
-              </button>
-              <div class="mega-menu" id="mega-menu-content">
-                <div class="mega-menu-container">
-                  <div class="mega-tabs" role="tablist">
-                    <button class="tab-btn active" role="tab" aria-selected="true" data-target="intl-gcc">GCC &amp; Middle East</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" data-target="intl-ai">AI Clinical Wedge</button>
-                    <button class="tab-btn" role="tab" aria-selected="false" data-target="intl-modules">Core Modules</button>
-                  </div>
-                  <div class="mega-content">
-                    <div class="tab-pane active" id="intl-gcc" role="tabpanel">
-                      <div class="pane-header"><h2 class="tab-title">GCC Regional Hubs &amp; E-Claims</h2></div>
-                      <ul class="sub-menu-list two-columns">
-                        <li><a href="/hospital-management-software-uae"><span>UAE Hospitals (DHPO / Shafafiya)</span></a></li>
-                        <li><a href="/hospital-management-software-saudi-arabia"><span>Saudi Arabia (NPHIES / PDPL)</span></a></li>
-                        <li><a href="/hospital-management-software-qatar"><span>Qatar Hospitals &amp; Polyclinics</span></a></li>
-                        <li><a href="/hospital-management-software-oman"><span>Oman Health Facilities</span></a></li>
-                        <li><a href="/nphies-compliant-hms-saudi-arabia"><span>NPHIES E-Claims Suite (KSA)</span></a></li>
-                        <li><a href="/dhpo-shafafiya-hms-uae"><span>DHPO &amp; Shafafiya Hub (UAE)</span></a></li>
-                        <li><a href="/jci-accredited-hospital-software-gcc"><span>JCI Accreditation Software</span></a></li>
-                      </ul>
-                    </div>
-                    <div class="tab-pane" id="intl-ai" role="tabpanel">
-                      <div class="pane-header"><h2 class="tab-title">AI Scribe &amp; Global Expansion</h2></div>
-                      <ul class="sub-menu-list two-columns">
-                        <li><a href="/ai-medical-scribe-gcc"><span>AI Medical Scribe (GCC)</span></a></li>
-                        <li><a href="/ai-medical-scribe-usa"><span>Outpatient AI Scribe (USA HIPAA)</span></a></li>
-                        <li><a href="/ai-medical-scribe-uk"><span>Outpatient AI Scribe (UK NHS/Private)</span></a></li>
-                        <li><a href="/hospital-management-software-philippines"><span>Philippines Cloud HMS</span></a></li>
-                        <li><a href="/hospital-management-software-indonesia"><span>Indonesia Cloud HMS</span></a></li>
-                        <li><a href="/hospital-management-software-kenya"><span>Kenya Hospital Software</span></a></li>
-                      </ul>
-                    </div>
-                    <div class="tab-pane" id="intl-modules" role="tabpanel">
-                      <div class="pane-header"><h2 class="tab-title">${page.is_outpatient_wedge ? 'Outpatient AI Wedge Modules' : 'Connected Hospital Modules'}</h2></div>
-                      <ul class="sub-menu-list two-columns">
-                        ${
-                          page.is_outpatient_wedge
-                            ? `<li><a href="/ai-medical-scribe-usa"><span>Ambient AI Clinical Scribe (US)</span></a></li>
-                        <li><a href="/ai-medical-scribe-uk"><span>Ambient AI Clinical Scribe (UK)</span></a></li>
-                        <li><a href="/compare/medical365-vs-athenahealth-outpatient"><span>Compare vs athenahealth</span></a></li>
-                        <li><a href="/compare/medical365-vs-tebra-kareo"><span>Compare vs Tebra (Kareo)</span></a></li>
-                        <li><a href="#m365-intl-demo"><span>Autonomous Outpatient RCM</span></a></li>`
-                            : `<li><a href="/emr-ehr-software"><span>EMR / EHR Clinical Records</span></a></li>
-                        <li><a href="/virtual-opd"><span>OPD &amp; Digital Front Door</span></a></li>
-                        <li><a href="/ipd-management-software"><span>IPD &amp; Ward Bed Matrix</span></a></li>
-                        <li><a href="/icu-management-software"><span>ICU Critical Care EMR</span></a></li>
-                        <li><a href="/diagnostic/lims-lab-software"><span>HL7/ASTM Laboratory LIMS</span></a></li>
-                        <li><a href="/ris-pacs"><span>Radiology RIS &amp; Web DICOM</span></a></li>
-                        <li><a href="/pharmacy"><span>Pharmacy FEFO &amp; Inventory</span></a></li>`
-                        }
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </li>
-            <li><a href="/nphies-compliant-hms-saudi-arabia" class="nav-item">NPHIES &amp; DHPO</a></li>
-            <li><a href="/ai-medical-scribe-gcc" class="nav-item">AI Scribe</a></li>
-            <li><a href="/compare" class="nav-item">Compare</a></li>
-            <li><a href="#m365-intl-demo" class="nav-item">Book Demo</a></li>
-          </ul>
-        </div>
-        <div class="mobile-cta-wrapper">
-          <a href="https://signup.medical365.in/" class="btn-signup-header">Free Trial</a>
-          <a href="#m365-intl-demo" class="btn-primary">Request Regional Demo</a>
-        </div>
-      </nav>
-
-      <div class="header-cta">
-        <a href="https://signup.medical365.in/" class="btn-signup-header">Free Trial</a>
-        <a href="#m365-intl-demo" class="btn-primary">Book Demo</a>
-      </div>
-    </div>
-  </header>`;
+  let headerHtml = rawHeader.replace(
+    '<header class="main-header" id="main-header">',
+    `<header class="main-header" id="main-header">\n    ${switcherHtml}`
+  );
+  // Adjust relative asset path & add explicit dimensions on header/mobile logos cleanly (CRLF/LF agnostic)
+  headerHtml = headerHtml
+    .replace(
+      /<img\s+fetchpriority="high"\s+src="medical365fav\.webp"\s+alt="MEDICAL365"\s+class="logo-img">/i,
+      `<img fetchpriority="high" src="${assetPrefix}medical365fav.webp" alt="MEDICAL365" width="42" height="42" class="logo-img">`
+    )
+    .replace(
+      /<img\s+loading="lazy"\s+src="medical365fav\.webp"\s+alt="MEDICAL365"\s+class="logo-img-mobile">/i,
+      `<img loading="lazy" src="${assetPrefix}medical365fav.webp" alt="MEDICAL365" width="32" height="32" class="logo-img-mobile">`
+    )
+    .replace(/src="medical365fav\.webp"/g, `src="${assetPrefix}medical365fav.webp" width="32" height="32"`);
+  return headerHtml;
 }
 
-function buildIntlFooter(page) {
-  const defaultBadges = page.is_outpatient_wedge
-    ? ['✓ HIPAA / UK GDPR', '✓ SOC 2 Type II Ready', '✓ HL7 FHIR R4', '✓ Ambient AI Scribe']
-    : ['✓ HL7 FHIR R4', '✓ ICD-10 & SNOMED CT', '✓ ISO 27001 Ready', '✓ TLS Encrypted'];
-  const badges = (page.footer_badges || defaultBadges)
-    .map((b) => `<span class="m365-intl-footer-badge">${b}</span>`)
-    .join('\n          ');
-
-  const blurb =
-    page.footer_blurb ||
-    'AI-native Cloud Hospital Management Software, Ambient Clinical Scribe, and Bidirectional Diagnostics built for GCC, SEA, Africa, UK, and US outpatient and inpatient care providers.';
-
-  return `<footer id="m365-intl-footer" role="contentinfo">
-    <div class="m365-intl-footer-grid">
-      <div>
-        <div style="font-weight:900; font-size:24px; color:#ffffff; letter-spacing:-0.4px; margin-bottom:12px;">MEDICAL365 <span style="color:#37B39C;">GLOBAL</span></div>
-        <p style="font-size:0.9rem; line-height:1.6; color:#94a3b8; margin:0;">${blurb}</p>
-        <div class="m365-intl-footer-badges">
-          ${badges}
-        </div>
-      </div>
-
-      <div>
-        <h3 class="m365-intl-footer-title">GCC &amp; Compliance</h3>
-        <ul class="m365-intl-footer-links">
-          <li><a href="/hospital-management-software-uae">UAE Hospital Software</a></li>
-          <li><a href="/hospital-management-software-saudi-arabia">Saudi Arabia Hospital HMS</a></li>
-          <li><a href="/nphies-compliant-hms-saudi-arabia">NPHIES Compliance (KSA)</a></li>
-          <li><a href="/dhpo-shafafiya-hms-uae">DHPO &amp; Shafafiya (UAE)</a></li>
-          <li><a href="/jci-accredited-hospital-software-gcc">JCI Accreditation Readiness</a></li>
-          <li><a href="/ai-medical-scribe-gcc">AI Medical Scribe (GCC)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3 class="m365-intl-footer-title">Global Regions</h3>
-        <ul class="m365-intl-footer-links">
-          <li><a href="/hospital-management-software-qatar">Qatar Hospital Software</a></li>
-          <li><a href="/hospital-management-software-oman">Oman Hospital Software</a></li>
-          <li><a href="/hospital-management-software-philippines">Philippines Cloud HMS</a></li>
-          <li><a href="/hospital-management-software-indonesia">Indonesia Cloud HMS</a></li>
-          <li><a href="/hospital-management-software-vietnam">Vietnam Cloud HMS</a></li>
-          <li><a href="/hospital-management-software-kenya">Kenya Hospital Software</a></li>
-          <li><a href="/hospital-management-software-nigeria">Nigeria Hospital Software</a></li>
-          <li><a href="/ai-medical-scribe-usa">US Outpatient AI Scribe</a></li>
-          <li><a href="/ai-medical-scribe-uk">UK Outpatient AI Scribe</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3 class="m365-intl-footer-title">Platform &amp; Trust</h3>
-        <ul class="m365-intl-footer-links">
-          <li><a href="#m365-intl-demo">Schedule Regional Demo</a></li>
-          <li><a href="/compare">Compare Global &amp; GCC Vendors</a></li>
-          <li><a href="/compare/medical365-vs-intersystems-trakcare">Medical365 vs TrakCare</a></li>
-          <li><a href="/compare/medical365-vs-oracle-health-cerner">Medical365 vs Oracle Health</a></li>
-          <li><a href="/compare/medical365-vs-athenahealth-outpatient">Medical365 vs athenahealth</a></li>
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/terms-of-service">Terms of Service</a></li>
-          <li><a href="/compliance-security">Security Architecture</a></li>
-          <li><a href="mailto:support@medical365.in">support@medical365.in</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="m365-intl-footer-bottom">
-      <span>© 2026 Medical365 by Chonexa Technologies. Multi-Region Clinical &amp; Revenue Cloud.</span>
-      <span>Active Region: <strong>${escapeAttr(page.region_name)}</strong> (${escapeAttr(page.currency_code)})</span>
-    </div>
-  </footer>`;
+function buildIntlFooter(page, assetPrefix) {
+  const { rawFooter } = getHomeHeaderAndFooter();
+  const prefix = assetPrefix || '';
+  return rawFooter
+    .replace(/href="sitemap\.xml"/g, `href="${prefix}sitemap.xml"`)
+    .replace(/href="([a-z0-9][a-z0-9-]*)"/gi, 'href="/$1"');
 }
 
 const COUNTRY_HMS_HREFLANG = [
@@ -517,7 +415,7 @@ function renderIntlPage(template, page) {
     FAQ_LEAD: page.faq_lead || 'Direct answers on compliance, data residency, Arabic RTL workflows, pricing currency, and migration timelines.',
     FAQ_HTML: faqHtml,
     CROSS_LINKS_HTML: crossLinksHtml,
-    INTL_FOOTER_HTML: buildIntlFooter(page),
+    INTL_FOOTER_HTML: buildIntlFooter(page, assetPrefix),
     INTL_CONFIG_JSON: JSON.stringify(intlCfg),
   };
 
