@@ -967,6 +967,233 @@ function initGlobalScripts() {
         });
     }
 
+    function initGlobalLanguageSwitcher() {
+        if (document.getElementById('m365-intl-lang-dropdown') || document.getElementById('m365-global-lang-dropdown')) {
+            return;
+        }
+
+        /* Protect captcha & dynamic math text from translation mutations */
+        document.querySelectorAll('.math-problem-badge, .math-problem-text').forEach(function (el) {
+            el.classList.add('notranslate');
+        });
+
+        var LANGS = [
+            { code: 'en', label: 'English (EN)', badge: 'EN', dir: 'ltr' },
+            { code: 'hi', label: 'हिन्दी (HI)', badge: 'HI', dir: 'ltr' },
+            { code: 'ar', label: 'العربية (AR)', badge: 'AR · RTL', dir: 'rtl' },
+            { code: 'id', label: 'Bahasa Indonesia (ID)', badge: 'ID', dir: 'ltr' },
+            { code: 'vi', label: 'Tiếng Việt (VI)', badge: 'VI', dir: 'ltr' },
+            { code: 'tl', label: 'Filipino (TL)', badge: 'TL', dir: 'ltr' },
+            { code: 'fr', label: 'Français (FR)', badge: 'FR', dir: 'ltr' },
+            { code: 'es', label: 'Español (ES)', badge: 'ES', dir: 'ltr' }
+        ];
+        var LANG_MAP = {};
+        LANGS.forEach(function (l) { LANG_MAP[l.code] = l; });
+
+        var headerEl = document.getElementById('main-header');
+        var topbar = document.createElement('div');
+        topbar.className = 'm365-lang-topbar';
+        topbar.id = 'm365-lang-topbar';
+        topbar.setAttribute('role', 'region');
+        topbar.setAttribute('aria-label', 'Region and Language Switcher');
+
+        var optsHtml = LANGS.map(function (l, idx) {
+            return '<li role="option" aria-selected="' + (idx === 0 ? 'true' : 'false') + '" data-lang="' + l.code + '">' +
+                '<button type="button" class="m365-lang-opt' + (idx === 0 ? ' active' : '') + '" data-lang="' + l.code + '" data-dir="' + l.dir + '">' +
+                '<span>' + l.label + '</span><span class="m365-lang-code">' + l.badge + '</span>' +
+                '</button></li>';
+        }).join('');
+
+        topbar.innerHTML =
+            '<div class="m365-lang-topbar-inner">' +
+                '<div class="m365-lang-regions">' +
+                    '<span class="m365-lang-region-label">Editions:</span>' +
+                    '<a href="/" class="m365-lang-region-link">India</a>' +
+                    '<a href="/hospital-management-software-uae" class="m365-lang-region-link">UAE</a>' +
+                    '<a href="/hospital-management-software-saudi-arabia" class="m365-lang-region-link">Saudi Arabia</a>' +
+                    '<a href="/hospital-management-software-qatar" class="m365-lang-region-link">Qatar</a>' +
+                    '<a href="/ai-medical-scribe-usa" class="m365-lang-region-link">US AI</a>' +
+                    '<a href="/ai-medical-scribe-uk" class="m365-lang-region-link">UK AI</a>' +
+                '</div>' +
+                '<div class="m365-lang-controls">' +
+                    '<div class="m365-lang-dropdown notranslate" id="m365-global-lang-dropdown">' +
+                        '<button type="button" id="m365-global-lang-btn" class="m365-lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Change Language">' +
+                            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>' +
+                            '<span id="m365-global-lang-current">English (EN)</span>' +
+                            '<svg class="m365-lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>' +
+                        '</button>' +
+                        '<ul id="m365-global-lang-menu" class="m365-lang-menu" role="listbox" aria-label="Select Language" hidden>' +
+                            optsHtml +
+                        '</ul>' +
+                    '</div>' +
+                    '<div id="google_translate_element" class="m365-lang-gt-hidden" aria-hidden="true"></div>' +
+                '</div>' +
+            '</div>';
+
+        if (headerEl) {
+            headerEl.insertBefore(topbar, headerEl.firstChild);
+        } else if (document.body) {
+            document.body.insertBefore(topbar, document.body.firstChild);
+        }
+        syncPadding();
+
+        var gtLoaded = false;
+        var pendingLang = null;
+
+        function suppressBannerOffset() {
+            if (document.body && document.body.style && document.body.style.top && document.body.style.top !== '0px') {
+                document.body.style.top = '0px';
+            }
+            document.querySelectorAll('iframe.goog-te-banner-frame, .goog-te-banner-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd').forEach(function (el) {
+                el.style.display = 'none';
+                el.style.visibility = 'hidden';
+            });
+        }
+
+        function setCookie(lang) {
+            try {
+                var host = window.location.hostname;
+                if (!lang || lang === 'en') {
+                    document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+                    if (host) {
+                        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + host;
+                        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.' + host.replace(/^www\./, '');
+                    }
+                } else {
+                    var val = '/en/' + lang;
+                    document.cookie = 'googtrans=' + val + '; path=/; SameSite=Lax';
+                    if (host) {
+                        document.cookie = 'googtrans=' + val + '; path=/; domain=' + host + '; SameSite=Lax';
+                    }
+                }
+            } catch (_) {}
+        }
+
+        function triggerCombo(lang) {
+            var combo = document.querySelector('.goog-te-combo');
+            if (!combo) return false;
+            var targetVal = (!lang || lang === 'en') ? '' : lang;
+            if (lang === 'en') {
+                var hasEn = Array.prototype.some.call(combo.options, function (o) { return o.value === 'en'; });
+                if (hasEn) targetVal = 'en';
+            }
+            if (combo.value !== targetVal) {
+                combo.value = targetVal;
+                combo.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+            window.setTimeout(suppressBannerOffset, 150);
+            window.setTimeout(suppressBannerOffset, 600);
+            return true;
+        }
+
+        function ensureTranslateEngine(lang) {
+            setCookie(lang);
+            if (triggerCombo(lang)) return;
+            pendingLang = lang;
+            if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
+                return;
+            }
+            if (gtLoaded) return;
+            gtLoaded = true;
+            window.m365GlobalTranslateInit = function () {
+                if (!window.google || !window.google.translate || !window.google.translate.TranslateElement) return;
+                new window.google.translate.TranslateElement({
+                    pageLanguage: 'en',
+                    includedLanguages: 'en,hi,ar,id,vi,tl,fr,es',
+                    autoDisplay: false
+                }, 'google_translate_element');
+                var tries = 0;
+                var timer = window.setInterval(function () {
+                    tries++;
+                    if (triggerCombo(pendingLang || 'en') || tries > 20) {
+                        window.clearInterval(timer);
+                    }
+                }, 150);
+            };
+            var sc = document.createElement('script');
+            sc.src = 'https://translate.googleapis.com/translate_a/element.js?cb=m365GlobalTranslateInit';
+            sc.async = true;
+            document.head.appendChild(sc);
+        }
+
+        var wrap = document.getElementById('m365-global-lang-dropdown');
+        var btn = document.getElementById('m365-global-lang-btn');
+        var menu = document.getElementById('m365-global-lang-menu');
+        var curLabel = document.getElementById('m365-global-lang-current');
+        var opts = topbar.querySelectorAll('.m365-lang-opt');
+
+        function setOpen(open) {
+            if (!btn || !menu) return;
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            if (open) menu.removeAttribute('hidden');
+            else menu.setAttribute('hidden', '');
+        }
+
+        function applyLang(lang, shouldTranslate) {
+            var code = LANG_MAP[lang] ? lang : 'en';
+            var meta = LANG_MAP[code];
+            document.documentElement.setAttribute('dir', meta.dir);
+            document.documentElement.setAttribute('lang', code);
+            if (curLabel) curLabel.textContent = meta.label;
+            opts.forEach(function (o) {
+                var isAct = o.getAttribute('data-lang') === code;
+                o.classList.toggle('active', isAct);
+                var li = o.closest('li');
+                if (li) li.setAttribute('aria-selected', isAct ? 'true' : 'false');
+            });
+            try { localStorage.setItem('m365_intl_lang', code); } catch (_) {}
+            if (shouldTranslate || code !== 'en') {
+                ensureTranslateEngine(code);
+            } else {
+                setCookie('en');
+            }
+            suppressBannerOffset();
+            syncPadding();
+        }
+
+        if (btn && menu) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                setOpen(btn.getAttribute('aria-expanded') !== 'true');
+            });
+            opts.forEach(function (opt) {
+                opt.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    var sel = opt.getAttribute('data-lang') || 'en';
+                    setOpen(false);
+                    applyLang(sel, true);
+                });
+            });
+            document.addEventListener('click', function (e) {
+                if (wrap && !wrap.contains(e.target)) setOpen(false);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') setOpen(false);
+            });
+        }
+
+        try {
+            var saved = localStorage.getItem('m365_intl_lang');
+            if (saved && LANG_MAP[saved] && saved !== 'en') {
+                applyLang(saved, true);
+            } else {
+                applyLang('en', false);
+            }
+        } catch (_) {
+            applyLang('en', false);
+        }
+
+        if (window.MutationObserver && document.body) {
+            new MutationObserver(suppressBannerOffset).observe(document.body, {
+                attributes: true,
+                attributeFilter: ['style']
+            });
+        }
+    }
+
+    initGlobalLanguageSwitcher();
     initLeadTracking();
 }
 

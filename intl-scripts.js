@@ -19,6 +19,7 @@
 
     var INTL_LANGS = {
         en: { label: 'English (EN)', dir: 'ltr' },
+        hi: { label: 'हिन्दी (HI)', dir: 'ltr' },
         ar: { label: 'العربية (AR)', dir: 'rtl' },
         id: { label: 'Indonesia (ID)', dir: 'ltr' },
         vi: { label: 'Tiếng Việt (VI)', dir: 'ltr' },
@@ -90,7 +91,7 @@
             if (!window.google || !window.google.translate || !window.google.translate.TranslateElement) return;
             new window.google.translate.TranslateElement({
                 pageLanguage: 'en',
-                includedLanguages: 'en,ar,id,vi,tl,fr,es',
+                includedLanguages: 'en,hi,ar,id,vi,tl,fr,es',
                 autoDisplay: false
             }, 'google_translate_element');
             var attempts = 0;

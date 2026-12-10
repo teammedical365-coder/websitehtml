@@ -66,6 +66,7 @@ function getHomeHeaderAndFooter() {
 
 const INTL_LANGUAGES = [
   { code: 'en', label: 'English (EN)', shortLabel: 'English (EN)', badge: 'EN', dir: 'ltr' },
+  { code: 'hi', label: 'हिन्दी (HI)', shortLabel: 'हिन्दी (HI)', badge: 'HI', dir: 'ltr' },
   { code: 'ar', label: 'العربية (AR)', shortLabel: 'العربية (AR)', badge: 'AR · RTL', dir: 'rtl' },
   { code: 'id', label: 'Bahasa Indonesia (ID)', shortLabel: 'Indonesia (ID)', badge: 'ID', dir: 'ltr' },
   { code: 'vi', label: 'Tiếng Việt (VI)', shortLabel: 'Tiếng Việt (VI)', badge: 'VI', dir: 'ltr' },
