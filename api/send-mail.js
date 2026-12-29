@@ -15,6 +15,7 @@ export default async function handler(req, res) {
       Email: ${data.email}
       Phone: ${data.phone_number}
       Organization: ${data.organization_name || 'N/A'}
+      City: ${data.city || 'N/A'}
       Facility Type: ${data.facility_type || 'N/A'}
       Bed Count: ${data.bed_count || 'N/A'}
       Challenges: ${data.challenges || 'N/A'}

@@ -936,6 +936,7 @@ function initGlobalScripts() {
                 var org = formData.get('organization_name') || formData.get('hospital_name') || formData.get('subject') || 'Healthcare Facility';
                 var facType = formData.get('facility_type') || 'Clinic / Hospital';
                 var bedCount = formData.get('bed_count') || '—';
+                var city = (formData.get('city') || '').trim();
                 var message = formData.get('challenges') || formData.get('message') || (isDemo ? 'Book Demo request' : 'Contact inquiry');
                 var pageUrl = window.location.pathname || '/';
 
@@ -958,6 +959,7 @@ function initGlobalScripts() {
                     email: email,
                     phone: phone,
                     organization: org,
+                    city: city || undefined,
                     facilityType: facType,
                     bedCount: bedCount,
                     message: message,

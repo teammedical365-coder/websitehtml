@@ -211,7 +211,16 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
-        // 4. Optional Message and Additional Facility Details
+        // 4. Mandatory City Validation (when City field is present on the form)
+        var cityInput = form.querySelector('#city') || form.querySelector('[name="city"]');
+        var city = (formData.get('city') || '').trim();
+        if (cityInput && cityInput.hasAttribute('required') && !city) {
+            showFormStatus(statusDiv, 'Please enter your city.', true);
+            cityInput.focus();
+            return;
+        }
+
+        // 5. Optional Message and Additional Facility Details
         var challenges = (formData.get('challenges') || formData.get('message') || '').trim();
         var orgName = (formData.get('organization_name') || '').trim();
         var facType = (formData.get('facility_type') || '').trim();
@@ -219,6 +228,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         var demoDetails = [];
         if (orgName) demoDetails.push('Organization: ' + orgName);
+        if (city) demoDetails.push('City: ' + city);
         if (facType) demoDetails.push('Facility Type: ' + facType);
         if (bedCount) demoDetails.push('Beds/Doctors: ' + bedCount);
         if (challenges) demoDetails.push('Notes: ' + challenges);
@@ -262,6 +272,9 @@ document.addEventListener('DOMContentLoaded', function () {
             landingPage: window.location.href,
             source: 'Website'
         };
+        if (city) {
+            payload.city = city;
+        }
 
         // Sync local demo storage
         var localObj = {};
@@ -306,9 +319,10 @@ document.addEventListener('DOMContentLoaded', function () {
             // (Priority 7 & 8: Triggered ONLY after successful CRM lead creation; failure does NOT rollback CRM lead)
             try {
                 var emailAccessKey = formData.get('access_key') || WEB3FORMS_ACCESS_KEY;
+                var locationSuffix = orgName ? (city ? orgName + ', ' + city : orgName) : city;
                 var emailPayload = {
                     access_key: emailAccessKey,
-                    subject: 'New Medical365 Demo Lead: ' + fullName + (orgName ? ' (' + orgName + ')' : ''),
+                    subject: 'New Medical365 Demo Lead: ' + fullName + (locationSuffix ? ' (' + locationSuffix + ')' : ''),
                     from_name: 'Medical365 Leads',
                     name: fullName,
                     phone: phone
@@ -320,6 +334,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
                 if (orgName) {
                     emailPayload.company = orgName;
+                }
+
+                if (city) {
+                    emailPayload.city = city;
                 }
 
                 if (facType) {
@@ -433,6 +451,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 status: 'New',
                 source: form.id === 'demo-form' ? 'Medical365 Website - Book a Demo' : 'Website',
                 organization: object.organization_name || object.facility_name || '',
+                city: object.city || '',
                 facilityType: object.facility_type || '',
                 bedCount: object.bed_count || '',
                 challenges: object.challenges || object.message || '',
