@@ -89,6 +89,9 @@ RewriteRule ^hospital-management-software-sri-ganganagar(\.html)?$ /location/sri
 RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^\ ]+)\.html
 RewriteRule ^/?(.*)\.html$ /$1 [L,R=301]
 
+# Serve /blogs and /blogs/ cleanly from blogs.html (prevents 403 Forbidden on blogs/ directory)
+RewriteRule ^blogs/?$ blogs.html [L]
+
 # 3. Internally add .html to extensionless URLs if that .html file exists
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
