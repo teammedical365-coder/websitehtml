@@ -1,0 +1,547 @@
+/* ==============================================================================
+   Medical365 UP FSDA Compliance Pages Stylesheet
+   Scoped strictly under .fsda-* classes (zero global selectors).
+   ============================================================================== */
+
+.fsda-page {
+  color: #1e293b;
+  background: #ffffff;
+  font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+}
+
+.fsda-container {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  box-sizing: border-box;
+}
+
+.fsda-container-narrow {
+  max-width: 820px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  box-sizing: border-box;
+}
+
+/* ── Breadcrumbs ── */
+.fsda-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.fsda-breadcrumbs a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.fsda-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+/* ── Hero Band ── */
+.fsda-hero {
+  background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+  border-bottom: 1px solid #e2e8f0;
+  padding-block: 48px 56px;
+}
+
+.fsda-hero-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin: 0 0 18px;
+}
+
+.fsda-hero-lead {
+  font-size: 1.125rem;
+  color: #334155;
+  max-width: 760px;
+  margin: 0 0 28px;
+  line-height: 1.7;
+}
+
+.fsda-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.fsda-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1d4e9e 0%, #0d9488 100%);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 13px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px -6px rgba(29, 78, 158, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fsda-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -6px rgba(29, 78, 158, 0.45);
+  color: #ffffff;
+}
+
+.fsda-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #1d4e9e;
+  font-weight: 700;
+  font-size: 0.96rem;
+  padding: 12px 22px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.fsda-btn-secondary:hover {
+  border-color: #1d4e9e;
+  background: #f8fafc;
+}
+
+/* ── Content Sections ── */
+.fsda-section {
+  padding-block: 52px;
+}
+
+.fsda-section-alt {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.fsda-h2 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.25;
+  margin: 0 0 16px;
+}
+
+.fsda-h3 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.fsda-text {
+  font-size: 1.03rem;
+  color: #334155;
+  line-height: 1.72;
+  margin: 0 0 18px;
+}
+
+.fsda-inline-link {
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.fsda-inline-link:hover {
+  color: #0d9488;
+}
+
+/* ── Responsive HTML Comparison / Disclosure Table ── */
+.fsda-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  background: #ffffff;
+  margin-top: 20px;
+}
+
+.fsda-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.fsda-table th,
+.fsda-table td {
+  padding: 15px 18px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.96rem;
+  vertical-align: top;
+}
+
+.fsda-table th {
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.fsda-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.fsda-table tbody tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.fsda-table td:first-child {
+  font-weight: 700;
+  color: #0f172a;
+  width: 34%;
+}
+
+/* ── Image Placeholder Card ── */
+.fsda-media-card {
+  border: 1.5px dashed #94a3b8;
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 20px;
+  margin-block: 32px 0;
+  text-align: center;
+}
+
+.fsda-placeholder-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #e2e8f0;
+}
+
+.fsda-media-caption {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* ── Ordered Steps ── */
+.fsda-steps {
+  margin: 18px 0 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 14px;
+}
+
+.fsda-steps li {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px 20px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: #0f172a;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+/* ── Demo Form Section ── */
+.fsda-demo-anchor {
+  scroll-margin-top: 130px;
+}
+
+.fsda-form-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  padding: 36px;
+  max-width: 680px;
+  margin-inline: auto;
+  box-shadow: 0 14px 34px -10px rgba(15, 23, 42, 0.1);
+}
+
+.fsda-form-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.fsda-form-subtitle {
+  font-size: 0.95rem;
+  color: #475569;
+  margin: 0 0 24px;
+}
+
+.fsda-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: end;
+  margin-bottom: 18px;
+}
+
+.fsda-form-group {
+  margin-bottom: 18px;
+}
+
+.fsda-form-row > .fsda-form-group {
+  margin-bottom: 0;
+}
+
+.fsda-form-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 7px;
+}
+
+.fsda-form-group input,
+.fsda-form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.96rem;
+  font-family: inherit;
+  color: #0f172a;
+  background: #f8fafc;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fsda-form-group input:focus,
+.fsda-form-group select:focus {
+  background: #ffffff;
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
+}
+
+.fsda-form-card .math-captcha-container {
+  margin-bottom: 18px;
+}
+
+.fsda-form-card .math-captcha-box {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.fsda-form-card .math-captcha-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.fsda-form-card .math-captcha-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.fsda-form-card .math-captcha-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  background: #ffffff;
+}
+
+.fsda-form-card .math-captcha-refresh {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 9px 10px;
+  cursor: pointer;
+  color: #334155;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fsda-form-card .captcha-error-msg {
+  display: none;
+  color: #b91c1c;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+
+.fsda-form-submit {
+  width: 100%;
+  background: linear-gradient(135deg, #1d4e9e 0%, #0d9488 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fsda-form-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px -6px rgba(29, 78, 158, 0.36);
+}
+
+/* ── FAQ Cards ── */
+.fsda-faq-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.fsda-faq-item {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 20px 22px;
+}
+
+.fsda-faq-q {
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.fsda-faq-a {
+  font-size: 0.98rem;
+  color: #334155;
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* ── Blog Article Layout & AEO "In brief" Box ── */
+.fsda-article {
+  padding-block: 44px 64px;
+}
+
+.fsda-article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 26px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.fsda-in-brief {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-left: 5px solid #0d9488;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 32px;
+}
+
+.fsda-in-brief-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #065f46;
+  margin: 0 0 10px;
+}
+
+.fsda-in-brief-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #1e293b;
+  font-size: 0.97rem;
+  display: grid;
+  gap: 6px;
+}
+
+.fsda-bullet-list,
+.fsda-checklist {
+  margin: 0 0 20px;
+  padding-left: 20px;
+  color: #334155;
+  font-size: 1.02rem;
+  display: grid;
+  gap: 8px;
+}
+
+.fsda-checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.fsda-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.fsda-checklist li::before {
+  content: "✓";
+  color: #0d9488;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.fsda-callout {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-block: 24px;
+  font-size: 1rem;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .fsda-hero {
+    padding-block: 36px 40px;
+  }
+  .fsda-section {
+    padding-block: 38px;
+  }
+  .fsda-form-card {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .fsda-container,
+  .fsda-container-narrow {
+    padding-inline: 16px;
+  }
+  .fsda-form-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .fsda-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

@@ -225,3 +225,5 @@
 - [ABDM Compliance Guide](https://www.medical365.in/blogs/abha-integration-guide): Technical and operational walkthrough of Ayushman Bharat Digital Mission implementation for healthcare providers.
 - [DPDP Act 2023 Healthcare Guide](https://www.medical365.in/blogs/dpdp-act-2023-hospitals): Essential privacy compliance, patient consent workflows, and penalty safeguards for Indian hospitals.
 - [NABH Compliance Guide](https://www.medical365.in/blogs/nabh-compliance-guide): Digital clinical documentation and audit checklist preparation for NABH 5th Edition hospital accreditation.
+- [Pharmacy Website Software for UP FSDA Rule](https://www.medical365.in/up-pharmacy-website-compliance): Public pharmacy website, counter QR code, weekly stock disclosure, and hospital PTR/PTC price listing software for UP retail and hospital pharmacies.
+- [UP FSDA Pharmacy Website Rule 2026 Guide](https://www.medical365.in/blogs/up-fsda-pharmacy-website-rule): Detailed guide to UP FSDA's November 2026 retail and hospital pharmacy public website disclosure rule, required items, inspections, and compliance checklist.
