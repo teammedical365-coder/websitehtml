@@ -41,7 +41,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <title>Medical365 Blog & Resources — Healthcare Software Guides for Rajasthan</title>
   <meta name="description" content="Expert guides, location-specific resources, and product deep-dives for healthcare providers across Rajasthan. Explore our 16 complete guides.">
   <meta name="robots" content="index, follow">
-  <link rel="icon" type="image/jpeg" href="medical365fav.jpg">
+  <link rel="icon" type="image/jpeg" href="/medical365fav.jpg">
   <link rel="canonical" href="https://www.medical365.in/blogs">
 
   <!-- Open Graph -->
@@ -81,7 +81,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       background: var(--bg);
       color: var(--text);
       -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
     a { text-decoration: none; color: inherit; }
     img { max-width: 100%; display: block; }
@@ -167,7 +167,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* ── Search + Filter bar ── */
     #controls {
       background: var(--white); border-bottom: 1px solid var(--border);
-      position: sticky; top: 70px; z-index: 90;
+      position: sticky; top: 112px; z-index: 90;
       padding: 0;
     }
     .controls-inner {
@@ -340,6 +340,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .reveal.visible { opacity:1; transform:none; }
 
     /* ── Responsive ── */
+    @media (max-width:768px) {
+      #controls { position: static; top: auto; }
+    }
     @media (max-width:640px) {
       .header-nav .nav-link { display:none; }
       .controls-inner { padding:14px 16px; }
@@ -349,9 +352,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .footer-links { gap:24px; }
     }
   </style>
-    <link rel="stylesheet" href="global-styles.css?v=5.0">
+    <link rel="stylesheet" href="/global-styles.css?v=5.0">
     <style>
-    /* Audit Hotfixes — Stabilising Mobile & Mega Menu */
+    /* Audit Hotfixes — Stabilising Mobile, Sticky Controls & Mega Menu */
+    html, body { overflow-x: clip !important; }
     .mega-menu { background-color: #ffffff !important; z-index: 11000 !important; }
     .main-header { z-index: 10000 !important; }
     .header-container { overflow: visible !important; }
@@ -361,6 +365,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
     .br-desktop { display: block; }
     @media (max-width: 768px) { .br-desktop { display: inline; } }
+
+    /* Medical365 AI Floating Chatbot (Positioned Above WhatsApp FAB) */
+    .m365-ai-fab { position: fixed; bottom: 104px; right: 30px; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #1A56DB 0%, #0D9488 100%); border: none; box-shadow: 0 6px 20px rgba(26, 86, 219, 0.38); cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 9999; transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1); touch-action: manipulation; -webkit-tap-highlight-color: transparent; outline: none; }
+    .m365-ai-fab:hover { transform: scale(1.08) translateY(-2px); box-shadow: 0 10px 28px rgba(26, 86, 219, 0.48); }
+    .m365-ai-fab:active { transform: scale(0.96); }
+    .m365-ai-badge { position: absolute; top: -2px; right: -2px; background: #10B981; color: #ffffff; font-size: 10px; font-weight: 800; padding: 2px 6px; border-radius: 9999px; border: 2px solid #ffffff; letter-spacing: 0.5px; line-height: 1.2; }
+    .m365-ai-window { position: fixed; bottom: 175px; right: 30px; width: 420px; height: 600px; max-height: calc(100vh - 200px); background: #ffffff; border-radius: 20px; box-shadow: 0 16px 48px rgba(15, 23, 42, 0.25), 0 2px 10px rgba(15, 23, 42, 0.08); border: 1px solid #e2e8f0; z-index: 10000; display: flex; flex-direction: column; overflow: hidden; }
+    .m365-ai-header { background: linear-gradient(135deg, #1A56DB 0%, #0D9488 100%); color: #ffffff; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; height: 60px; box-sizing: border-box; }
+    .m365-ai-header-left { display: flex; align-items: center; gap: 12px; }
+    .m365-ai-avatar { width: 34px; height: 34px; background: rgba(255, 255, 255, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+    .m365-ai-title { font-size: 15px; font-weight: 700; line-height: 1.2; color: #ffffff; }
+    .m365-ai-status { font-size: 11px; color: rgba(255, 255, 255, 0.9); display: flex; align-items: center; gap: 6px; margin-top: 2px; font-weight: 500; }
+    .m365-ai-dot { width: 7px; height: 7px; background: #34D399; border-radius: 50%; display: inline-block; box-shadow: 0 0 8px #34D399; }
+    .m365-ai-close-btn { background: transparent; border: none; color: #ffffff; font-size: 26px; cursor: pointer; line-height: 1; opacity: 0.85; padding: 4px 8px; border-radius: 6px; }
+    .m365-ai-body { position: relative; width: 100%; height: calc(100% - 60px); flex: 1 1 auto; background: #ffffff; display: flex; flex-direction: column; }
+    .m365-ai-body iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; background: #ffffff; }
+    .m365-ai-loader { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #ffffff; z-index: 1; color: #64748b; font-size: 13px; font-weight: 500; }
+    .m365-spinner { width: 32px; height: 32px; border: 3px solid #e2e8f0; border-top-color: #1A56DB; border-radius: 50%; }
+    @media (max-width: 768px) {
+      .m365-ai-fab { bottom: 76px !important; right: 16px !important; width: 52px !important; height: 52px !important; }
+      .m365-ai-window { bottom: 72px; right: 10px; left: 10px; width: calc(100% - 20px); height: 75vh; max-height: 75vh; }
+    }
     </style>
 
     <!-- JSON-LD Schema (Graph + FAQ) -->
@@ -1408,7 +1434,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="posts-grid" id="flat-posts">
         <article class="post-card" data-category="Hospital Management" data-location="Jaipur"
                  data-title="best clinic management software in jaipur" data-tag="Jaipur City">
-          <a href="best-clinic-management-software-jaipur" class="card-inner" aria-label="Read: Best Clinic Management Software in Jaipur">
+          <a href="/best-clinic-management-software-jaipur" class="card-inner" aria-label="Read: Best Clinic Management Software in Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏢</span>
               <div class="card-meta-top">
@@ -1437,7 +1463,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       
         <article class="post-card" data-category="Hospital Management" data-location="Rajasthan"
                  data-title="best hospital management software in rajasthan" data-tag="State-Wide">
-          <a href="best-hospital-management-software-rajasthan" class="card-inner" aria-label="Read: Best Hospital Management Software in Rajasthan">
+          <a href="/best-hospital-management-software-rajasthan" class="card-inner" aria-label="Read: Best Hospital Management Software in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏥</span>
               <div class="card-meta-top">
@@ -1493,7 +1519,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Jodhpur"
                  data-title="outpatient software solutions in jodhpur" data-tag="Jodhpur">
-          <a href="outpatient-software-solutions-jodhpur" class="card-inner" aria-label="Read: Outpatient Software Solutions in Jodhpur">
+          <a href="/outpatient-software-solutions-jodhpur" class="card-inner" aria-label="Read: Outpatient Software Solutions in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🚪</span>
               <div class="card-meta-top">
@@ -1577,7 +1603,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Vaishali Nagar"
                  data-title="hospital queue & token management in vaishali nagar" data-tag="Jaipur Local">
-          <a href="hospital-queue-token-management-vaishali-nagar" class="card-inner" aria-label="Read: Hospital Queue & Token Management in Vaishali Nagar">
+          <a href="/hospital-queue-token-management-vaishali-nagar" class="card-inner" aria-label="Read: Hospital Queue & Token Management in Vaishali Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🎫</span>
               <div class="card-meta-top">
@@ -1689,7 +1715,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Malviya Nagar"
                  data-title="doctor mobile app in malviya nagar, jaipur" data-tag="Jaipur Local">
-          <a href="doctor-mobile-app-malviya-nagar" class="card-inner" aria-label="Read: Doctor Mobile App in Malviya Nagar, Jaipur">
+          <a href="/doctor-mobile-app-malviya-nagar" class="card-inner" aria-label="Read: Doctor Mobile App in Malviya Nagar, Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">📱</span>
               <div class="card-meta-top">
@@ -1745,7 +1771,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Clinical Operations" data-location="C-Scheme"
                  data-title="clinical assessment form software in c-scheme" data-tag="Jaipur Local">
-          <a href="clinical-assessment-form-software-c-scheme" class="card-inner" aria-label="Read: Clinical Assessment Form Software in C-Scheme">
+          <a href="/clinical-assessment-form-software-c-scheme" class="card-inner" aria-label="Read: Clinical Assessment Form Software in C-Scheme">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">📋</span>
               <div class="card-meta-top">
@@ -1857,7 +1883,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Clinical Operations" data-location="Jodhpur"
                  data-title="ris & pacs software providers in jodhpur" data-tag="Jodhpur">
-          <a href="ris-pacs-software-providers-jodhpur" class="card-inner" aria-label="Read: RIS & PACS Software Providers in Jodhpur">
+          <a href="/ris-pacs-software-providers-jodhpur" class="card-inner" aria-label="Read: RIS & PACS Software Providers in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">🩻</span>
               <div class="card-meta-top">
@@ -1941,7 +1967,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Clinical Operations" data-location="Jagatpura"
                  data-title="speech to text medical dictation in jagatpura" data-tag="Jaipur Local">
-          <a href="speech-to-text-medical-dictation-jagatpura" class="card-inner" aria-label="Read: Speech to Text Medical Dictation in Jagatpura">
+          <a href="/speech-to-text-medical-dictation-jagatpura" class="card-inner" aria-label="Read: Speech to Text Medical Dictation in Jagatpura">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">🎙️</span>
               <div class="card-meta-top">
@@ -1969,7 +1995,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Clinical Operations" data-location="Kota"
                  data-title="diabetes care management software in kota" data-tag="Kota">
-          <a href="diabetes-care-management-software-kota" class="card-inner" aria-label="Read: Diabetes Care Management Software in Kota">
+          <a href="/diabetes-care-management-software-kota" class="card-inner" aria-label="Read: Diabetes Care Management Software in Kota">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">🩹</span>
               <div class="card-meta-top">
@@ -2025,7 +2051,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Finance & Revenue" data-location="Ajmer"
                  data-title="healthcare billing software in ajmer" data-tag="Ajmer">
-          <a href="healthcare-billing-software-ajmer" class="card-inner" aria-label="Read: Healthcare Billing Software in Ajmer">
+          <a href="/healthcare-billing-software-ajmer" class="card-inner" aria-label="Read: Healthcare Billing Software in Ajmer">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">🧾</span>
               <div class="card-meta-top">
@@ -2053,7 +2079,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Finance & Revenue" data-location="Tonk Road"
                  data-title="accounts payable software for hospitals in tonk road" data-tag="Jaipur Local">
-          <a href="accounts-payable-software-hospitals-tonk-road" class="card-inner" aria-label="Read: Accounts Payable Software for Hospitals in Tonk Road">
+          <a href="/accounts-payable-software-hospitals-tonk-road" class="card-inner" aria-label="Read: Accounts Payable Software for Hospitals in Tonk Road">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">📤</span>
               <div class="card-meta-top">
@@ -2081,7 +2107,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Finance & Revenue" data-location="Bikaner"
                  data-title="hospital ledger & accounting software in bikaner" data-tag="Bikaner">
-          <a href="hospital-ledger-accounting-software-bikaner" class="card-inner" aria-label="Read: Hospital Ledger & Accounting Software in Bikaner">
+          <a href="/hospital-ledger-accounting-software-bikaner" class="card-inner" aria-label="Read: Hospital Ledger & Accounting Software in Bikaner">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">📒</span>
               <div class="card-meta-top">
@@ -2109,7 +2135,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Finance & Revenue" data-location="Jaipur"
                  data-title="medical payment gateway integration in jaipur" data-tag="Jaipur City">
-          <a href="medical-payment-gateway-integration-jaipur" class="card-inner" aria-label="Read: Medical Payment Gateway Integration in Jaipur">
+          <a href="/medical-payment-gateway-integration-jaipur" class="card-inner" aria-label="Read: Medical Payment Gateway Integration in Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">💳</span>
               <div class="card-meta-top">
@@ -2137,7 +2163,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Finance & Revenue" data-location="Jhotwara"
                  data-title="hospital financial reporting dashboard in jhotwara" data-tag="Jaipur Local">
-          <a href="hospital-financial-reporting-dashboard-jhotwara" class="card-inner" aria-label="Read: Hospital Financial Reporting Dashboard in Jhotwara">
+          <a href="/hospital-financial-reporting-dashboard-jhotwara" class="card-inner" aria-label="Read: Hospital Financial Reporting Dashboard in Jhotwara">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">📊</span>
               <div class="card-meta-top">
@@ -2165,7 +2191,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Patient Experience" data-location="Udaipur"
                  data-title="hospital online scheduling software in udaipur" data-tag="Udaipur">
-          <a href="hospital-online-scheduling-software-udaipur" class="card-inner" aria-label="Read: Hospital Online Scheduling Software in Udaipur">
+          <a href="/hospital-online-scheduling-software-udaipur" class="card-inner" aria-label="Read: Hospital Online Scheduling Software in Udaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">📅</span>
               <div class="card-meta-top">
@@ -2221,7 +2247,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Patient Experience" data-location="Rajasthan"
                  data-title="patient mobile app for hospitals in rajasthan" data-tag="State-Wide">
-          <a href="patient-mobile-app-developers-rajasthan" class="card-inner" aria-label="Read: Patient Mobile App for Hospitals in Rajasthan">
+          <a href="/patient-mobile-app-developers-rajasthan" class="card-inner" aria-label="Read: Patient Mobile App for Hospitals in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">📲</span>
               <div class="card-meta-top">
@@ -2249,7 +2275,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Patient Experience" data-location="Jodhpur"
                  data-title="hospital communication management in jodhpur" data-tag="Jodhpur">
-          <a href="hospital-communication-management-jodhpur" class="card-inner" aria-label="Read: Hospital Communication Management in Jodhpur">
+          <a href="/hospital-communication-management-jodhpur" class="card-inner" aria-label="Read: Hospital Communication Management in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">💬</span>
               <div class="card-meta-top">
@@ -2277,7 +2303,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Patient Experience" data-location="Alwar"
                  data-title="healthcare feedback & satisfaction surveys in alwar" data-tag="Alwar">
-          <a href="healthcare-feedback-satisfaction-surveys-alwar" class="card-inner" aria-label="Read: Healthcare Feedback & Satisfaction Surveys in Alwar">
+          <a href="/healthcare-feedback-satisfaction-surveys-alwar" class="card-inner" aria-label="Read: Healthcare Feedback & Satisfaction Surveys in Alwar">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">⭐</span>
               <div class="card-meta-top">
@@ -2333,7 +2359,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="IT & Infrastructure" data-location="Kota"
                  data-title="hospital data backup & recovery in kota" data-tag="Kota">
-          <a href="hospital-data-backup-recovery-kota" class="card-inner" aria-label="Read: Hospital Data Backup & Recovery in Kota">
+          <a href="/hospital-data-backup-recovery-kota" class="card-inner" aria-label="Read: Hospital Data Backup & Recovery in Kota">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🔒</span>
               <div class="card-meta-top">
@@ -2361,7 +2387,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="IT & Infrastructure" data-location="Rajasthan"
                  data-title="fhir hl7 compliant software in rajasthan" data-tag="State-Wide">
-          <a href="fhir-hl7-compliant-software-rajasthan" class="card-inner" aria-label="Read: FHIR HL7 Compliant Software in Rajasthan">
+          <a href="/fhir-hl7-compliant-software-rajasthan" class="card-inner" aria-label="Read: FHIR HL7 Compliant Software in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🔗</span>
               <div class="card-meta-top">
@@ -2389,7 +2415,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="IT & Infrastructure" data-location="Bhilwara"
                  data-title="on-premise hospital software in bhilwara" data-tag="Bhilwara">
-          <a href="on-prem-hospital-software-bhilwara" class="card-inner" aria-label="Read: On-Premise Hospital Software in Bhilwara">
+          <a href="/on-prem-hospital-software-bhilwara" class="card-inner" aria-label="Read: On-Premise Hospital Software in Bhilwara">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🖧</span>
               <div class="card-meta-top">
@@ -2417,7 +2443,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="IT & Infrastructure" data-location="Ajmer"
                  data-title="multilingual hospital information system in ajmer" data-tag="Ajmer">
-          <a href="multilingual-hims-ajmer" class="card-inner" aria-label="Read: Multilingual Hospital Information System in Ajmer">
+          <a href="/multilingual-hims-ajmer" class="card-inner" aria-label="Read: Multilingual Hospital Information System in Ajmer">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🌐</span>
               <div class="card-meta-top">
@@ -2445,7 +2471,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="IT & Infrastructure" data-location="C-Scheme"
                  data-title="healthcare data security & compliance in c-scheme" data-tag="Jaipur Local">
-          <a href="healthcare-data-security-compliance-c-scheme" class="card-inner" aria-label="Read: Healthcare Data Security & Compliance in C-Scheme">
+          <a href="/healthcare-data-security-compliance-c-scheme" class="card-inner" aria-label="Read: Healthcare Data Security & Compliance in C-Scheme">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🛡️</span>
               <div class="card-meta-top">
@@ -2473,7 +2499,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="IT & Infrastructure" data-location="Jodhpur"
                  data-title="medical robotic process automation in jodhpur" data-tag="Jodhpur">
-          <a href="medical-robotic-process-automation-jodhpur" class="card-inner" aria-label="Read: Medical Robotic Process Automation in Jodhpur">
+          <a href="/medical-robotic-process-automation-jodhpur" class="card-inner" aria-label="Read: Medical Robotic Process Automation in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🤖</span>
               <div class="card-meta-top">
@@ -2557,7 +2583,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="HR & Administration" data-location="Bapu Nagar"
                  data-title="hospital bed management software in bapu nagar" data-tag="Jaipur Local">
-          <a href="hospital-bed-management-software-bapu-nagar" class="card-inner" aria-label="Read: Hospital Bed Management Software in Bapu Nagar">
+          <a href="/hospital-bed-management-software-bapu-nagar" class="card-inner" aria-label="Read: Hospital Bed Management Software in Bapu Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">🛌</span>
               <div class="card-meta-top">
@@ -2585,7 +2611,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="HR & Administration" data-location="Sikar"
                  data-title="canteen management software for hospitals in sikar" data-tag="Sikar">
-          <a href="canteen-management-software-hospitals-sikar" class="card-inner" aria-label="Read: Canteen Management Software for Hospitals in Sikar">
+          <a href="/canteen-management-software-hospitals-sikar" class="card-inner" aria-label="Read: Canteen Management Software for Hospitals in Sikar">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">🍽️</span>
               <div class="card-meta-top">
@@ -2641,7 +2667,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="HR & Administration" data-location="Malviya Nagar"
                  data-title="hospital referral management in malviya nagar" data-tag="Jaipur Local">
-          <a href="hospital-referral-management-software-malviya-nagar" class="card-inner" aria-label="Read: Hospital Referral Management in Malviya Nagar">
+          <a href="/hospital-referral-management-software-malviya-nagar" class="card-inner" aria-label="Read: Hospital Referral Management in Malviya Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">🔄</span>
               <div class="card-meta-top">
@@ -2669,7 +2695,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="HR & Administration" data-location="Jodhpur"
                  data-title="medical asset & inventory management in jodhpur" data-tag="Jodhpur">
-          <a href="medical-asset-inventory-management-jodhpur" class="card-inner" aria-label="Read: Medical Asset & Inventory Management in Jodhpur">
+          <a href="/medical-asset-inventory-management-jodhpur" class="card-inner" aria-label="Read: Medical Asset & Inventory Management in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">📦</span>
               <div class="card-meta-top">
@@ -2697,7 +2723,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Government & Public Health" data-location="Rajasthan"
                  data-title="integrated population healthcare management in rajasthan" data-tag="State-Wide">
-          <a href="integrated-population-healthcare-management-rajasthan" class="card-inner" aria-label="Read: Integrated Population Healthcare Management in Rajasthan">
+          <a href="/integrated-population-healthcare-management-rajasthan" class="card-inner" aria-label="Read: Integrated Population Healthcare Management in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🏛️</span>
               <div class="card-meta-top">
@@ -2725,7 +2751,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Government & Public Health" data-location="Jaipur"
                  data-title="multi-facility hospital software in jaipur" data-tag="Jaipur City">
-          <a href="multi-facility-hospital-software-jaipur" class="card-inner" aria-label="Read: Multi-Facility Hospital Software in Jaipur">
+          <a href="/multi-facility-hospital-software-jaipur" class="card-inner" aria-label="Read: Multi-Facility Hospital Software in Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🏙️</span>
               <div class="card-meta-top">
@@ -2753,7 +2779,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Government & Public Health" data-location="Jodhpur"
                  data-title="public health surveillance software in jodhpur" data-tag="Jodhpur">
-          <a href="public-health-surveillance-software-jodhpur" class="card-inner" aria-label="Read: Public Health Surveillance Software in Jodhpur">
+          <a href="/public-health-surveillance-software-jodhpur" class="card-inner" aria-label="Read: Public Health Surveillance Software in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🦠</span>
               <div class="card-meta-top">
@@ -2809,7 +2835,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Government & Public Health" data-location="Ajmer"
                  data-title="pradhan mantri yojana support software in ajmer" data-tag="Ajmer">
-          <a href="pradhan-mantri-yojana-support-software-ajmer" class="card-inner" aria-label="Read: Pradhan Mantri Yojana Support Software in Ajmer">
+          <a href="/pradhan-mantri-yojana-support-software-ajmer" class="card-inner" aria-label="Read: Pradhan Mantri Yojana Support Software in Ajmer">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🇮🇳</span>
               <div class="card-meta-top">
@@ -2865,7 +2891,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Clinical Operations" data-location="Raja Park"
                  data-title="emr software for clinics in raja park, jaipur" data-tag="Jaipur Local">
-          <a href="emr-software-raja-park-jaipur" class="card-inner" aria-label="Read: EMR Software for Clinics in Raja Park, Jaipur">
+          <a href="/emr-software-raja-park-jaipur" class="card-inner" aria-label="Read: EMR Software for Clinics in Raja Park, Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">📝</span>
               <div class="card-meta-top">
@@ -2893,7 +2919,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Vaishali Nagar"
                  data-title="clinic management system in vaishali nagar" data-tag="Jaipur Local">
-          <a href="clinic-management-system-vaishali-nagar" class="card-inner" aria-label="Read: Clinic Management System in Vaishali Nagar">
+          <a href="/clinic-management-system-vaishali-nagar" class="card-inner" aria-label="Read: Clinic Management System in Vaishali Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏥</span>
               <div class="card-meta-top">
@@ -2921,7 +2947,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Tonk Road"
                  data-title="hospital management software in tonk road, jaipur" data-tag="Jaipur Local">
-          <a href="hospital-management-software-tonk-road" class="card-inner" aria-label="Read: Hospital Management Software in Tonk Road, Jaipur">
+          <a href="/hospital-management-software-tonk-road" class="card-inner" aria-label="Read: Hospital Management Software in Tonk Road, Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏨</span>
               <div class="card-meta-top">
@@ -2949,7 +2975,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Jhotwara"
                  data-title="telemedicine platform for clinics in jhotwara" data-tag="Jaipur Local">
-          <a href="telemedicine-platform-jhotwara-jaipur" class="card-inner" aria-label="Read: Telemedicine Platform for Clinics in Jhotwara">
+          <a href="/telemedicine-platform-jhotwara-jaipur" class="card-inner" aria-label="Read: Telemedicine Platform for Clinics in Jhotwara">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🎥</span>
               <div class="card-meta-top">
@@ -3078,7 +3104,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Clinical Operations" data-location="C-Scheme"
                  data-title="clinical assessment form software in c-scheme" data-tag="Jaipur Local">
-          <a href="clinical-assessment-form-software-c-scheme" class="card-inner" aria-label="Read: Clinical Assessment Form Software in C-Scheme">
+          <a href="/clinical-assessment-form-software-c-scheme" class="card-inner" aria-label="Read: Clinical Assessment Form Software in C-Scheme">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">📋</span>
               <div class="card-meta-top">
@@ -3186,7 +3212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Clinical Operations" data-location="Jodhpur"
                  data-title="ris & pacs software providers in jodhpur" data-tag="Jodhpur">
-          <a href="ris-pacs-software-providers-jodhpur" class="card-inner" aria-label="Read: RIS & PACS Software Providers in Jodhpur">
+          <a href="/ris-pacs-software-providers-jodhpur" class="card-inner" aria-label="Read: RIS & PACS Software Providers in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">🩻</span>
               <div class="card-meta-top">
@@ -3267,7 +3293,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Clinical Operations" data-location="Jagatpura"
                  data-title="speech to text medical dictation in jagatpura" data-tag="Jaipur Local">
-          <a href="speech-to-text-medical-dictation-jagatpura" class="card-inner" aria-label="Read: Speech to Text Medical Dictation in Jagatpura">
+          <a href="/speech-to-text-medical-dictation-jagatpura" class="card-inner" aria-label="Read: Speech to Text Medical Dictation in Jagatpura">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">🎙️</span>
               <div class="card-meta-top">
@@ -3294,7 +3320,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Clinical Operations" data-location="Kota"
                  data-title="diabetes care management software in kota" data-tag="Kota">
-          <a href="diabetes-care-management-software-kota" class="card-inner" aria-label="Read: Diabetes Care Management Software in Kota">
+          <a href="/diabetes-care-management-software-kota" class="card-inner" aria-label="Read: Diabetes Care Management Software in Kota">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">🩹</span>
               <div class="card-meta-top">
@@ -3321,7 +3347,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Clinical Operations" data-location="Raja Park"
                  data-title="emr software for clinics in raja park, jaipur" data-tag="Jaipur Local">
-          <a href="emr-software-raja-park-jaipur" class="card-inner" aria-label="Read: EMR Software for Clinics in Raja Park, Jaipur">
+          <a href="/emr-software-raja-park-jaipur" class="card-inner" aria-label="Read: EMR Software for Clinics in Raja Park, Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#DC262618,#DC262608);">
               <span class="card-icon" aria-hidden="true">📝</span>
               <div class="card-meta-top">
@@ -3386,7 +3412,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Finance & Revenue" data-location="Ajmer"
                  data-title="healthcare billing software in ajmer" data-tag="Ajmer">
-          <a href="healthcare-billing-software-ajmer" class="card-inner" aria-label="Read: Healthcare Billing Software in Ajmer">
+          <a href="/healthcare-billing-software-ajmer" class="card-inner" aria-label="Read: Healthcare Billing Software in Ajmer">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">🧾</span>
               <div class="card-meta-top">
@@ -3413,7 +3439,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Finance & Revenue" data-location="Tonk Road"
                  data-title="accounts payable software for hospitals in tonk road" data-tag="Jaipur Local">
-          <a href="accounts-payable-software-hospitals-tonk-road" class="card-inner" aria-label="Read: Accounts Payable Software for Hospitals in Tonk Road">
+          <a href="/accounts-payable-software-hospitals-tonk-road" class="card-inner" aria-label="Read: Accounts Payable Software for Hospitals in Tonk Road">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">📤</span>
               <div class="card-meta-top">
@@ -3440,7 +3466,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Finance & Revenue" data-location="Bikaner"
                  data-title="hospital ledger & accounting software in bikaner" data-tag="Bikaner">
-          <a href="hospital-ledger-accounting-software-bikaner" class="card-inner" aria-label="Read: Hospital Ledger & Accounting Software in Bikaner">
+          <a href="/hospital-ledger-accounting-software-bikaner" class="card-inner" aria-label="Read: Hospital Ledger & Accounting Software in Bikaner">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">📒</span>
               <div class="card-meta-top">
@@ -3467,7 +3493,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Finance & Revenue" data-location="Jaipur"
                  data-title="medical payment gateway integration in jaipur" data-tag="Jaipur City">
-          <a href="medical-payment-gateway-integration-jaipur" class="card-inner" aria-label="Read: Medical Payment Gateway Integration in Jaipur">
+          <a href="/medical-payment-gateway-integration-jaipur" class="card-inner" aria-label="Read: Medical Payment Gateway Integration in Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">💳</span>
               <div class="card-meta-top">
@@ -3494,7 +3520,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Finance & Revenue" data-location="Jhotwara"
                  data-title="hospital financial reporting dashboard in jhotwara" data-tag="Jaipur Local">
-          <a href="hospital-financial-reporting-dashboard-jhotwara" class="card-inner" aria-label="Read: Hospital Financial Reporting Dashboard in Jhotwara">
+          <a href="/hospital-financial-reporting-dashboard-jhotwara" class="card-inner" aria-label="Read: Hospital Financial Reporting Dashboard in Jhotwara">
             <div class="card-top" style="background:linear-gradient(135deg,#05966918,#05966908);">
               <span class="card-icon" aria-hidden="true">📊</span>
               <div class="card-meta-top">
@@ -3532,7 +3558,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Government & Public Health" data-location="Rajasthan"
                  data-title="integrated population healthcare management in rajasthan" data-tag="State-Wide">
-          <a href="integrated-population-healthcare-management-rajasthan" class="card-inner" aria-label="Read: Integrated Population Healthcare Management in Rajasthan">
+          <a href="/integrated-population-healthcare-management-rajasthan" class="card-inner" aria-label="Read: Integrated Population Healthcare Management in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🏛️</span>
               <div class="card-meta-top">
@@ -3559,7 +3585,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Government & Public Health" data-location="Jaipur"
                  data-title="multi-facility hospital software in jaipur" data-tag="Jaipur City">
-          <a href="multi-facility-hospital-software-jaipur" class="card-inner" aria-label="Read: Multi-Facility Hospital Software in Jaipur">
+          <a href="/multi-facility-hospital-software-jaipur" class="card-inner" aria-label="Read: Multi-Facility Hospital Software in Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🏙️</span>
               <div class="card-meta-top">
@@ -3586,7 +3612,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Government & Public Health" data-location="Jodhpur"
                  data-title="public health surveillance software in jodhpur" data-tag="Jodhpur">
-          <a href="public-health-surveillance-software-jodhpur" class="card-inner" aria-label="Read: Public Health Surveillance Software in Jodhpur">
+          <a href="/public-health-surveillance-software-jodhpur" class="card-inner" aria-label="Read: Public Health Surveillance Software in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🦠</span>
               <div class="card-meta-top">
@@ -3640,7 +3666,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Government & Public Health" data-location="Ajmer"
                  data-title="pradhan mantri yojana support software in ajmer" data-tag="Ajmer">
-          <a href="pradhan-mantri-yojana-support-software-ajmer" class="card-inner" aria-label="Read: Pradhan Mantri Yojana Support Software in Ajmer">
+          <a href="/pradhan-mantri-yojana-support-software-ajmer" class="card-inner" aria-label="Read: Pradhan Mantri Yojana Support Software in Ajmer">
             <div class="card-top" style="background:linear-gradient(135deg,#6D28D918,#6D28D908);">
               <span class="card-icon" aria-hidden="true">🇮🇳</span>
               <div class="card-meta-top">
@@ -3759,7 +3785,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="HR & Administration" data-location="Bapu Nagar"
                  data-title="hospital bed management software in bapu nagar" data-tag="Jaipur Local">
-          <a href="hospital-bed-management-software-bapu-nagar" class="card-inner" aria-label="Read: Hospital Bed Management Software in Bapu Nagar">
+          <a href="/hospital-bed-management-software-bapu-nagar" class="card-inner" aria-label="Read: Hospital Bed Management Software in Bapu Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">🛌</span>
               <div class="card-meta-top">
@@ -3786,7 +3812,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="HR & Administration" data-location="Sikar"
                  data-title="canteen management software for hospitals in sikar" data-tag="Sikar">
-          <a href="canteen-management-software-hospitals-sikar" class="card-inner" aria-label="Read: Canteen Management Software for Hospitals in Sikar">
+          <a href="/canteen-management-software-hospitals-sikar" class="card-inner" aria-label="Read: Canteen Management Software for Hospitals in Sikar">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">🍽️</span>
               <div class="card-meta-top">
@@ -3840,7 +3866,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="HR & Administration" data-location="Malviya Nagar"
                  data-title="hospital referral management in malviya nagar" data-tag="Jaipur Local">
-          <a href="hospital-referral-management-software-malviya-nagar" class="card-inner" aria-label="Read: Hospital Referral Management in Malviya Nagar">
+          <a href="/hospital-referral-management-software-malviya-nagar" class="card-inner" aria-label="Read: Hospital Referral Management in Malviya Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">🔄</span>
               <div class="card-meta-top">
@@ -3867,7 +3893,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="HR & Administration" data-location="Jodhpur"
                  data-title="medical asset & inventory management in jodhpur" data-tag="Jodhpur">
-          <a href="medical-asset-inventory-management-jodhpur" class="card-inner" aria-label="Read: Medical Asset & Inventory Management in Jodhpur">
+          <a href="/medical-asset-inventory-management-jodhpur" class="card-inner" aria-label="Read: Medical Asset & Inventory Management in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#EA580C18,#EA580C08);">
               <span class="card-icon" aria-hidden="true">📦</span>
               <div class="card-meta-top">
@@ -3904,7 +3930,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="posts-grid">
         <article class="post-card" data-category="Hospital Management" data-location="Jaipur"
                  data-title="best clinic management software in jaipur" data-tag="Jaipur City">
-          <a href="best-clinic-management-software-jaipur" class="card-inner" aria-label="Read: Best Clinic Management Software in Jaipur">
+          <a href="/best-clinic-management-software-jaipur" class="card-inner" aria-label="Read: Best Clinic Management Software in Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏢</span>
               <div class="card-meta-top">
@@ -3932,7 +3958,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Hospital Management" data-location="Rajasthan"
                  data-title="best hospital management software in rajasthan" data-tag="State-Wide">
-          <a href="best-hospital-management-software-rajasthan" class="card-inner" aria-label="Read: Best Hospital Management Software in Rajasthan">
+          <a href="/best-hospital-management-software-rajasthan" class="card-inner" aria-label="Read: Best Hospital Management Software in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏥</span>
               <div class="card-meta-top">
@@ -3986,7 +4012,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Hospital Management" data-location="Jodhpur"
                  data-title="outpatient software solutions in jodhpur" data-tag="Jodhpur">
-          <a href="outpatient-software-solutions-jodhpur" class="card-inner" aria-label="Read: Outpatient Software Solutions in Jodhpur">
+          <a href="/outpatient-software-solutions-jodhpur" class="card-inner" aria-label="Read: Outpatient Software Solutions in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🚪</span>
               <div class="card-meta-top">
@@ -4067,7 +4093,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Hospital Management" data-location="Vaishali Nagar"
                  data-title="hospital queue & token management in vaishali nagar" data-tag="Jaipur Local">
-          <a href="hospital-queue-token-management-vaishali-nagar" class="card-inner" aria-label="Read: Hospital Queue & Token Management in Vaishali Nagar">
+          <a href="/hospital-queue-token-management-vaishali-nagar" class="card-inner" aria-label="Read: Hospital Queue & Token Management in Vaishali Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🎫</span>
               <div class="card-meta-top">
@@ -4175,7 +4201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Hospital Management" data-location="Malviya Nagar"
                  data-title="doctor mobile app in malviya nagar, jaipur" data-tag="Jaipur Local">
-          <a href="doctor-mobile-app-malviya-nagar" class="card-inner" aria-label="Read: Doctor Mobile App in Malviya Nagar, Jaipur">
+          <a href="/doctor-mobile-app-malviya-nagar" class="card-inner" aria-label="Read: Doctor Mobile App in Malviya Nagar, Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">📱</span>
               <div class="card-meta-top">
@@ -4202,7 +4228,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Hospital Management" data-location="Vaishali Nagar"
                  data-title="clinic management system in vaishali nagar" data-tag="Jaipur Local">
-          <a href="clinic-management-system-vaishali-nagar" class="card-inner" aria-label="Read: Clinic Management System in Vaishali Nagar">
+          <a href="/clinic-management-system-vaishali-nagar" class="card-inner" aria-label="Read: Clinic Management System in Vaishali Nagar">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏥</span>
               <div class="card-meta-top">
@@ -4229,7 +4255,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Hospital Management" data-location="Tonk Road"
                  data-title="hospital management software in tonk road, jaipur" data-tag="Jaipur Local">
-          <a href="hospital-management-software-tonk-road" class="card-inner" aria-label="Read: Hospital Management Software in Tonk Road, Jaipur">
+          <a href="/hospital-management-software-tonk-road" class="card-inner" aria-label="Read: Hospital Management Software in Tonk Road, Jaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🏨</span>
               <div class="card-meta-top">
@@ -4256,7 +4282,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Hospital Management" data-location="Jhotwara"
                  data-title="telemedicine platform for clinics in jhotwara" data-tag="Jaipur Local">
-          <a href="telemedicine-platform-jhotwara-jaipur" class="card-inner" aria-label="Read: Telemedicine Platform for Clinics in Jhotwara">
+          <a href="/telemedicine-platform-jhotwara-jaipur" class="card-inner" aria-label="Read: Telemedicine Platform for Clinics in Jhotwara">
             <div class="card-top" style="background:linear-gradient(135deg,#1D5A9F18,#1D5A9F08);">
               <span class="card-icon" aria-hidden="true">🎥</span>
               <div class="card-meta-top">
@@ -4375,7 +4401,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="IT & Infrastructure" data-location="Kota"
                  data-title="hospital data backup & recovery in kota" data-tag="Kota">
-          <a href="hospital-data-backup-recovery-kota" class="card-inner" aria-label="Read: Hospital Data Backup & Recovery in Kota">
+          <a href="/hospital-data-backup-recovery-kota" class="card-inner" aria-label="Read: Hospital Data Backup & Recovery in Kota">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🔒</span>
               <div class="card-meta-top">
@@ -4402,7 +4428,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="IT & Infrastructure" data-location="Rajasthan"
                  data-title="fhir hl7 compliant software in rajasthan" data-tag="State-Wide">
-          <a href="fhir-hl7-compliant-software-rajasthan" class="card-inner" aria-label="Read: FHIR HL7 Compliant Software in Rajasthan">
+          <a href="/fhir-hl7-compliant-software-rajasthan" class="card-inner" aria-label="Read: FHIR HL7 Compliant Software in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🔗</span>
               <div class="card-meta-top">
@@ -4429,7 +4455,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="IT & Infrastructure" data-location="Bhilwara"
                  data-title="on-premise hospital software in bhilwara" data-tag="Bhilwara">
-          <a href="on-prem-hospital-software-bhilwara" class="card-inner" aria-label="Read: On-Premise Hospital Software in Bhilwara">
+          <a href="/on-prem-hospital-software-bhilwara" class="card-inner" aria-label="Read: On-Premise Hospital Software in Bhilwara">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🖧</span>
               <div class="card-meta-top">
@@ -4456,7 +4482,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="IT & Infrastructure" data-location="Ajmer"
                  data-title="multilingual hospital information system in ajmer" data-tag="Ajmer">
-          <a href="multilingual-hims-ajmer" class="card-inner" aria-label="Read: Multilingual Hospital Information System in Ajmer">
+          <a href="/multilingual-hims-ajmer" class="card-inner" aria-label="Read: Multilingual Hospital Information System in Ajmer">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🌐</span>
               <div class="card-meta-top">
@@ -4483,7 +4509,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="IT & Infrastructure" data-location="C-Scheme"
                  data-title="healthcare data security & compliance in c-scheme" data-tag="Jaipur Local">
-          <a href="healthcare-data-security-compliance-c-scheme" class="card-inner" aria-label="Read: Healthcare Data Security & Compliance in C-Scheme">
+          <a href="/healthcare-data-security-compliance-c-scheme" class="card-inner" aria-label="Read: Healthcare Data Security & Compliance in C-Scheme">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🛡️</span>
               <div class="card-meta-top">
@@ -4510,7 +4536,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="IT & Infrastructure" data-location="Jodhpur"
                  data-title="medical robotic process automation in jodhpur" data-tag="Jodhpur">
-          <a href="medical-robotic-process-automation-jodhpur" class="card-inner" aria-label="Read: Medical Robotic Process Automation in Jodhpur">
+          <a href="/medical-robotic-process-automation-jodhpur" class="card-inner" aria-label="Read: Medical Robotic Process Automation in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#0891B218,#0891B208);">
               <span class="card-icon" aria-hidden="true">🤖</span>
               <div class="card-meta-top">
@@ -4548,7 +4574,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <article class="post-card" data-category="Patient Experience" data-location="Udaipur"
                  data-title="hospital online scheduling software in udaipur" data-tag="Udaipur">
-          <a href="hospital-online-scheduling-software-udaipur" class="card-inner" aria-label="Read: Hospital Online Scheduling Software in Udaipur">
+          <a href="/hospital-online-scheduling-software-udaipur" class="card-inner" aria-label="Read: Hospital Online Scheduling Software in Udaipur">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">📅</span>
               <div class="card-meta-top">
@@ -4602,7 +4628,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Patient Experience" data-location="Rajasthan"
                  data-title="patient mobile app for hospitals in rajasthan" data-tag="State-Wide">
-          <a href="patient-mobile-app-developers-rajasthan" class="card-inner" aria-label="Read: Patient Mobile App for Hospitals in Rajasthan">
+          <a href="/patient-mobile-app-developers-rajasthan" class="card-inner" aria-label="Read: Patient Mobile App for Hospitals in Rajasthan">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">📲</span>
               <div class="card-meta-top">
@@ -4629,7 +4655,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Patient Experience" data-location="Jodhpur"
                  data-title="hospital communication management in jodhpur" data-tag="Jodhpur">
-          <a href="hospital-communication-management-jodhpur" class="card-inner" aria-label="Read: Hospital Communication Management in Jodhpur">
+          <a href="/hospital-communication-management-jodhpur" class="card-inner" aria-label="Read: Hospital Communication Management in Jodhpur">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">💬</span>
               <div class="card-meta-top">
@@ -4656,7 +4682,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </article>
         <article class="post-card" data-category="Patient Experience" data-location="Alwar"
                  data-title="healthcare feedback & satisfaction surveys in alwar" data-tag="Alwar">
-          <a href="healthcare-feedback-satisfaction-surveys-alwar" class="card-inner" aria-label="Read: Healthcare Feedback & Satisfaction Surveys in Alwar">
+          <a href="/healthcare-feedback-satisfaction-surveys-alwar" class="card-inner" aria-label="Read: Healthcare Feedback & Satisfaction Surveys in Alwar">
             <div class="card-top" style="background:linear-gradient(135deg,#7C3AED18,#7C3AED08);">
               <span class="card-icon" aria-hidden="true">⭐</span>
               <div class="card-meta-top">
@@ -4714,14 +4740,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var noResults     = document.getElementById('no-results');
   var filterBtns    = document.querySelectorAll('.filter-btn');
   var allCards      = Array.prototype.slice.call(document.querySelectorAll('#flat-posts .post-card'));
-  var header        = document.getElementById('header');
+  var header        = document.getElementById('main-header') || document.getElementById('header');
 
   var state = { query: '', category: 'all', location: '' };
 
   // ── Header scroll ──
-  window.addEventListener('scroll', function() {
-    header.classList.toggle('scrolled', window.scrollY > 8);
-  }, { passive: true });
+  if (header) {
+    window.addEventListener('scroll', function() {
+      header.classList.toggle('scrolled', window.scrollY > 8);
+    }, { passive: true });
+  }
 
   // ── Filter logic ──
   function applyFilters() {
@@ -5191,15 +5219,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3 class="mf-cat-title">Hospital & Clinic Management</h3>
                             <div class="mf-link-cols">
                                 <ul class="mf-link-col">
-                                    <li><a href="hospital-management-software-jaipur">Top HMS Rajasthan</a></li>
+                                    <li><a href="/hospital-management-software-jaipur">Top HMS Rajasthan</a></li>
                                     <li><a href="/clinic-management-system-jaipur">Clinic System Jaipur</a></li>
-                                    <li><a href="outpatient-software-solutions-jodhpur">Outpatient Jodhpur</a></li>
+                                    <li><a href="/outpatient-software-solutions-jodhpur">Outpatient Jodhpur</a></li>
                                     <li><a href="/inpatient-management-software-udaipur">Inpatient Udaipur</a></li>
                                 </ul>
                                 <ul class="mf-link-col">
-                                    <li><a href="telemedicine-platform-mansarovar-jaipur">Telemedicine
+                                    <li><a href="/telemedicine-platform-mansarovar-jaipur">Telemedicine
                                             Mansarovar</a></li>
-                                    <li><a href="hospital-queue-token-management-vaishali-nagar-jaipur">Queue Mgt
+                                    <li><a href="/hospital-queue-token-management-vaishali-nagar-jaipur">Queue Mgt
                                             Vaishali</a></li>
                                     <li><a href="/healthcare-kiosk-providers-kota">Kiosk Providers Kota</a></li>
                                 </ul>
@@ -5210,8 +5238,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3 class="mf-cat-title">Clinical & Medical Ops</h3>
                             <div class="mf-link-cols">
                                 <ul class="mf-link-col">
-                                    <li><a href="emr-software-bikaner">EMR Bikaner</a></li>
-                                    <li><a href="clinical-assessment-form-software-c-scheme-jaipur">Assessments
+                                    <li><a href="/emr-software-bikaner">EMR Bikaner</a></li>
+                                    <li><a href="/clinical-assessment-form-software-c-scheme-jaipur">Assessments
                                             C-Scheme</a></li>
                                     <li><a href="/operation-theater-management-alwar">OT Mgt Alwar</a></li>
                                 </ul>
@@ -5227,14 +5255,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3 class="mf-cat-title">Patient Experience</h3>
                             <div class="mf-link-cols">
                                 <ul class="mf-link-col">
-                                    <li><a href="hospital-online-scheduling-software-udaipur">Scheduling Udaipur</a>
+                                    <li><a href="/hospital-online-scheduling-software-udaipur">Scheduling Udaipur</a>
                                     </li>
-                                    <li><a href="patient-portal-software-vidyadhar-nagar-jaipur">Portal
+                                    <li><a href="/patient-portal-software-vidyadhar-nagar-jaipur">Portal
                                             Vidyadhar</a></li>
                                 </ul>
                                 <ul class="mf-link-col">
-                                    <li><a href="patient-mobile-app-developers-rajasthan">Patient App Raj.</a></li>
-                                    <li><a href="healthcare-feedback-satisfaction-surveys-alwar">Surveys Alwar</a>
+                                    <li><a href="/patient-mobile-app-developers-rajasthan">Patient App Raj.</a></li>
+                                    <li><a href="/healthcare-feedback-satisfaction-surveys-alwar">Surveys Alwar</a>
                                     </li>
                                 </ul>
                             </div>
@@ -5244,12 +5272,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3 class="mf-cat-title">IT & Infrastructure</h3>
                             <div class="mf-link-cols">
                                 <ul class="mf-link-col">
-                                    <li><a href="hospital-it-cloud-migration-jaipur">Cloud Jaipur</a></li>
-                                    <li><a href="hospital-data-backup-recovery-kota">Backup Kota</a></li>
+                                    <li><a href="/hospital-it-cloud-migration-jaipur">Cloud Jaipur</a></li>
+                                    <li><a href="/hospital-data-backup-recovery-kota">Backup Kota</a></li>
                                 </ul>
                                 <ul class="mf-link-col">
-                                    <li><a href="fhir-hl7-compliant-software-jaipur">FHIR/HL7 Raj.</a></li>
-                                    <li><a href="medical-robotic-process-automation-jodhpur">RPA Jodhpur</a></li>
+                                    <li><a href="/fhir-hl7-compliant-software-jaipur">FHIR/HL7 Raj.</a></li>
+                                    <li><a href="/medical-robotic-process-automation-jodhpur">RPA Jodhpur</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -5262,9 +5290,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                     <li><a href="/healthcare-crm-udaipur">CRM Udaipur</a></li>
                                 </ul>
                                 <ul class="mf-link-col">
-                                    <li><a href="hospital-bed-management-software-bapu-nagar-jaipur">Bed Mgt
+                                    <li><a href="/hospital-bed-management-software-bapu-nagar-jaipur">Bed Mgt
                                             Jaipur</a></li>
-                                    <li><a href="medical-asset-inventory-management-jodhpur">Assets Jodhpur</a></li>
+                                    <li><a href="/medical-asset-inventory-management-jodhpur">Assets Jodhpur</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -5273,13 +5301,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <h3 class="mf-cat-title">Govt & Public Health</h3>
                             <div class="mf-link-cols">
                                 <ul class="mf-link-col">
-                                    <li><a href="integrated-population-healthcare-management-jaipur">Public Health
+                                    <li><a href="/integrated-population-healthcare-management-jaipur">Public Health
                                             Raj.</a></li>
-                                    <li><a href="abha-compliance-software-kota">ABHA Compliance</a></li>
+                                    <li><a href="/abha-compliance-software-kota">ABHA Compliance</a></li>
                                 </ul>
                                 <ul class="mf-link-col">
                                     <li><a href="/vaccine-management-system-bharatpur">Vaccine Mgt.</a></li>
-                                    <li><a href="multi-facility-hospital-software-jaipur">Multi-Facility</a></li>
+                                    <li><a href="/multi-facility-hospital-software-jaipur">Multi-Facility</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -5344,7 +5372,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <span aria-hidden="true">·</span>
                             <a href="/terms-of-service" role="listitem">Terms</a>
                             <span aria-hidden="true">·</span>
-                            <a href="sitemap.xml" role="listitem">Sitemap</a>
+                            <a href="/sitemap.xml" role="listitem">Sitemap</a>
                         </div>
                     </div>
                 </div>
@@ -5405,7 +5433,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
 
     </footer>
-    <script src="global-scripts.js?v=5.0"></script>
+    <script src="/global-scripts.js?v=5.0"></script>
 
 <!-- ═══════════════════════════════════════════════════════════════
      MEDICAL365 MEGA FOOTER — v2.0
@@ -5415,9 +5443,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
 
     
-  <script src="global-scripts.js?v=5.0"></script>
 
-  <script src="global-scripts.js"></script>
 </body>
 </html>
 
